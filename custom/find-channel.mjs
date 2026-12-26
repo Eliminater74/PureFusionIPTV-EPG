@@ -64,6 +64,11 @@ const sources = [
     site: 'i.mjh.nz',
     file: 'sites/i.mjh.nz/i.mjh.nz_metv.channels.xml',
     note: 'MeTV'
+  },
+  {
+    site: 'tcm.com',
+    file: 'sites/tcm.com/tcm.com.channels.xml',
+    note: 'TCM US'
   }
 ]
 
@@ -104,7 +109,7 @@ if (!Number.isInteger(limit) || limit < 1 || limit > 200) {
 const selected = sources.filter(source => !siteFilter || source.site === siteFilter)
 if (selected.length === 0) {
     console.error(
-      `Unknown site "${siteFilter}". Use tvpassport.com, tvguide.com, zap2it.com, tvtv.us, ontvtonight.com, pluto.tv, plex.tv, xumo.tv, distro.tv, or i.mjh.nz.`
+      `Unknown site "${siteFilter}". Use tvpassport.com, tvguide.com, zap2it.com, tvtv.us, ontvtonight.com, pluto.tv, plex.tv, xumo.tv, distro.tv, i.mjh.nz, or tcm.com.`
     )
   process.exit(1)
 }
