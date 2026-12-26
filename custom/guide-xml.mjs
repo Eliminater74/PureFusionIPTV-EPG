@@ -33,7 +33,7 @@ export function validateGuideXml(xml, options = {}) {
   if (programCount < 1) errors.push('guide has no <programme> elements')
 
   if (typeof expectedChannels === 'number' && expectedChannels > 0) {
-    if (channelCount > expectedChannels) {
+    if (channelCount > expectedChannels && !options.allowAliasChannels) {
       errors.push(`guide has ${channelCount} channels, more than the ${expectedChannels} requested`)
     }
 

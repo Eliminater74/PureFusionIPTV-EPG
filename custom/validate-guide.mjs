@@ -23,7 +23,8 @@ export function validateGuideFile(guidePath, channelsPath) {
   const result = validateGuideXml(xml, {
     expectedChannels,
     minBytes: numberFromEnv('MIN_GUIDE_BYTES', MIN_GUIDE_BYTES),
-    minChannelRatio: numberFromEnv('MIN_CHANNEL_RATIO', MIN_CHANNEL_RATIO)
+    minChannelRatio: numberFromEnv('MIN_CHANNEL_RATIO', MIN_CHANNEL_RATIO),
+    allowAliasChannels: true
   })
 
   return { ...result, expectedChannels: expectedChannels ?? 0 }

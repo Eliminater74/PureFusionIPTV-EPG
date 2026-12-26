@@ -17,9 +17,11 @@ The guide refreshes at 06:00 UTC and 18:00 UTC.
 
 ## Configured channels
 
-3525 USA channels. One row is one unique XMLTV id in [`custom/usa.channels.xml`](custom/usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, and MeTV fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
+3535 USA channels. One row is one unique XMLTV id in [`custom/usa.channels.xml`](custom/usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
 
-Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvtonight.com 48, pluto.tv 205, plex.tv 146, xumo.tv 31, distro.tv 11, i.mjh.nz 123.
+Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`custom/usa.aliases.json`](custom/usa.aliases.json). 8325 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`.
+
+Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 146, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 31, distro.tv 11, tcm.com 1.
 
 | Channel | XMLTV id | Source | Site id |
 | --- | --- | --- | --- |
@@ -42,8 +44,8 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | 3ABN Proclaim (KLFB-LD3) Salinas, CA | `KLFBLD223.us@SD` | `tvtv.us` | `78683` |
 | 45tv (KSTC-DT2) St Paul, MN | `KSTCTV52.us@HD` | `tvtv.us` | `32822` |
 | 48 Hours | `48Hours.us@SD` | `pluto.tv` | `6176f39e709f160007ec61c3` |
+| 5 StarMax East | `5StarMax.us@East` | `tvtv.us` | `25620` |
 | 50 Cent Action | `50CentAction.us@SD` | `plex.tv` | `6827b9579beea89c38b6df55` |
-| 5StarMax | `5StarMax.us@East` | `tvguide.com` | `9233011931` |
 | 70s Cinema | `70sCinema.us@SD` | `pluto.tv` | `5f4d878d3d19b30007d2e782` |
 | 80s Rewind | `80sRewind.us@SD` | `pluto.tv` | `5ca525b650be2571e3943c63` |
 | 90s Throwback | `90sThrowback.us@SD` | `pluto.tv` | `5f4d86f519358a00072b978e` |
@@ -314,6 +316,8 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | ACL Cornhole TV | `ACLCornholeTV.us@SD` | `plex.tv` | `63504925a97bd70eaef54f01` |
 | Action (WYBN-LD7) Albany, NY | `WYBNLD147.us@SD` | `tvtv.us` | `17339` |
 | Action News Jax | `ActionNewsJaxNow.us@SD` | `xumo.tv` | `350#9995110` |
+| ActionMax | `ActionMax.us@East` | `tvguide.com` | `9200016592` |
+| ActionMax West | `ActionMax.us@West` | `tvtv.us` | `18434` |
 | Adrenalina Sports Network | `AdrenalinaSportsNetwork.us@SD` | `tvtv.us` | `83162` |
 | AFN Spectrum | `AFNSpectrum.us@SD` | `tvtv.us` | `106653` |
 | AFN Sports | `AFNSports.us@SD` | `tvtv.us` | `45901` |
@@ -322,7 +326,6 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | Al Mayadeen (KBID-LP3) Fresno, CA | `KBIDLP3.us@SD` | `tvtv.us` | `111013` |
 | ALF | `ALF.us@SD` | `plex.tv` | `62d1ecc8e44d39da220722aa` |
 | Aliento Vision (WMBC-DT7) Newton, NJ | `WMBCTV637.us@SD` | `tvtv.us` | `78580` |
-| All Arts (WLIW-DT4) New York, NY | `WLIWDT4.us@SD` | `tvtv.us` | `55296` |
 | All Reality WE tv | `AllRealitybyWEtv.us@SD` | `pluto.tv` | `5e82530945600e0007ca076c` |
 | All Weddings We TV | `AllWeddingsWEtv.us@SD` | `plex.tv` | `60de0520281b17002cd1d4c4` |
 | ALLBLK Gems | `ALLBLKGems.us@SD` | `pluto.tv` | `6793ea255225b515b4ba91a7` |
@@ -827,8 +830,12 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | CineLife | `CineLife.us@SD` | `plex.tv` | `616df1e90dfa27ee465797fa` |
 | Cinemax - Eastern Feed | `Cinemax.us@East` | `tvpassport.com` | `cinemax--eastern-feed/632` |
 | Cinemax - Pacific Feed | `Cinemax.us@West` | `tvpassport.com` | `cinemax--pacific-feed/1215` |
-| Cinemax Action - Eastern HD | `ActionMax.us@East` | `tvpassport.com` | `actionmax--eastern-hd/7094` |
-| Cinemax Action - Pacific HD | `ActionMax.us@West` | `tvpassport.com` | `actionmax--pacific-hd/8473` |
+| Cinemax Action - Eastern | `CinemaxAction.us@East` | `tvpassport.com` | `actionmax--eastern/1377` |
+| Cinemax Action - Eastern HD | `CinemaxAction.us@EastHD` | `tvpassport.com` | `actionmax--eastern-hd/7094` |
+| Cinemax Action - Pacific | `CinemaxAction.us@West` | `tvpassport.com` | `actionmax--pacific/2582` |
+| Cinemax Action - Pacific HD | `CinemaxAction.us@WestHD` | `tvpassport.com` | `actionmax--pacific-hd/8473` |
+| Cinemax Classics | `CinemaxClassics.us@East` | `tvguide.com` | `9233011931` |
+| Cinemax Hits | `CinemaxHits.us@East` | `tvguide.com` | `9233015766` |
 | CINEPRIDE | `CinePride.us@SD` | `plex.tv` | `62167144ab2095ca85353ad6` |
 | CINEVAULT | `Cinevault80s.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ30000148W` |
 | CINEVAULT Westerns | `CinevaultWesterns.us@SD` | `xumo.tv` | `200#99951357` |
@@ -1199,8 +1206,8 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | ESPN Deportes | `ESPNDeportes.us@SD` | `tvtv.us` | `25595` |
 | ESPN HD | `ESPN.us@SD` | `tvpassport.com` | `espn-hd/3036` |
 | ESPN News HD | `ESPNews.us@SD` | `tvpassport.com` | `espn-news-hd/6246` |
-| ESPN U | `ESPNU.us@SD` | `tvpassport.com` | `espn-u/3331` |
 | ESPN2 HD | `ESPN2.us@SD` | `tvpassport.com` | `espn2-hd/3379` |
+| ESPNU HDTV | `ESPNU.us@SD` | `ontvtonight.com` | `us#69031963/espnu-hdtv` |
 | Estrella (KCBT) Bakersfield, CA | `KCBTLD341.us@HD` | `tvtv.us` | `73738` |
 | Estrella (KGMC) Clovis, CA | `KGMC431.us@HD` | `tvtv.us` | `61403` |
 | Estrella (KHSC-DT5) Fresno, CA | `KHSCLD5.us@SD` | `tvtv.us` | `101750` |
@@ -1428,7 +1435,6 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | FOX (WFFF) Burlington, VT HD | `WFFFTV441.us@HD` | `tvpassport.com` | `fox-wfff-burlington-vt-hd/4528` |
 | FOX (WFFT) Fort Wayne, IN HD | `WFFTTV551.us@HD` | `tvpassport.com` | `fox-wfft-fort-wayne-in-hd/6581` |
 | FOX (WFLD) Chicago, IL HD | `WFLD501.us@HD` | `tvpassport.com` | `fox-wfld-chicago-il-hd/8583` |
-| FOX (WFLX) West Palm Beach, FL HD | `WFLX291.us@HD` | `tvpassport.com` | `fox-wflx-west-palm-beach-fl-hd/8257` |
 | FOX (WFOX) Jacksonville, FL HD | `WFOXTV301.us@HD` | `tvpassport.com` | `fox-wfox-jacksonville-fl-hd/16343` |
 | FOX (WFQX) Traverse City/Cadillac, MI HD | `WFQXTV321.us@HD` | `tvpassport.com` | `fox-wfqx-traverse-citycadillac-mi-hd/7060` |
 | FOX (WFTC) Minneapolis, MN | `WFTC91.us@HD` | `tvpassport.com` | `fox-wftc-minneapolis-mn/13608` |
@@ -1634,14 +1640,17 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | HBCUGO SPORTS | `HBCUGOSports.us@SD` | `plex.tv` | `631a212e82b744e0309aa56e` |
 | HBO Comedy HD - East | `HBOComedy.us@East` | `tvpassport.com` | `hbo-comedy-hd--east/7105` |
 | HBO Comedy HD - Pacific | `HBOComedy.us@West` | `tvpassport.com` | `hbo-comedy-hd--pacific/8469` |
+| HBO Drama | `HBODrama.us@East` | `tvguide.com` | `9233008160` |
 | HBO Drama (HBO 3) - Eastern HD | `HBOSignature.us@East` | `tvpassport.com` | `hbo-signature-hbo-3--eastern-hd/7099` |
 | HBO Drama (HBO 3) - Pacific HD | `HBOSignature.us@West` | `tvpassport.com` | `hbo-signature-hbo-3--pacific-hd/7711` |
 | HBO Family - Eastern Feed HD | `HBOFamily.us@East` | `tvpassport.com` | `hbo-family--eastern-feed-hd/7104` |
 | HBO Family Latinoamérica | `HBOFamilyLatinAmerica.us@SD` | `tvtv.us` | `32933` |
 | HBO HD - Eastern Feed | `HBO.us@East` | `tvpassport.com` | `hbo-hd--eastern-feed/627` |
 | HBO HD - Pacific Feed | `HBO.us@West` | `tvpassport.com` | `hbo-hd--pacific-feed/2629` |
+| HBO Hits | `HBOHits.us@East` | `tvguide.com` | `9233003524` |
 | HBO Hits - Eastern Feed HD | `HBO2.us@East` | `tvpassport.com` | `hbo-2--eastern-feed-hd/6313` |
 | HBO Hits - Pacific Feed HD | `HBO2.us@West` | `tvpassport.com` | `hbo-2--pacific-feed-hd/6314` |
+| HBO Movies | `HBOMovies.us@East` | `tvguide.com` | `9233009866` |
 | HBO Zone HD - East | `HBOZone.us@East` | `tvpassport.com` | `hbo-zone-hd--east/7102` |
 | HBO Zone HD - Pacific | `HBOZone.us@West` | `tvpassport.com` | `hbo-zone-hd--pacific/8470` |
 | HDNet Movies | `HDNetMovies.us@SD` | `tvpassport.com` | `hdnet-movies/4267` |
@@ -1919,12 +1928,11 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | Localish (KFSN-TV2) Fresno, CA | `KFSNTV302.us@HD` | `tvtv.us` | `40717` |
 | Localish (KGO-DT2) San Francisco, CA | `KGODT2.us@SD` | `tvtv.us` | `30833` |
 | Localish (KTRK-DT2) Houston, TX | `KTRKTV132.us@HD` | `tvtv.us` | `43140` |
-| Localish (WABC-DT2) New York, NY | `WABCTV72.us@SD` | `tvtv.us` | `35230` |
 | Localish (WLS-DT2) Chicago, IL | `WLSDT2.us@SD` | `tvtv.us` | `35892` |
 | Localish (WPVI-DT2) Philadelphia, PA | `WPVITV62.us@HD` | `tvtv.us` | `43156` |
 | Localish (WTVD-DT2) Raleigh, NC HD | `WTVD112.us@HD` | `tvpassport.com` | `localish-wtvd-dt2-raleigh-nc-hd/18858` |
-| LOGO - East | `Logo.us@East` | `tvpassport.com` | `logo--east/2091` |
 | LOGO - Pacific | `Logo.us@West` | `tvpassport.com` | `logo--pacific/13460` |
+| LOGO HDTV (East) | `Logo.us@East` | `ontvtonight.com` | `us#698850482/logo-hdtv-east` |
 | Logo Pluto TV | `LogoPlutoTV.us@SD` | `pluto.tv` | `5ce5a8954311f992edbe1da2` |
 | LOL! Network | `KevinHartsLOLNetwork.us@SD` | `plex.tv` | `628ea9fcffe4cec6361f5310` |
 | Longhorn Network | `LonghornNetwork.us@SD` | `tvtv.us` | `76219` |
@@ -2091,7 +2099,7 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | Monster Jam | `MonsterJam.us@SD` | `pluto.tv` | `65c69b683ba51e00084534a3` |
 | More TV Drama | `MoreTVDrama.us@SD` | `pluto.tv` | `613260e4bdb71c00070d63fa` |
 | More TV Sitcoms | `MoreTVSitcoms.us@SD` | `pluto.tv` | `6132619f9ddaa50007e7dd86` |
-| MoreMax | `MoreMax.us@East` | `tvguide.com` | `9233015766` |
+| MoreMax East | `MoreMax.us@East` | `tvtv.us` | `10121` |
 | MoreMax West | `MoreMax.us@West` | `tvtv.us` | `16620` |
 | Motor Trend Network | `MotorTrend.us@SD` | `tvguide.com` | `9233003479` |
 | MotorTrend FAST TV | `FastTV.us@SD` | `pluto.tv` | `6400f731d200410008f9b339` |
@@ -2533,7 +2541,6 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | NewsY (WINP-DT7) Pittsburgh, PA | `WINPTV167.us@SD` | `tvtv.us` | `121394` |
 | Newsy (WPXN-DT7) New York, NY | `WPXNTV317.us@SD` | `tvtv.us` | `121325` |
 | NFL Channel | `NFLChannel.us@SD` | `pluto.tv` | `5ced7d5df64be98e07ed47b6` |
-| NFL Network | `NFLNetwork.us@SD` | `tvpassport.com` | `nfl-network/3349` |
 | NFL Red Zone | `NFLRedZone.us@SD` | `tvtv.us` | `89351` |
 | NFL Sunday Ticket 1 | `NFLSundayTicket1.us@SD` | `tvpassport.com` | `nfl-sunday-ticket-1/2747` |
 | NFL Sunday Ticket 10 | `NFLSundayTicket10.us@SD` | `tvpassport.com` | `nfl-sunday-ticket-10/2756` |
@@ -2652,7 +2659,6 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | PBS (WCNY-TV) Syracuse, NY | `WCNYTV241.us@HD` | `tvtv.us` | `32074` |
 | PBS (WCVE-DT) Richmond, VA | `WCVETV231.us@HD` | `tvtv.us` | `43782` |
 | PBS (WDCQ) Flint, MI | `WDCQTV191.us@HD` | `tvpassport.com` | `pbs-wdcq-flint-mi/9042` |
-| PBS (WEDH-DT1) Hartford, CT | `WEDH651.us@SD` | `tvtv.us` | `53126` |
 | PBS (WETA) HD Washington, DC | `WETATV261.us@HD` | `tvpassport.com` | `pbs-weta-hd-washington-dc/8180` |
 | PBS (WETK) Colchester, VT | `WETK331.us@HD` | `tvpassport.com` | `pbs-wetk-colchester-vt/102` |
 | PBS (WFSU1) Tallahassee, FL | `WFSUTV111.us@HD` | `tvtv.us` | `35387` |
@@ -2854,7 +2860,7 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | Retro TV (WXNY-LD4) New York, NY | `WXNYLD4.us@SD` | `tvtv.us` | `16446` |
 | Retro TV (WYBN-LD2) Albany, NY | `WYBNLD142.us@SD` | `tvtv.us` | `11906` |
 | RetroCrush | `RetroCrush.us@SD` | `plex.tv` | `5ef4e1b40d9ad000423c442a` |
-| RetroPlex East | `RetroPlex.us@East` | `tvtv.us` | `49767` |
+| RetroPlex HDTV | `RetroPlex.us@East` | `ontvtonight.com` | `us#69034710/retroplex-hdtv` |
 | RetroPlex West | `RetroPlex.us@West` | `tvtv.us` | `63179` |
 | Rev'n | `REVN.us@Eastern` | `tvtv.us` | `91119` |
 | REV'N (K26CI-DT7) Cortez, CO | `K26CID267.us@SD` | `tvtv.us` | `18226` |
@@ -2930,11 +2936,11 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | Showtime Family Zone HD - Eastern | `ShowtimeFamilyZone.us@East` | `tvpassport.com` | `showtime-family-zone-hd--eastern/7108` |
 | Showtime Next HD - Eastern | `ShowtimeNext.us@East` | `tvpassport.com` | `showtime-next-hd--eastern/7109` |
 | Showtime Next HD - Pacific | `ShowtimeNext.us@West` | `tvpassport.com` | `showtime-next-hd--pacific/20033` |
-| SHOWTIME SHOWCASE | `ShowtimeShowcase.us@East` | `tvguide.com` | `9233003805` |
+| Showtime Showcase HDTV (East) | `ShowtimeShowcase.us@East` | `ontvtonight.com` | `us#69032257/showtime-showcase-hdtv-east` |
 | Showtime Showcase West | `ShowtimeShowcase.us@West` | `tvtv.us` | `16584` |
 | Showtime West | `Showtime.us@West` | `tvtv.us` | `11117` |
-| Showtime Women - Eastern | `ShowtimeWomen.us@East` | `tvpassport.com` | `showtime-women--eastern/2273` |
 | Showtime Women HD - Pacific | `ShowtimeWomen.us@West` | `tvpassport.com` | `showtime-women-hd--pacific/19982` |
+| Showtime Women HDTV (East) | `ShowtimeWomen.us@East` | `ontvtonight.com` | `us#69037601/showtime-women-hdtv-east` |
 | SHOxBET | `ShoxBet.us@East` | `tvguide.com` | `9233017018` |
 | SHOxBET West | `ShoxBet.us@West` | `tvtv.us` | `20625` |
 | SinoVision (WMBC-DT4) Newton, NJ | `WMBCTV634.us@SD` | `tvtv.us` | `55773` |
@@ -3080,6 +3086,7 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | TBN Inspire | `TBNInspire.us@SD` | `tvtv.us` | `122276` |
 | TBS - East HD | `TBS.us@East` | `tvpassport.com` | `tbs--east-hd/6090` |
 | TBS - Pacific HD | `TBS.us@West` | `tvpassport.com` | `tbs--pacific-hd/6231` |
+| TCM West | `TCM.us@West` | `tcm.com` | `tcm-west` |
 | TCT (KAIL) Fresno, CA | `KAIL71.us@HD` | `tvtv.us` | `34443` |
 | TCT (KTNC) San Francisco, CA | `KTNCTV501.us@HD` | `tvtv.us` | `34741` |
 | Teen Mom | `TeenMom.us@SD` | `pluto.tv` | `6127e12ed140e900077e7b6f` |
@@ -3185,6 +3192,7 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | The Movie Xtra | `TheMovieChannelXtra.us@East` | `tvguide.com` | `9233011536` |
 | The Nest | `TheNest.us@SD` | `tvpassport.com` | `the-nest/14118` |
 | The New Detectives | `TheNewDetectives.us@US` | `pluto.tv` | `5aea40b35126c2157123aa64` |
+| The NFL Network HDTV | `NFLNetwork.us@SD` | `ontvtonight.com` | `us#69025686/the-nfl-network-hdtv` |
 | The Ohio Channel (WVIZ-DT2) Cleveland, OH | `WVIZ252.us@SD` | `tvtv.us` | `46488` |
 | The Pet Collective | `ThePetCollective.us@US` | `pluto.tv` | `5bb1ad55268cae539bcedb08` |
 | The Price Is Right | `ThePriceIsRight.us@HD` | `pluto.tv` | `643f035d5a0cd50008361534` |
@@ -3261,7 +3269,6 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | True Crime Network (KXTV-DT2) Sacramento, CA | `KXTV102.us@SD` | `tvtv.us` | `35360` |
 | True Crime Network (WCTV5) Tallahassee, FL | `WCTV65.us@SD` | `tvtv.us` | `118313` |
 | True Crime Network (WFAA-DT3) Dallas, TX | `WFAA83.us@SD` | `tvtv.us` | `52785` |
-| True Crime Network (WFUT-DT2) New York, NY | `WFUTDT682.us@SD` | `tvtv.us` | `67228` |
 | True Crime Network (WGBO-DT4) Chicago, IL | `WGBODT664.us@SD` | `tvtv.us` | `105328` |
 | True Crime Network (WGRZ3) Buffalo, NY | `WGRZ493.us@SD` | `tvtv.us` | `64270` |
 | True Crime Network (WKYC-DT2) Cleveland, OH | `WKYC32.us@SD` | `tvtv.us` | `42697` |
@@ -3355,8 +3362,8 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | UniMás (WFTY) Smithtown, NY | `WFTYDT671.us@SD` | `tvpassport.com` | `unimas-wfty-smithtown-ny/1961` |
 | UniMás (WFUT) New York, NY | `WFUTDT681.us@HD` | `tvpassport.com` | `unimas-wfut-new-york-ny/1776` |
 | UniMás 29 (WRCF-CD1) Orlando, FL | `WRCFCD291.us@HD` | `tvtv.us` | `83296` |
-| UniMás Este | `UniMas.us@East` | `tvtv.us` | `29058` |
-| Unimas West (National Feed) | `UniMas.us@West` | `tvtv.us` | `31541` |
+| UniMás HDTV (East) | `UniMas.us@West` | `ontvtonight.com` | `us#371340535/unimas-hdtv-east` |
+| UniMás HDTV (Pacific) | `UniMas.us@East` | `ontvtonight.com` | `us#371340534/unimas-hdtv-pacific` |
 | Universal Crime | `UniversalCrime.us@East` | `pluto.tv` | `6549341853fc9700083901ac` |
 | Universal Kids (Off-Air) | `UniversalKids.us@East` | `tvguide.com` | `9233003660` |
 | Univision - Eastern Feed HD | `Univision.us@East` | `tvpassport.com` | `univision--eastern-feed-hd/8136` |
@@ -3394,6 +3401,7 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | Vision Latina (KCYM-LD) Des Moines, IA | `KCYMLD441.us@SD` | `tvpassport.com` | `newsmax-tv-kcym-ld-des-moines-ia/26376` |
 | Vme Kids | `VmeKids.us@SD` | `tvtv.us` | `70830` |
 | VSiN | `VSiN.us@SD` | `tvtv.us` | `108970` |
+| WABC Localish HDTV | `WABCTV72.us@SD` | `ontvtonight.com` | `us#69025698/wabc-localish-hdtv` |
 | WACP4 (WACP-DT1) Atlantic City, NJ | `WACP41.us@HD` | `tvtv.us` | `75909` |
 | WAMI HDTV UniMás 69 | `WAMIDT691.us@HD` | `ontvtonight.com` | `us#69025362/wami-hdtv-unimas-69` |
 | Wanted: Dead or Alive | `WantedDeadorAlive.us@SD` | `plex.tv` | `61ddcc6023daf618ed44c29f` |
@@ -3416,6 +3424,7 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | Weather on the 15s (WPDE-DT4) Florence, SC | `WPDETV154.us@SD` | `tvtv.us` | `103850` |
 | WeatherNation | `WeatherNation.us@SD` | `tvpassport.com` | `weathernation/13501` |
 | WeatherSpy | `WeatherSpy.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ3400014LK` |
+| WEDHDT | `WEDH651.us@SD` | `i.mjh.nz` | `PBS/all#WEDH` |
 | WEDUDT | `WEDU31.us@HD` | `i.mjh.nz` | `PBS/all#WEDU` |
 | Weeds & Nurse Jackie | `WeedsNurseJackie.us` | `plex.tv` | `66915d35086cb6d46eae12c8` |
 | Weeds & Nurse Jackie | `WeedsNurseJackie.us@SD` | `xumo.tv` | `150#99951535` |
@@ -3427,8 +3436,10 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | WETA UK (WETA-DT2) Washington D.C. | `WETATV262.us@HD` | `tvtv.us` | `21526` |
 | WETPDT | `WETPTV21.us@HD` | `i.mjh.nz` | `PBS/all#WETP` |
 | WFDC HDTV Univision 14 | `WFDCDT501.us@HD` | `ontvtonight.com` | `us#69033219/wfdc-hdtv-univision-14` |
+| WFLX HDTV | `WFLX291.us@HD` | `ontvtonight.com` | `us#69022883/wflx-hdtv` |
 | WFMZ Weathers (WFMZ-DT2) Allentown, PA | `WFMZTV692.us@SD` | `tvtv.us` | `35859` |
 | WFMZ-Allentown, PA HD | `WFMZTV691.us@HD` | `tvpassport.com` | `wfmz-allentown-pa-hd/7787` |
+| WFUT True Crime Network HDTV | `WFUTDT682.us@SD` | `ontvtonight.com` | `us#1768444550/wfut-true-crime-network-hdtv` |
 | WFWADT | `WFWA391.us@HD` | `i.mjh.nz` | `PBS/all#WFWA` |
 | WGBHDT | `WGBHTV441.us@HD` | `i.mjh.nz` | `PBS/all#WGBH` |
 | WGBYDT | `WGBYTV571.us@HD` | `i.mjh.nz` | `PBS/all#WGBY` |
@@ -3451,6 +3462,7 @@ Sources in this file: tvpassport.com 1399, tvguide.com 46, tvtv.us 1516, ontvton
 | WKLEDT | `WKLE461.us@HD` | `i.mjh.nz` | `PBS/all#WKLE` |
 | WKNODT | `WKNO101.us@HD` | `i.mjh.nz` | `PBS/all#WKNO` |
 | WKYUDT | `WKYUTV241.us@HD` | `i.mjh.nz` | `PBS/all#WKYU` |
+| WLIWDT4 All Arts HDTV | `WLIWDT4.us@SD` | `ontvtonight.com` | `us#7554721230/wliwdt4-all-arts-hdtv` |
 | WLJTDT | `WLJT111.us@HD` | `i.mjh.nz` | `PBS/all#WLJT` |
 | WLNY TV10/55, Riverhead, NY | `WLNYTV551.us@HD` | `tvpassport.com` | `wlny-tv1055-riverhead-ny/9574` |
 | WLPBDT | `WLPBTV271.us@HD` | `i.mjh.nz` | `PBS/all#WLPB` |

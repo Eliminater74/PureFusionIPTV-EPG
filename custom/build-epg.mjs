@@ -4,10 +4,12 @@ import zlib from 'node:zlib'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { assertChannelList, readChannelFile } from './channels-file.mjs'
+import { applyAliases, readAliases } from './apply-aliases.mjs'
 import { reportValidation, validateGuideFile } from './validate-guide.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const channelsPath = path.join(root, 'custom', 'usa.channels.xml')
+const aliasesPath = path.join(root, 'custom', 'usa.aliases.json')
 const tempGuidePath = path.join(root, 'temp', 'purefusion-guide.xml')
 const publicDir = path.join(root, 'public')
 const guidePath = path.join(publicDir, 'guide.xml')
@@ -55,6 +57,20 @@ if (grab.status !== 0) {
   process.exit(grab.status || 1)
 }
 
+const scraped = validateGuideFile(tempGuidePath, channelsPath)
+reportValidation(scraped)
+if (!scraped.ok) {
+  console.error('validation failed, so the published files were left unchanged')
+  process.exit(1)
+}
+
+const aliases = readAliases(aliasesPath)
+const aliased = applyAliases(fs.readFileSync(tempGuidePath, 'utf8'), aliases)
+if (aliased.addedChannels) {
+  fs.writeFileSync(tempGuidePath, aliased.xml)
+  console.log(`added ${aliased.addedChannels} playlist alias channels and ${aliased.addedProgrammes} programmes`)
+}
+
 const result = validateGuideFile(tempGuidePath, channelsPath)
 reportValidation(result)
 if (!result.ok) {
@@ -70,9 +86,12 @@ const status = {
   status: 'ok',
   channelCount: result.channelCount,
   programCount: result.programCount,
+  scrapedChannelCount: scraped.channelCount,
+  aliasChannelCount: aliased.addedChannels,
   daysRequested: days,
   maxConnections,
   channelsFile: 'custom/usa.channels.xml',
+  aliasesFile: 'custom/usa.aliases.json',
   sites,
   bytes: result.bytes
 }
