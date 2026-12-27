@@ -18,7 +18,7 @@ on:
     - cron: "0 18 * * *"
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -45,6 +45,19 @@ jobs:
 
       - name: Test channel matching
         run: npm run purefusion:test
+
+      - name: Download channel logo files
+        run: npm run purefusion:logo-files
+
+      - name: Commit refreshed logo files
+        run: |
+          git add logos
+          if git diff --cached --quiet; then
+            echo "Logo folder is unchanged"
+          else
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: refresh channel logo files"
+            git push
+          fi
 
       - name: Generate and validate the USA guide
         run: npm run purefusion:epg
