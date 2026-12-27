@@ -9,6 +9,7 @@ Paste the gzip URL into PureFusionIPTV as an XMLTV source, and into IPTVEditor a
 - Gzip guide: https://eliminater74.github.io/PureFusionIPTV-EPG/guide.xml.gz
 - Plain XML guide: https://eliminater74.github.io/PureFusionIPTV-EPG/guide.xml
 - Build status: https://eliminater74.github.io/PureFusionIPTV-EPG/status.json
+- Logo catalog: https://eliminater74.github.io/PureFusionIPTV-EPG/logos.json
 - Site index: https://eliminater74.github.io/PureFusionIPTV-EPG/
 
 `guide.xml.gz` is the guide players should use. The plain XML is the same listings and is much larger. The `github-pages.zip` file on the Actions run is GitHub's internal deploy package, not the guide.
@@ -23,7 +24,7 @@ Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as alia
 
 Sources: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
 
-The full channel table is in [`custom/CHANNELS.md`](custom/CHANNELS.md). Channel logos come from the iptv-org database and are copied onto playlist alias ids.
+The full channel table is in [`custom/CHANNELS.md`](custom/CHANNELS.md). Channel logos come from the iptv-org database and are copied onto playlist alias ids. PureFusionIPTV can load the same logos from the catalog URL above. The catalog lists only HTTPS PNG, JPEG, WebP, and GIF images.
 
 ## Upstream EPG tools
 
