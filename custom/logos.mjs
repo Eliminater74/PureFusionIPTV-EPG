@@ -16,7 +16,7 @@ export function loadLogoIndex() {
   const logosByStream = new Map()
 
   for (const logo of logos) {
-    if (logo.in_use === false || !logo.url) continue
+    if (logo.in_use === false || !isAppLogoUrl(logo.url)) continue
     const keys = [logo.feed ? `${logo.channel}@${logo.feed}` : logo.channel]
     for (const key of keys) {
       if (!logosByStream.has(key)) logosByStream.set(key, [])
@@ -73,14 +73,29 @@ export function countIcons(xml) {
   return count
 }
 
+export function isAppLogoUrl(url) {
+  try {
+    const parsed = new URL(String(url || ''))
+    if (parsed.protocol !== 'https:' || parsed.username || parsed.password || parsed.hash) return false
+    if (!parsed.hostname || (parsed.port && parsed.port !== '443')) return false
+    const file = parsed.pathname.split('/').pop() || ''
+    const dot = file.lastIndexOf('.')
+    if (dot < 0 || dot === file.length - 1) return false
+    return ['png', 'jpg', 'jpeg', 'webp', 'gif'].includes(file.slice(dot + 1).toLowerCase())
+  } catch {
+    return false
+  }
+}
+
 function pickLogo(logos) {
-  if (!logos.length) return null
-  return [...logos].sort((a, b) => score(b) - score(a))[0]
+  const usable = logos.filter(logo => isAppLogoUrl(logo.url))
+  if (!usable.length) return null
+  return [...usable].sort((a, b) => score(b) - score(a))[0]
 }
 
 function score(logo) {
   let value = 0
-  if (logo.format === 'SVG' || logo.format === 'PNG') value += 3
+  if (logo.format === 'PNG' || logo.format === 'JPEG' || logo.format === 'WebP') value += 3
   if ((logo.width || 0) >= 200) value += 2
   if ((logo.tags || []).includes('horizontal')) value += 1
   return value

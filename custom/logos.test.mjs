@@ -1,10 +1,13 @@
 import assert from 'node:assert/strict'
 import { applyAliases } from './apply-aliases.mjs'
-import { applyLogos, resolveLogo } from './logos.mjs'
+import { applyLogos, isAppLogoUrl, resolveLogo } from './logos.mjs'
 
 const index = {
   logosByStream: new Map([
-    ['History.us', [{ url: 'https://example.com/history.png', format: 'PNG', width: 500, tags: [] }]],
+    ['History.us', [
+      { url: 'https://example.com/history.svg', format: 'SVG', width: 500, tags: [] },
+      { url: 'https://example.com/history.png', format: 'PNG', width: 500, tags: [] }
+    ]],
     ['ABC.us@KABCTV', [{ url: 'https://example.com/kabc.png', format: 'PNG', width: 960, tags: [] }]],
     ['Fox.us@KHBBLD', [{ url: 'https://example.com/fox.png', format: 'PNG', width: 200, tags: [] }]]
   ]),
@@ -14,6 +17,8 @@ const index = {
   ]
 }
 
+assert.equal(isAppLogoUrl('https://example.com/history.svg'), false)
+assert.equal(isAppLogoUrl('http://example.com/history.png'), false)
 assert.equal(resolveLogo('History.us@East', 'History', index), 'https://example.com/history.png')
 assert.equal(resolveLogo('KABCTV71.us@HD', 'ABC (KABC) Los Angeles, CA HD', index), 'https://example.com/kabc.png')
 assert.equal(resolveLogo('KHBBLD211.us@HD', 'ABC (KHBB) Helena, MT HD', index), '')
