@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { assertChannelList, readChannelFile } from './channels-file.mjs'
 import { applyAliases, assertAliases, readAliases } from './apply-aliases.mjs'
 import { applyLogos, countIcons, loadLogoIndex } from './logos.mjs'
+import { buildLogoCatalog } from './write-logo-catalog.mjs'
 import { reportValidation, validateGuideFile } from './validate-guide.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -16,6 +17,7 @@ const publicDir = path.join(root, 'public')
 const guidePath = path.join(publicDir, 'guide.xml')
 const gzipPath = path.join(publicDir, 'guide.xml.gz')
 const statusPath = path.join(publicDir, 'status.json')
+const logoCatalogPath = path.join(publicDir, 'logos.json')
 
 const days = boundedInteger('DAYS', 7, 1, 14)
 const maxConnections = boundedInteger('MAX_CONNECTIONS', 5, 1, 5)
@@ -77,6 +79,12 @@ if (!scraped.ok) {
 const logoIndex = loadLogoIndex()
 if (!logoIndex) {
   console.error('temp/data/logos.json and feeds.json are missing, so channel logos were left as scraped')
+  process.exit(1)
+}
+const logoCatalog = buildLogoCatalog(channels, aliases, logoIndex)
+if (!logoCatalog.length) {
+  console.error('the logo catalog is empty, so the published files were left unchanged')
+  process.exit(1)
 }
 const logos = applyLogos(fs.readFileSync(tempGuidePath, 'utf8'), channels, logoIndex)
 if (logos.filled) {
@@ -111,6 +119,7 @@ const status = {
   aliasCount: aliases.length,
   logoCount,
   logosFilledFromDatabase: logos.filled,
+  logoCatalogCount: logoCatalog.length,
   daysRequested: days,
   maxConnections,
   durationMs: Date.now() - startedAt,
@@ -125,11 +134,13 @@ fs.mkdirSync(publicDir, { recursive: true })
 writeAtomically(guidePath, xml)
 writeAtomically(gzipPath, gzip)
 writeAtomically(statusPath, `${JSON.stringify(status, null, 2)}\n`)
+writeAtomically(logoCatalogPath, `${JSON.stringify(logoCatalog)}\n`)
 fs.rmSync(tempGuidePath, { force: true })
 
 console.log(`published ${path.relative(root, guidePath)}`)
 console.log(`published ${path.relative(root, gzipPath)}`)
 console.log(`published ${path.relative(root, statusPath)}`)
+console.log(`published ${path.relative(root, logoCatalogPath)} (${logoCatalog.length} logos)`)
 
 function boundedInteger(name, fallback, min, max) {
   const raw = process.env[name]

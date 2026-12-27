@@ -4,3 +4,5 @@ guide.xml.partial
 guide.xml.gz.partial
 status.json
 status.json.partial
+logos.json
+logos.json.partial

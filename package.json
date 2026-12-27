@@ -20,6 +20,7 @@
     "purefusion:lineup": "node custom/build-usa-lineup.mjs",
     "purefusion:channels-doc": "node custom/write-channels-doc.mjs",
     "purefusion:aliases": "node custom/map-playlist-aliases.mjs",
+    "purefusion:logos": "node custom/write-logo-catalog.mjs",
     "purefusion:test": "node custom/match-channels.test.mjs && node custom/logos.test.mjs",
     "purefusion:epg": "node custom/build-epg.mjs",
     "purefusion:validate": "node custom/validate-guide.mjs",

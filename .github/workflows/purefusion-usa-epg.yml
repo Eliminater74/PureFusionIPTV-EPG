@@ -57,6 +57,7 @@ jobs:
           test -s public/guide.xml
           test -s public/guide.xml.gz
           test -s public/status.json
+          test -s public/logos.json
           node custom/validate-guide.mjs public/guide.xml
 
       - name: Setup GitHub Pages

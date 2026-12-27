@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { applyAliases } from './apply-aliases.mjs'
 import { applyLogos, isAppLogoUrl, resolveLogo } from './logos.mjs'
+import { buildLogoCatalog } from './write-logo-catalog.mjs'
 
 const index = {
   logosByStream: new Map([
@@ -42,5 +43,17 @@ const aliased = applyAliases(
   [{ id: 'History.us', xmltv_id: 'History.us@East', name: 'History' }]
 )
 assert.match(aliased.xml, /channel id="History.us"><display-name>History<\/display-name><icon src="https:\/\/example.com\/history.png"\/>/)
+
+const catalog = buildLogoCatalog(
+  [{ xmltv_id: 'History.us@East', name: 'History' }],
+  [{ id: 'History.us', xmltv_id: 'History.us@East', name: 'HISTORY' }],
+  index
+)
+assert.deepEqual(
+  catalog.map(row => row.id),
+  ['History.us', 'History.us@East']
+)
+assert.equal(catalog.find(row => row.id === 'History.us').logo, 'https://example.com/history.png')
+assert.deepEqual(catalog.find(row => row.id === 'History.us').alt_names, ['History'])
 
 console.log('logos tests passed')
