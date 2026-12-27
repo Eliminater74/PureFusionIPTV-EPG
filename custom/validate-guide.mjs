@@ -6,7 +6,7 @@ import { MIN_CHANNEL_RATIO, MIN_GUIDE_BYTES, validateGuideXml } from './guide-xm
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
-export function validateGuideFile(guidePath, channelsPath) {
+export function validateGuideFile(guidePath, channelsPath, options = {}) {
   if (!fs.existsSync(guidePath)) {
     return {
       ok: false,
@@ -24,7 +24,7 @@ export function validateGuideFile(guidePath, channelsPath) {
     expectedChannels,
     minBytes: numberFromEnv('MIN_GUIDE_BYTES', MIN_GUIDE_BYTES),
     minChannelRatio: numberFromEnv('MIN_CHANNEL_RATIO', MIN_CHANNEL_RATIO),
-    allowAliasChannels: true
+    allowAliasChannels: Boolean(options.allowAliasChannels)
   })
 
   return { ...result, expectedChannels: expectedChannels ?? 0 }
@@ -59,7 +59,7 @@ const invokedDirectly = process.argv[1]
 if (invokedDirectly) {
   const guidePath = path.resolve(root, process.argv[2] || 'public/guide.xml')
   const channelsPath = path.resolve(root, process.argv[3] || 'custom/usa.channels.xml')
-  const result = validateGuideFile(guidePath, channelsPath)
+  const result = validateGuideFile(guidePath, channelsPath, { allowAliasChannels: true })
   reportValidation(result)
   process.exit(result.ok ? 0 : 1)
 }

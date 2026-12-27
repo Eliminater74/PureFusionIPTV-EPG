@@ -43,6 +43,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Test channel matching
+        run: npm run purefusion:test
+
       - name: Generate and validate the USA guide
         run: npm run purefusion:epg
         env:

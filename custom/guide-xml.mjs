@@ -1,7 +1,7 @@
 import { XmlDocument } from 'libxml2-wasm'
 
 export const MIN_GUIDE_BYTES = 8192
-export const MIN_CHANNEL_RATIO = 0.5
+export const MIN_CHANNEL_RATIO = 0.8
 
 export function validateGuideXml(xml, options = {}) {
   const minBytes = options.minBytes ?? MIN_GUIDE_BYTES

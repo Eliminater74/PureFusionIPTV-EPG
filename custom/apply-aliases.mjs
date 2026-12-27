@@ -3,12 +3,26 @@ import fs from 'node:fs'
 export function applyAliases(xml, aliases) {
   if (!aliases.length) return { xml, addedChannels: 0, addedProgrammes: 0 }
 
-  const existingIds = new Set([...xml.matchAll(/<channel\b[^>]*\bid="([^"]+)"/g)].map(match => decode(match[1])))
+  const existingIds = new Set()
+  for (const match of xml.matchAll(/<channel\b[^>]*\bid="([^"]+)"/g)) {
+    existingIds.add(decode(match[1]))
+  }
+
   const programmesByChannel = new Map()
-  for (const match of xml.matchAll(/<programme\b[^>]*\bchannel="([^"]+)"[\s\S]*?<\/programme>/g)) {
-    const channelId = decode(match[1])
-    if (!programmesByChannel.has(channelId)) programmesByChannel.set(channelId, [])
-    programmesByChannel.get(channelId).push(match[0])
+  let pos = 0
+  while (pos < xml.length) {
+    const start = xml.indexOf('<programme', pos)
+    if (start < 0) break
+    const end = xml.indexOf('</programme>', start)
+    if (end < 0) break
+    const block = xml.slice(start, end + '</programme>'.length)
+    const channelMatch = block.match(/\bchannel="([^"]+)"/)
+    if (channelMatch) {
+      const channelId = decode(channelMatch[1])
+      if (!programmesByChannel.has(channelId)) programmesByChannel.set(channelId, [])
+      programmesByChannel.get(channelId).push(block)
+    }
+    pos = end + '</programme>'.length
   }
 
   const channelBlocks = []
@@ -45,6 +59,27 @@ export function readAliases(filepath) {
   if (!fs.existsSync(filepath)) return []
   const parsed = JSON.parse(fs.readFileSync(filepath, 'utf8'))
   return Array.isArray(parsed) ? parsed : []
+}
+
+export function assertAliases(aliases, channels) {
+  const errors = []
+  const lineupIds = new Set(channels.map(channel => channel.xmltv_id))
+  const seen = new Set()
+
+  if (!aliases.length) errors.push('alias list is empty')
+
+  aliases.forEach((alias, index) => {
+    const label = alias?.id || `alias ${index + 1}`
+    if (!alias?.id) errors.push(`${label}: missing id`)
+    if (!alias?.xmltv_id) errors.push(`${label}: missing xmltv_id`)
+    if (alias?.id && seen.has(alias.id)) errors.push(`${label}: duplicate alias id`)
+    if (alias?.id) seen.add(alias.id)
+    if (alias?.xmltv_id && !lineupIds.has(alias.xmltv_id)) {
+      errors.push(`${label}: ${alias.xmltv_id} is not in custom/usa.channels.xml`)
+    }
+  })
+
+  return errors
 }
 
 function escapeXml(value) {
