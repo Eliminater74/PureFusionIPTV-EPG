@@ -18,6 +18,7 @@
     "grab": "node -r @swc-node/register scripts/commands/epg/grab.ts",
     "purefusion:find-channel": "node custom/find-channel.mjs",
     "purefusion:lineup": "node custom/build-usa-lineup.mjs",
+    "purefusion:channels-doc": "node custom/write-channels-doc.mjs",
     "purefusion:aliases": "node custom/map-playlist-aliases.mjs",
     "purefusion:test": "node custom/match-channels.test.mjs",
     "purefusion:epg": "node custom/build-epg.mjs",

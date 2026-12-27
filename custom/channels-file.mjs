@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import { isUsaXmltvId } from './match-channels.mjs'
 
 const channelPattern = /<channel\b([^>]*)>([^<]*)<\/channel>/g
 const attributePattern = /([A-Za-z_][\w:.-]*)="([^"]*)"/g
@@ -43,8 +44,8 @@ export function assertChannelList(channels) {
       if (!channel[key]) errors.push(`${label}: missing ${key}`)
     }
 
-    if (channel.xmltv_id && countryCode(channel.xmltv_id) !== 'us') {
-      errors.push(`${label}: ${channel.xmltv_id} is not a .us iptv-org id`)
+    if (channel.xmltv_id && !isUsaXmltvId(channel.xmltv_id)) {
+      errors.push(`${label}: ${channel.xmltv_id} is not a USA iptv-org id`)
     }
 
     if (channel.xmltv_id) {

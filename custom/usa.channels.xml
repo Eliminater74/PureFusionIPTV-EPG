@@ -4,6 +4,7 @@
   <channel site="tvtv.us" site_id="47121" lang="en" xmltv_id="KMTPTV501.us@HD">(KMTP) San Francisco, CA</channel>
   <channel site="tvtv.us" site_id="83166" lang="en" xmltv_id="AdultSwim.us@East">[adult swim]East</channel>
   <channel site="tvtv.us" site_id="110135" lang="en" xmltv_id="AdultSwim.us@West">[adult swim]West</channel>
+  <channel site="pluto.tv" site_id="62ba60f059624e000781c436" lang="en" xmltv_id="00sReplay.us@SD">00s Replay</channel>
   <channel site="plex.tv" site_id="5fd115bab7ef8d002dcf181d" lang="en" xmltv_id="24HourFreeMovies.us@SD">24 Hour Free Movies</channel>
   <channel site="tvtv.us" site_id="12531" lang="en" xmltv_id="K05FWD73.us@SD">360 North (K05FW-D3) Girdwood, AK</channel>
   <channel site="plex.tv" site_id="6745dca72832b870acf53220" lang="en" xmltv_id="365BLK.us@SD">365BLK [FAST]</channel>
@@ -20,9 +21,11 @@
   <channel site="tvtv.us" site_id="32822" lang="en" xmltv_id="KSTCTV52.us@HD">45tv (KSTC-DT2) St Paul, MN</channel>
   <channel site="pluto.tv" site_id="6176f39e709f160007ec61c3" lang="en" xmltv_id="48Hours.us@SD">48 Hours</channel>
   <channel site="tvtv.us" site_id="25620" lang="en" xmltv_id="5StarMax.us@East">5 StarMax East</channel>
-  <channel site="plex.tv" site_id="6827b9579beea89c38b6df55" lang="en" xmltv_id="50CentAction.us@SD">50 Cent Action</channel>
+  <channel site="pluto.tv" site_id="68487fb3f212bedacf5a53e3" lang="en" xmltv_id="50CentAction.us@SD">50 Cent Action</channel>
   <channel site="pluto.tv" site_id="5f4d878d3d19b30007d2e782" lang="en" xmltv_id="70sCinema.us@SD">70s Cinema</channel>
   <channel site="pluto.tv" site_id="5ca525b650be2571e3943c63" lang="en" xmltv_id="80sRewind.us@SD">80s Rewind</channel>
+  <channel site="pluto.tv" site_id="6452c814939a590008567a3b" lang="en" xmltv_id="90sKids.us@SD">90&apos;s Kids</channel>
+  <channel site="pluto.tv" site_id="6452c77ed3fdde00080eb3a8" lang="en" xmltv_id="90sKidsTV2.us@SD">90s Kids TV 2</channel>
   <channel site="pluto.tv" site_id="5f4d86f519358a00072b978e" lang="en" xmltv_id="90sThrowback.us@SD">90s Throwback</channel>
   <channel site="tvguide.com" site_id="9200004889" lang="en" xmltv_id="AE.us@East">A&amp;E</channel>
   <channel site="plex.tv" site_id="5f74cf7effbe690040689f41" lang="en" xmltv_id="Crime360.us@SD">A&amp;E Crime 360</channel>
@@ -316,9 +319,12 @@
   <channel site="plex.tv" site_id="5fc705e2a2236e002d69f36d" lang="en" xmltv_id="AMCThrillers.us@SD">AMC Thrillers</channel>
   <channel site="tvtv.us" site_id="64144" lang="en" xmltv_id="WPXOLD1.us@SD">América TeVé (WPXO-LD1) East Orange, NJ</channel>
   <channel site="tvtv.us" site_id="50180" lang="en" xmltv_id="AmericasAuctionChannel.us@SD">America&apos;s Auction Channel</channel>
+  <channel site="pluto.tv" site_id="68757c45759366af05b3b199" lang="en" xmltv_id="AmericasNextTopModel.us@SD">America&apos;s Next Top Model</channel>
   <channel site="pluto.tv" site_id="5e84f54a82f05300080e6746" lang="en" xmltv_id="AmericasTestKitchen.us@SD">America&apos;s Test Kitchen</channel>
   <channel site="pluto.tv" site_id="5e1f7da4bc7d740009831259" lang="en" xmltv_id="AmericasVoiceNews.us@SD">America&apos;s Voice News</channel>
   <channel site="tvpassport.com" site_id="american-heroes-channel/2035" lang="en" xmltv_id="AmericanHeroesChannel.us@SD">American Heroes Channel</channel>
+  <channel site="xumo.tv" site_id="200#99951318" lang="en" xmltv_id="AmericanNinjaWarrior.us@SD">American Ninja Warrior</channel>
+  <channel site="xumo.tv" site_id="250#99951140" lang="en" xmltv_id="AmericaTeVe.us@SD">AMERICATEVÉ</channel>
   <channel site="tvtv.us" site_id="77242" lang="en" xmltv_id="WBONLD91.us@HD">AMG TV (WBON-LD) Richmond, KY</channel>
   <channel site="tvtv.us" site_id="16730" lang="en" xmltv_id="K38IZD4.us@SD">AMG-TV (K38IZ-D4) Phoenix, AZ</channel>
   <channel site="tvpassport.com" site_id="amg-tv-kddc-ld6-dodge-city-ks/31082" lang="en" xmltv_id="KDDCLD236.us@SD">AMG-TV (KDDC-LD6) Dodge City, KS</channel>
@@ -327,6 +333,7 @@
   <channel site="tvtv.us" site_id="97413" lang="en" xmltv_id="KBIDLP5.us@SD">amga TV (KBID-LP5) Fresno, CA</channel>
   <channel site="tvtv.us" site_id="69858" lang="en" xmltv_id="KXLA5710.us@SD">amga TV (KXLA10) Los Angeles, CA</channel>
   <channel site="tvpassport.com" site_id="amp2/13283" lang="en" xmltv_id="AMP2.us@SD">AMP2</channel>
+  <channel site="pluto.tv" site_id="66c638726838ee00085ac20d" lang="en" xmltv_id="Andromeda.us@Spain">Andromeda</channel>
   <channel site="plex.tv" site_id="6303ca568a01b5d4dae57d0e" lang="en" xmltv_id="AngerManagementChannel.us@SD">Anger Management</channel>
   <channel site="tvpassport.com" site_id="animal-planet-us--east/645" lang="en" xmltv_id="AnimalPlanet.us@East">Animal Planet US - East</channel>
   <channel site="tvpassport.com" site_id="animal-planet-us--west/3549" lang="en" xmltv_id="AnimalPlanet.us@West">Animal Planet US - West</channel>
@@ -374,6 +381,8 @@
   <channel site="tvtv.us" site_id="77744" lang="en" xmltv_id="ATTSportsNetSouthwest.us@SD">AT&amp;T SportsNet Southwest</channel>
   <channel site="tvtv.us" site_id="81287" lang="en" xmltv_id="ATTSportsNetSouthwestPlus.us@SD">AT&amp;T SportsNet Southwest Plus</channel>
   <channel site="tvtv.us" site_id="44895" lang="en" xmltv_id="AWE.us@SD">AWE</channel>
+  <channel site="distro.tv" site_id="34009" lang="en" xmltv_id="AWEPlus.us@SD">AWE Plus</channel>
+  <channel site="pluto.tv" site_id="682e43b21295f98347710917" lang="en" xmltv_id="AWSN.us@SD">AWSN</channel>
   <channel site="tvtv.us" site_id="92053" lang="en" xmltv_id="AXSTV.us@SD">AXS TV</channel>
   <channel site="tvtv.us" site_id="98273" lang="en" xmltv_id="K46LGD1.us@SD">Azteca (K46LG) Monterey, CA</channel>
   <channel site="tvtv.us" site_id="83294" lang="en" xmltv_id="KAKZLD43.us@SD">Azteca (KAKZ-LD3) Palm Springs, CA</channel>
@@ -389,6 +398,7 @@
   <channel site="tvpassport.com" site_id="azteca-wmbc-newton-nj/11536" lang="en" xmltv_id="WMBCTV636.us@SD">Azteca (WMBC) Newton, NJ</channel>
   <channel site="tvtv.us" site_id="17341" lang="en" xmltv_id="WYAMLD512.us@SD">Azteca (WYAM-LD2) Huntsville, AL</channel>
   <channel site="tvtv.us" site_id="72288" lang="en" xmltv_id="KYAZ513.us@SD">Azteca America (KYAZ-DT3) Houston TX</channel>
+  <channel site="tvtv.us" site_id="24465" lang="en" xmltv_id="B4UMusic.in@USA">B4U Music USA</channel>
   <channel site="pluto.tv" site_id="60faffc3fbbc120007fc4376" lang="en" xmltv_id="BabySharkTV.us@SD">Baby Shark TV</channel>
   <channel site="tvtv.us" site_id="50338" lang="en" xmltv_id="BabyFirst.us@US">BabyFirst TV</channel>
   <channel site="tvtv.us" site_id="75119" lang="en" xmltv_id="BallySportsArizona.us@SD">Bally Sports Arizona</channel>
@@ -396,19 +406,30 @@
   <channel site="tvtv.us" site_id="108162" lang="en" xmltv_id="BallySportsNewOrleans.us@SD">Bally Sports New Orleans</channel>
   <channel site="tvtv.us" site_id="102061" lang="en" xmltv_id="BallySportsSanDiego.us@SD">Bally Sports San Diego</channel>
   <channel site="pluto.tv" site_id="60a3d889a5b3690008dc7fe8" lang="en" xmltv_id="BarRescue.us@SD">Bar Rescue</channel>
+  <channel site="xumo.tv" site_id="150#99951409" lang="en" xmltv_id="BarkTV.us@SD">Bark TV</channel>
+  <channel site="pluto.tv" site_id="69d7ebff029c431826bd328e" lang="en" xmltv_id="BattlestarGalactica.us@SD">Battlestar Galactica</channel>
   <channel site="plex.tv" site_id="63e63f20abacad42ed3d1acf" lang="en" xmltv_id="Baywatch.us@US">Baywatch</channel>
   <channel site="tvpassport.com" site_id="bbc-america--east-hd/11121" lang="en" xmltv_id="BBCAmerica.us@East">BBC America - East HD</channel>
   <channel site="tvpassport.com" site_id="bbc-america--west-hd/17061" lang="en" xmltv_id="BBCAmerica.us@West">BBC America - West HD</channel>
+  <channel site="pluto.tv" site_id="656535fc2c46f30008870fae" lang="en" xmltv_id="BBCEarth.uk@US">BBC Earth</channel>
   <channel site="plex.tv" site_id="630905af0417b7074a4ad95e" lang="en" xmltv_id="BBCFood.us@SD">BBC Food</channel>
   <channel site="plex.tv" site_id="6308eda9ac9983739c8a29bb" lang="en" xmltv_id="BBCHomeGarden.us@SD">BBC Home &amp; Garden</channel>
   <channel site="plex.tv" site_id="65622eddb7d737841f30a4fd" lang="en" xmltv_id="BBCTravel.us@Germany">BBC Travel</channel>
   <channel site="tvpassport.com" site_id="bein-sport-usa-hd/10854" lang="en" xmltv_id="beINSportsUSA.us@SD">beIN Sport USA HD</channel>
+  <channel site="tvtv.us" site_id="92442" lang="en" xmltv_id="beINSports3.qa@USA">beIN SPORTS 3</channel>
+  <channel site="tvtv.us" site_id="92443" lang="en" xmltv_id="beINSports4.qa@USA">beIN SPORTS 4</channel>
+  <channel site="tvtv.us" site_id="92439" lang="en" xmltv_id="beINSports5.qa@USA">beIN SPORTS 5</channel>
+  <channel site="tvtv.us" site_id="92437" lang="en" xmltv_id="beINSports6.qa@USA">beIN SPORTS 6</channel>
+  <channel site="tvtv.us" site_id="92438" lang="en" xmltv_id="beINSports7.qa@USA">beIN SPORTS 7</channel>
+  <channel site="tvtv.us" site_id="92436" lang="en" xmltv_id="beINSports8.qa@USA">beIN SPORTS 8</channel>
   <channel site="tvtv.us" site_id="97134" lang="en" xmltv_id="KSKJCD451.us@SD">beIN Sports Xtra (KSKJ-CD) Los Angeles, CA</channel>
   <channel site="tvtv.us" site_id="122816" lang="en" xmltv_id="beINSPORTSXTRAenEspanol.us@SD">beIN Sports Xtra En Espanol</channel>
   <channel site="tvtv.us" site_id="113143" lang="en" xmltv_id="beINSPORTSXTRA.us@SD">beIN Sports Xtra USA</channel>
   <channel site="pluto.tv" site_id="5ebc8688f3697d00072f7cf8" lang="en" xmltv_id="BellatorMMA.us@SD">Bellator MMA</channel>
+  <channel site="pluto.tv" site_id="60f760bbdf090700075d7bfe" lang="en" xmltv_id="BestofDrPhil.us@SD">Best of Dr. Phil</channel>
   <channel site="pluto.tv" site_id="58af4c093a41ca9d4ecabe96" lang="en" xmltv_id="BlackCinema.us@SD">BET Cinema</channel>
   <channel site="pluto.tv" site_id="60f85644a9493e0007a1f035" lang="en" xmltv_id="BETClassicsPlutoTV.us@France">BET Classics</channel>
+  <channel site="pluto.tv" site_id="68c32d88f56983aba40052bd" lang="en" xmltv_id="BETComedyMovies.us@SD">BET Comedy Movies</channel>
   <channel site="tvpassport.com" site_id="bet-gospel/6191" lang="en" xmltv_id="BETGospel.us@SD">BET Gospel</channel>
   <channel site="tvpassport.com" site_id="bet-hd--eastern-feed/6205" lang="en" xmltv_id="BET.us@East">BET HD - Eastern Feed</channel>
   <channel site="tvpassport.com" site_id="bet-hd--pacific-feed/6561" lang="en" xmltv_id="BET.us@West">BET HD - Pacific Feed</channel>
@@ -416,9 +437,13 @@
   <channel site="tvpassport.com" site_id="bet-jams/2113" lang="en" xmltv_id="BETJams.us@SD">BET Jams</channel>
   <channel site="pluto.tv" site_id="5ca670f6593a5d78f0e85aed" lang="en" xmltv_id="BETPlutoTV.us@US">BET Pluto TV</channel>
   <channel site="tvpassport.com" site_id="bet-soul/3229" lang="en" xmltv_id="BETSoul.us@SD">BET Soul</channel>
+  <channel site="pluto.tv" site_id="61326275b3c86a00078e4833" lang="en" xmltv_id="BETThrowbacks.us@SD">BET Throwbacks</channel>
+  <channel site="pluto.tv" site_id="663946c1b18d700008d9c168" lang="en" xmltv_id="BETVisionaries.us@SD">BET Visionaries</channel>
   <channel site="pluto.tv" site_id="5f7796e470510900070d4e3d" lang="en" xmltv_id="BeverlyHillbillies.us@US">Beverly Hillbillies</channel>
   <channel site="pluto.tv" site_id="5f4d83e0a382c00007bc02e7" lang="en" xmltv_id="BeverlyHills90210.us@Germany">Beverly Hills 90210</channel>
   <channel site="plex.tv" site_id="64f101b1c4b308f2fe3e7c0c" lang="en" xmltv_id="BeyondBeliefFactorFiction.us@UK">Beyond Belief</channel>
+  <channel site="pluto.tv" site_id="687ff00ff6bc08130f16ab81" lang="en" xmltv_id="BeyondtheGates.us@SD">Beyond the Gates</channel>
+  <channel site="pluto.tv" site_id="6661f11a41af6400080e90d8" lang="en" xmltv_id="BigBrother.us@SD">Big Brother</channel>
   <channel site="tvpassport.com" site_id="big-ten-network--alternate/11580" lang="en" xmltv_id="BigTenNetworkAlternate.us@SD">Big Ten Network - Alternate</channel>
   <channel site="tvpassport.com" site_id="big-ten-network-hd/4500" lang="en" xmltv_id="BigTenNetwork.us@SD">Big Ten Network HD</channel>
   <channel site="tvpassport.com" site_id="big-ten-network-overflow-1/8822" lang="en" xmltv_id="BigTenNetworkOverflow1.us@SD">Big Ten Network Overflow 1</channel>
@@ -428,6 +453,7 @@
   <channel site="plex.tv" site_id="6334a8e48a7b2a349d903b8c" lang="en" xmltv_id="BilliardTV.us@SD">Billiard TV</channel>
   <channel site="tvtv.us" site_id="66978" lang="en" xmltv_id="KFLALD84.us@SD">Biz-TV (KFLA-LD4) Los Angeles, CA</channel>
   <channel site="tvtv.us" site_id="73856" lang="en" xmltv_id="KVHFLD46.us@SD">Biz-TV (KVHF-LD6) Fresno, CA</channel>
+  <channel site="pluto.tv" site_id="686d61503484d6073283059d" lang="en" xmltv_id="BlackFamilySitcoms.us@SD">Black Family Sitcoms</channel>
   <channel site="pluto.tv" site_id="5d51e2bceca5b4b2c0e06c50" lang="en" xmltv_id="BlackInkCrew.us@SD">Black Ink Crew</channel>
   <channel site="plex.tv" site_id="62280644c9f485cc7afe8c48" lang="en" xmltv_id="BlackPix.us@SD">BlackPix</channel>
   <channel site="pluto.tv" site_id="5e46fba0c43b0d00096e5ac1" lang="en" xmltv_id="BlazeLive.us@SD">Blaze Live</channel>
@@ -437,6 +463,8 @@
   <channel site="pluto.tv" site_id="54ff7ba69222cb1c2624c584" lang="en" xmltv_id="BloombergTV.us@Plus">Bloomberg TV+</channel>
   <channel site="pluto.tv" site_id="61b3b8c645b45d0007a9bb8d" lang="en" xmltv_id="BlueBloods.us@SD">Blue Bloods</channel>
   <channel site="tvtv.us" site_id="87904" lang="en" xmltv_id="KBTVCD84.us@SD">Bold TV (KBTV-CD4) Sacramento, CA</channel>
+  <channel site="pluto.tv" site_id="68e9913c4a666b9054849832" lang="en" xmltv_id="Bonanza.us@SD">Bonanza</channel>
+  <channel site="plex.tv" site_id="69ae4f38e657bab5f7a9b7ec" lang="en" xmltv_id="BondiRescue.us@CA">Bondi Rescue</channel>
   <channel site="tvpassport.com" site_id="boomerang-hd/16413" lang="en" xmltv_id="Boomerang.us@SD">Boomerang HD</channel>
   <channel site="plex.tv" site_id="61f9a37f43ec158c3a3eb292" lang="en" xmltv_id="Boston25Now.us@SD">Boston 25 News</channel>
   <channel site="tvtv.us" site_id="73067" lang="en" xmltv_id="Bounce.us@SD">Bounce</channel>
@@ -500,6 +528,7 @@
   <channel site="tvtv.us" site_id="24023" lang="en" xmltv_id="KWHY631.us@HD">Canal 22 (KWHY-TV) Los Angeles, CA</channel>
   <channel site="tvtv.us" site_id="65819" lang="en" xmltv_id="KTNCTV502.us@HD">Canal de La Fe (KTNC-TV2) San Francisco, CA</channel>
   <channel site="tvtv.us" site_id="55567" lang="en" xmltv_id="WRNNTV93.us@SD">Canal de La Fe (WRNN-DT3) New York, NY</channel>
+  <channel site="pluto.tv" site_id="65244c403fd33c0008ffff31" lang="en" xmltv_id="CarChase.us@SD">Car Chase</channel>
   <channel site="tvpassport.com" site_id="carstv-hd/18803" lang="en" xmltv_id="CarsTV.us@SD">Cars.TV HD</channel>
   <channel site="tvpassport.com" site_id="cartoon-network-usa-hd--eastern/6917" lang="en" xmltv_id="CartoonNetwork.us@East">Cartoon Network USA HD - Eastern</channel>
   <channel site="tvpassport.com" site_id="cartoon-network-usa-hd--pacific/8880" lang="en" xmltv_id="CartoonNetwork.us@West">Cartoon Network USA HD - Pacific</channel>
@@ -748,19 +777,22 @@
   <channel site="tvpassport.com" site_id="cbs-wymt-hazard-ky-hd/6117" lang="en" xmltv_id="WYMTTV571.us@HD">CBS (WYMT) Hazard, KY HD</channel>
   <channel site="tvpassport.com" site_id="cbs-wyou-scranton-pa-hd/7535" lang="en" xmltv_id="WYOU221.us@HD">CBS (WYOU) Scranton, PA HD</channel>
   <channel site="tvpassport.com" site_id="cbs-zbm-hamilton-bermuda/5002" lang="en" xmltv_id="WZMQ192.us@HD">CBS (ZBM) Hamilton, Bermuda</channel>
+  <channel site="pluto.tv" site_id="668c5cb4f01dbe0008dd4082" lang="es" xmltv_id="CBSenespanol.us@SD">CBS en español</channel>
   <channel site="pluto.tv" site_id="5a6b92f6e22a617379789618" lang="en" xmltv_id="CBSNews247.us@SD">CBS News 24/7</channel>
-  <channel site="pluto.tv" site_id="60f75919718aed0007250d7a" lang="en" xmltv_id="CBSNewsBaltimore.us@SD">CBS News Baltimore</channel>
-  <channel site="pluto.tv" site_id="5eb1afb21486df0007abc57c" lang="en" xmltv_id="CBSNewsBayArea.us@SD">CBS News Bay Area</channel>
-  <channel site="pluto.tv" site_id="5eb1af2ad345340008fccd1e" lang="en" xmltv_id="CBSNewsBoston.us@SD">CBS News Boston</channel>
+  <channel site="pluto.tv" site_id="62cdcdf7393d8400076f3df1" lang="en" xmltv_id="CBSNewsBaltimore.us@SD">CBS News Baltimore</channel>
+  <channel site="pluto.tv" site_id="62cdc6c5a698740007d299b1" lang="en" xmltv_id="CBSNewsBayArea.us@SD">CBS News Bay Area</channel>
+  <channel site="pluto.tv" site_id="62cdc7c2a3e6270007f3f2f3" lang="en" xmltv_id="CBSNewsBoston.us@SD">CBS News Boston</channel>
   <channel site="pluto.tv" site_id="5eb1aeb2fd4b8a00076c2047" lang="en" xmltv_id="CBSNewsChicago.us@SD">CBS News Chicago</channel>
-  <channel site="pluto.tv" site_id="5eb1b12146cba40007aa7e5d" lang="en" xmltv_id="CBSNewsColorado.us@SD">CBS News Colorado</channel>
+  <channel site="pluto.tv" site_id="62cdc8709e20de00073045a5" lang="en" xmltv_id="CBSNewsColorado.us@SD">CBS News Colorado</channel>
   <channel site="pluto.tv" site_id="634f2610d5023700078f7dee" lang="en" xmltv_id="CBSNewsDetroit.us@SD">CBS News Detroit</channel>
   <channel site="pluto.tv" site_id="5dc9b875e280c80009a8a44a" lang="en" xmltv_id="CBSNewsLosAngeles.us@SD">CBS News Los Angeles</channel>
   <channel site="pluto.tv" site_id="60fb299b79498900070b29e0" lang="en" xmltv_id="CBSNewsMiami.us@SD">CBS News Miami</channel>
   <channel site="pluto.tv" site_id="5eb1b0bf2240d8000732a09c" lang="en" xmltv_id="CBSNewsMinnesota.us@SD">CBS News Minnesota</channel>
   <channel site="pluto.tv" site_id="5dc48170e280c80009a861ab" lang="en" xmltv_id="CBSNewsNewYork.us@SD">CBS News New York</channel>
+  <channel site="pluto.tv" site_id="62cdca1cda044a00077b903d" lang="en" xmltv_id="CBSNewsPhilly.us@SD">CBS News Philadelphia</channel>
   <channel site="pluto.tv" site_id="5eb1b17aa5277e00083f6521" lang="en" xmltv_id="CBSNewsPittsburgh.us@SD">CBS News Pittsburgh</channel>
   <channel site="pluto.tv" site_id="60cb6df2b2ad610008cd5bea" lang="en" xmltv_id="CBSNewsSacramento.us@SD">CBS News Sacramento</channel>
+  <channel site="pluto.tv" site_id="62cdc813f5def500070361eb" lang="en" xmltv_id="CBSNewsDFW.us@SD">CBS News Texas</channel>
   <channel site="pluto.tv" site_id="5e9f2c05172a0f0007db4786" lang="en" xmltv_id="CBSSportsHQ.us@SD">CBS Sports HQ</channel>
   <channel site="tvpassport.com" site_id="cbs-sports-network-usa-hd/6985" lang="en" xmltv_id="CBSSportsNetworkUSA.us@SD">CBS Sports Network USA HD</channel>
   <channel site="tvtv.us" site_id="16457" lang="en" xmltv_id="WNXYLD2.us@SD">CCTV 4 America (WNXY-LD2) New York, NY</channel>
@@ -795,8 +827,12 @@
   <channel site="tvtv.us" site_id="91397" lang="en" xmltv_id="WUTV293.us@SD">Charge! (WUTV3) Buffalo, NY</channel>
   <channel site="tvtv.us" site_id="106413" lang="en" xmltv_id="KFMSLD473.us@SD">Cheddar (KFMS-LD3) Sacramento, CA</channel>
   <channel site="tvtv.us" site_id="109333" lang="en" xmltv_id="CheddarNews.us@SD">Cheddar News</channel>
+  <channel site="pluto.tv" site_id="66ba495ffe11e5000881f049" lang="en" xmltv_id="CheersPlusFrasier.us@SD">Cheers + Frasier</channel>
   <channel site="pluto.tv" site_id="5d8d164d92e97a5e107638d2" lang="es" xmltv_id="CineAdrenalina.us@SD">Cine adrenalina</channel>
+  <channel site="pluto.tv" site_id="5f5136317aedfb0007016f93" lang="es" xmltv_id="CineAmor.us@SD">Cine Amor</channel>
+  <channel site="pluto.tv" site_id="60fb2f47c133270007327375" lang="es" xmltv_id="Cineaventura.us@SD">Cine aventura</channel>
   <channel site="pluto.tv" site_id="5f513564e4622a0007c578c0" lang="es" xmltv_id="PlutoTVCineComedia.us@US">Cine comedia</channel>
+  <channel site="pluto.tv" site_id="5cf96b1c4f1ca3f0629f4bf0" lang="es" xmltv_id="Cineenespanol.us@SD">Cine en español</channel>
   <channel site="tvtv.us" site_id="62125" lang="en" xmltv_id="CineEstelar.us@SD">Cine Estelar</channel>
   <channel site="pluto.tv" site_id="5cf968040ab7d8f181e6a68b" lang="es" xmltv_id="CinePremiere.us@SD">Cine Premiere</channel>
   <channel site="xumo.tv" site_id="250#99991142" lang="en" xmltv_id="CineRomantico.us@SD">Cine Romántico</channel>
@@ -829,12 +865,15 @@
   <channel site="tvtv.us" site_id="114151" lang="en" xmltv_id="WTHR136.us@SD">Circle (WTHR-DT6) Indianapolis, IN</channel>
   <channel site="tvtv.us" site_id="74183" lang="en" xmltv_id="WUAB433.us@SD">Circle (WUAB-DT3) Cleveland, OH</channel>
   <channel site="tvtv.us" site_id="30675" lang="en" xmltv_id="WWBT123.us@SD">Circle (WWBT-DT3) Richmond, KY</channel>
+  <channel site="plex.tv" site_id="6995ed8173f56d61dc078f0d" lang="en" xmltv_id="CircleCountry.us@SD">Circle Country</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBA3800005NI" lang="en" xmltv_id="Clarity4K.us@SD">Clarity 4K</channel>
   <channel site="tvtv.us" site_id="16325" lang="en" xmltv_id="ClassicArtsShowcase.us@SD">Classic Arts Showcase</channel>
   <channel site="plex.tv" site_id="63068b870bbec3b06755a0ee" lang="en" xmltv_id="ClassicDoctorWho.us@SD">Classic Doctor Who</channel>
   <channel site="tvtv.us" site_id="120086" lang="en" xmltv_id="DoctorWho.us@US">Classic Doctor Who</channel>
+  <channel site="pluto.tv" site_id="61f33318210549000806a530" lang="en" xmltv_id="ClassicMovieWesterns.us@SD">Classic Movie Westerns</channel>
   <channel site="pluto.tv" site_id="561c5b0dada51f8004c4d855" lang="en" xmltv_id="ClassicMoviesChannel.us@SD">Classic Movies Channel</channel>
   <channel site="pluto.tv" site_id="5f15e32b297f96000768f928" lang="en" xmltv_id="ClassicTVComedy.us@SD">Classic TV Comedy</channel>
+  <channel site="pluto.tv" site_id="61325c4f982acd000723287e" lang="en" xmltv_id="ClassicTVCrimeDrama.us@SD">Classic TV Crime Drama</channel>
   <channel site="pluto.tv" site_id="5f15e3cccf49290007053c67" lang="en" xmltv_id="ClassicTVDrama.us@SD">Classic TV Drama</channel>
   <channel site="pluto.tv" site_id="61325d18f5166c00081b84e0" lang="en" xmltv_id="ClassicTVFamilies.us@US">Classic TV: Families</channel>
   <channel site="pluto.tv" site_id="5f779951372da90007fd45e8" lang="en" xmltv_id="Classica.us@SD">Classica</channel>
@@ -851,11 +890,11 @@
   <channel site="tvtv.us" site_id="26849" lang="en" xmltv_id="CNBCWorld.us@SD">CNBC World</channel>
   <channel site="tvpassport.com" site_id="cnn/70" lang="en" xmltv_id="CNN.us@SD">CNN</channel>
   <channel site="tvtv.us" site_id="58631" lang="en" xmltv_id="CNNenEspanol.us@SD">CNN en Español</channel>
-  <channel site="plex.tv" site_id="66b4fcc2530e39ea2ee79545" lang="en" xmltv_id="CNNHeadlines.us@SD">CNN Headlines</channel>
+  <channel site="pluto.tv" site_id="5421f71da6af422839419cb3" lang="en" xmltv_id="CNNHeadlines.us@SD">CNN HEADLINES</channel>
   <channel site="tvtv.us" site_id="40821" lang="en" xmltv_id="CNNInternational.us@AsiaPacific">CNN International Asia</channel>
   <channel site="tvtv.us" site_id="15192" lang="en" xmltv_id="CNNInternational.us@LatinAmerica">CNN International Latin America</channel>
   <channel site="tvpassport.com" site_id="cnn-international-north-america/3008" lang="en" xmltv_id="CNNInternational.us@NorthAmerica">CNN International North America</channel>
-  <channel site="plex.tv" site_id="66ad6025cb5d3b7fb5011c2d" lang="en" xmltv_id="CNNOriginals.us@SD">CNN Originals</channel>
+  <channel site="pluto.tv" site_id="66e0b4536ad04d0008fff4b2" lang="en" xmltv_id="CNNOriginals.us@SD">CNN Originals</channel>
   <channel site="pluto.tv" site_id="5cf96dad1652631e36d43320" lang="es" xmltv_id="ComedyCentralenEspanol.us@SD">Comedy Central en español</channel>
   <channel site="tvpassport.com" site_id="comedy-central-hd--eastern-feed/6957" lang="en" xmltv_id="ComedyCentral.us@East">Comedy Central HD - Eastern Feed</channel>
   <channel site="tvpassport.com" site_id="comedy-central-hd--pacific-feed/16224" lang="en" xmltv_id="ComedyCentral.us@West">Comedy Central HD - Pacific Feed</channel>
@@ -888,6 +927,7 @@
   <channel site="tvtv.us" site_id="101739" lang="en" xmltv_id="KMPHTV593.us@SD">Comet TV (KMPH-CD3) Los Angeles, CA</channel>
   <channel site="tvtv.us" site_id="69969" lang="en" xmltv_id="WRLHTV653.us@SD">Comet TV (WRLH-DT3) Richmond, KY</channel>
   <channel site="plex.tv" site_id="608aec5fa09205002da4f28f" lang="en" xmltv_id="Backstage.us@SD">Complex TV</channel>
+  <channel site="pluto.tv" site_id="634ee8f95aa9870007248333" lang="en" xmltv_id="ConfessbyNosey.us@US">Confess by Nosey</channel>
   <channel site="tvpassport.com" site_id="connecticut-public-television-wedw-bridgeport/2065" lang="en" xmltv_id="WEDW491.us@SD">Connecticut Public Television (WEDW) Bridgeport</channel>
   <channel site="tvtv.us" site_id="110483" lang="en" xmltv_id="CONtv.us@SD">CONtv</channel>
   <channel site="plex.tv" site_id="5f07e9fdf313eb0041bbecda" lang="en" xmltv_id="CookingPanda.us@SD">Cooking Panda</channel>
@@ -925,6 +965,7 @@
   <channel site="tvtv.us" site_id="47679" lang="en" xmltv_id="WTVRTV64.us@SD">Court TV (WTVR-DT4) Richmond, KY</channel>
   <channel site="tvtv.us" site_id="111254" lang="en" xmltv_id="WTXLTV275.us@SD">Court TV (WTXL5) Tallahassee, FL</channel>
   <channel site="tvtv.us" site_id="111146" lang="en" xmltv_id="WXYZTV74.us@SD">Court TV (WXYZ-DT4) Detroit, MI</channel>
+  <channel site="plex.tv" site_id="648095ad190e97d15c3470e9" lang="en" xmltv_id="CourtTVLegendaryTrials.us@SD">Court TV Legendary Trials</channel>
   <channel site="tvtv.us" site_id="15773" lang="en" xmltv_id="CourtTVMystery.us@SD">Court TV Mystery</channel>
   <channel site="tvtv.us" site_id="17260" lang="en" xmltv_id="K26GSD263.us@SD">Court TV Mystery (K26GS-D3) Harrison, AR</channel>
   <channel site="tvtv.us" site_id="90187" lang="en" xmltv_id="KBTFCD313.us@SD">Court TV Mystery (KBTF-CD3) Bakersfield, CA</channel>
@@ -996,9 +1037,13 @@
   <channel site="tvtv.us" site_id="49346" lang="en" xmltv_id="WTTW113.us@SD">Create and World (WTTW-DT3) Chicago, IL</channel>
   <channel site="tvguide.com" site_id="9233003673" lang="en" xmltv_id="CrimePlusInvestigation.us@SD">Crime &amp; Investigation Network</channel>
   <channel site="pluto.tv" site_id="5e94cd036cc69d0007e8a1ba" lang="es" xmltv_id="CrimenesImperfectos.us@SD">Crímenes imperfectos</channel>
-  <channel site="xumo.tv" site_id="100#99951332" lang="en" xmltv_id="Crunchyroll.us@SD">Crunchyroll</channel>
+  <channel site="pluto.tv" site_id="65652f7fc0fc88000883537a" lang="en" xmltv_id="Crunchyroll.us@SD">Crunchyroll</channel>
   <channel site="pluto.tv" site_id="5efbd29e4aa26700076c0d06" lang="en" xmltv_id="CSI.us@SD">CSI</channel>
   <channel site="pluto.tv" site_id="604928d54a4f730007ff76bc" lang="es" xmltv_id="CSIenespanol.us@SD">CSI en Español</channel>
+  <channel site="pluto.tv" site_id="62f54c11b3af68000702c304" lang="en" xmltv_id="CSIMiami.us@SD">CSI: Miami</channel>
+  <channel site="pluto.tv" site_id="632b5950b515b000079e6b81" lang="es" xmltv_id="CSIMiamienespanol.us@SD">CSI: Miami en español</channel>
+  <channel site="pluto.tv" site_id="62f54c6439183b000769fb8f" lang="en" xmltv_id="CSINY.us@SD">CSI: NY</channel>
+  <channel site="pluto.tv" site_id="632b606e12a67b0007c9e371" lang="es" xmltv_id="CSINYenespanol.us@SD">CSI: NY en español</channel>
   <channel site="tvtv.us" site_id="28271" lang="en" xmltv_id="WNYETV253.us@HD">CUNY TV (WNYE-DT3) New York, NY</channel>
   <channel site="tvtv.us" site_id="18169" lang="en" xmltv_id="K21LCD45.us@SD">CW (K21LC-DT5) Cortez, CO</channel>
   <channel site="tvpassport.com" site_id="cw-kasw-phoenix-az/1181" lang="en" xmltv_id="KASW611.us@HD">CW (KASW) Phoenix, AZ</channel>
@@ -1077,7 +1122,8 @@
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBA300004TE" lang="en" xmltv_id="DallasCowboysCheerleaders.us@SD">Dallas Cowboys Cheer</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ3504708A" lang="en" xmltv_id="DangerTV.us@SD">DangerTV</channel>
   <channel site="plex.tv" site_id="5eea605674085f0040ddc7a6" lang="en" xmltv_id="DarkMatterTV.us@SD">Dark Matter TV</channel>
-  <channel site="plex.tv" site_id="5fc70600598c41002da3dd19" lang="en" xmltv_id="Dateline247.us@SD">Dateline</channel>
+  <channel site="pluto.tv" site_id="637413d8531e0c0007442d6d" lang="en" xmltv_id="Dateline247.us@SD">Dateline 24/7</channel>
+  <channel site="pluto.tv" site_id="651f239d9c7aeb0008286823" lang="en" xmltv_id="DatingDisasters.us@SD">Dating Disasters</channel>
   <channel site="tvpassport.com" site_id="daystar--network-hd/13634" lang="en" xmltv_id="DaystarTV.us@SD">Daystar - Network HD</channel>
   <channel site="tvtv.us" site_id="17831" lang="en" xmltv_id="K14JSD143.us@SD">Daystar (K14JS-D3) Denver, CO</channel>
   <channel site="tvtv.us" site_id="83293" lang="en" xmltv_id="KAKZLD42.us@SD">Daystar (KAKZ-LD2) Palm Springs, CA</channel>
@@ -1092,6 +1138,7 @@
   <channel site="tvpassport.com" site_id="daystar-wacn-raleigh-nc/5074" lang="en" xmltv_id="WACNLP1.us@SD">Daystar (WACN) Raleigh, NC</channel>
   <channel site="tvtv.us" site_id="70833" lang="en" xmltv_id="WKOBLD422.us@HD">Daystar (WKOB-LD2) New York, NY</channel>
   <channel site="distro.tv" site_id="144301" lang="en" xmltv_id="DaystarTVEspanol.us@SD">Daystar Español</channel>
+  <channel site="pluto.tv" site_id="5d40855b3fb0855028c99b6f" lang="en" xmltv_id="DCCMakingtheTeam.us@SD">DCC: Making the Team</channel>
   <channel site="tvtv.us" site_id="35401" lang="en" xmltv_id="DePeliculaUS.us@SD">De Pelicula</channel>
   <channel site="pluto.tv" site_id="5e9debf8c881310007d7bde1" lang="en" xmltv_id="DealorNoDeal.us@SD">Deal or No Deal</channel>
   <channel site="tvtv.us" site_id="96966" lang="en" xmltv_id="KVHFLD47.us@SD">Deals (KVHF-LD7) Fresno, CA</channel>
@@ -1145,21 +1192,24 @@
   <channel site="tvtv.us" site_id="82446" lang="en" xmltv_id="DogTV.us@SD">Dog TV</channel>
   <channel site="plex.tv" site_id="652a8b001b5c74bc83cf727c" lang="en" xmltv_id="DogWhisperer.us@UK">Dog Whisperer</channel>
   <channel site="xumo.tv" site_id="300#99991333" lang="en" xmltv_id="DoveChannel.us@SD">Dove</channel>
-  <channel site="xumo.tv" site_id="350#99951370" lang="en" xmltv_id="BestofDrPhil.us@SD">Dr. Phil</channel>
   <channel site="xumo.tv" site_id="50#99951265" lang="en" xmltv_id="DraftKingsNetwork.us@SD">DraftKings Network</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ26000015Y" lang="en" xmltv_id="DramaLife.us@SD">Drama Life</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ3000002OC" lang="en" xmltv_id="SonyCanalNovelas.us@SD">Dramon</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ30000039U" lang="en" xmltv_id="DryBarComedyPlus.us@SD">Dry Bar Comedy</channel>
   <channel site="distro.tv" site_id="42162" lang="en" xmltv_id="DungeonTV.us@SD">Dungeon TV</channel>
+  <channel site="plex.tv" site_id="653d9d28d3e2e30d889226be" lang="en" xmltv_id="DungeonsDragonsAdventures.us@SD">Dungeons &amp; Dragons Adventures</channel>
   <channel site="tvtv.us" site_id="112881" lang="en" xmltv_id="DUST.us@SD">Dust</channel>
   <channel site="tvtv.us" site_id="89915" lang="en" xmltv_id="KBIDLP2.us@SD">DW English (KBID-DT2) Fresno, CA</channel>
   <channel site="tvtv.us" site_id="109636" lang="en" xmltv_id="KPJK604.us@SD">DW English (KPJK-DT4) San Mateo, CA</channel>
+  <channel site="pluto.tv" site_id="64d1606b4c5ed80008e3b8b9" lang="en" xmltv_id="Dynasty.us@SD">Dynasty</channel>
   <channel site="tvpassport.com" site_id="e-entertainment-usa-hd--east/6659" lang="en" xmltv_id="E.us@East">E! Entertainment USA HD - East</channel>
   <channel site="tvpassport.com" site_id="e-entertainment-usa-hd--pacific/17059" lang="en" xmltv_id="E.us@West">E! Entertainment USA HD - Pacific</channel>
   <channel site="plex.tv" site_id="645e328e3ea1d2d705ef8ab2" lang="en" xmltv_id="EKeepingUp.us@SD">E! Keeping Up</channel>
   <channel site="plex.tv" site_id="6533de63bd43e1c8b1865152" lang="en" xmltv_id="EbonyTVbyLionsgate.us@SD">Ebony TV by Lionsgate</channel>
+  <channel site="plex.tv" site_id="618ab2f275913b296fbe56dd" lang="en" xmltv_id="EddiesWonderland.us@SD">Eddie&apos;s Wonderland</channel>
   <channel site="pluto.tv" site_id="66fedd65d7de140008dccd66" lang="es" xmltv_id="PlutoTVElReinoInfantil.us@SD">El Reino Infantil</channel>
   <channel site="tvtv.us" site_id="112797" lang="en" xmltv_id="ElectricNow.us@SD">Electric Now</channel>
+  <channel site="xumo.tv" site_id="300#99951543" lang="en" xmltv_id="ElevationChurchNetwork.us@HD">Elevation Church Network</channel>
   <channel site="tvtv.us" site_id="82641" lang="en" xmltv_id="KJHPLP3.us@SD">Empire PBS (KJHP-LP3) Morongo Valley, CA</channel>
   <channel site="tvtv.us" site_id="59978" lang="en" xmltv_id="KVCRDT243.us@SD">Empire PBS (KVCR-DT3) San Bernardino, CA</channel>
   <channel site="tvpassport.com" site_id="enlace/3256" lang="en" xmltv_id="EnlaceTBN.us@SD">Enlace</channel>
@@ -1202,6 +1252,7 @@
   <channel site="tvpassport.com" site_id="ewtn-usa/620" lang="en" xmltv_id="EWTN.us@English">EWTN USA</channel>
   <channel site="tvtv.us" site_id="30647" lang="en" xmltv_id="WUNCTV43.us@SD">Explorer Channel (WUNC-DT3) Chapel Hill, NC</channel>
   <channel site="plex.tv" site_id="690ce1d0718f73527d832927" lang="en" xmltv_id="ExtremeJobs.us@SD">Extreme Jobs</channel>
+  <channel site="plex.tv" site_id="6896595a58a6658b3d6a501a" lang="en" xmltv_id="F1Channel.ie@US">F1 Channel</channel>
   <channel site="plex.tv" site_id="5f170d62b898490041b4936e" lang="en" xmltv_id="FailArmy.us@UK">FailArmy</channel>
   <channel site="pluto.tv" site_id="554158e864526b29254ff105" lang="en" xmltv_id="FailArmy.us@US">FailArmy</channel>
   <channel site="tvtv.us" site_id="67224" lang="en" xmltv_id="KVMD316.us@SD">FaithTV (KVMD-DT6) Twentynine Palms, CA</channel>
@@ -1222,6 +1273,7 @@
   <channel site="tvtv.us" site_id="42612" lang="en" xmltv_id="WWJDT4.us@SD">Fave TV (WWJ-DT4) Detroit, MI</channel>
   <channel site="plex.tv" site_id="651600fb2ff655e77635c62a" lang="en" xmltv_id="FearFactor.us@UK">Fear Factor</channel>
   <channel site="xumo.tv" site_id="200#99951130" lang="en" xmltv_id="FearFactor.us@US">Fear Factor</channel>
+  <channel site="pluto.tv" site_id="65775af3b3801200084a3aa4" lang="en" xmltv_id="FeelGoodDrama.us@SD">Feel Good Drama</channel>
   <channel site="tvtv.us" site_id="73413" lang="en" xmltv_id="FETV.us@SD">FETV</channel>
   <channel site="xumo.tv" site_id="100#99951207" lang="en" xmltv_id="FifthGear.us@UK">Fifth Gear</channel>
   <channel site="tvtv.us" site_id="78829" lang="en" xmltv_id="KSMVLD313.us@SD">Fil Am TV (KSMV-LD3) Los Angeles, CA</channel>
@@ -1515,6 +1567,7 @@
   <channel site="tvpassport.com" site_id="freeform-hd--pacific-feed/13510" lang="en" xmltv_id="Freeform.us@West">Freeform HD - Pacific Feed</channel>
   <channel site="distro.tv" site_id="42164" lang="en" xmltv_id="FrightFlix.us@SD">Frightflix</channel>
   <channel site="plex.tv" site_id="5fc705f68aba71002d8b7b37" lang="en" xmltv_id="FuboSportsNetwork.us@SD">Fubo Sports Network</channel>
+  <channel site="plex.tv" site_id="62d15f16001c04178f555e40" lang="en" xmltv_id="FUELTV.pt@US">FUEL TV</channel>
   <channel site="tvtv.us" site_id="106014" lang="en" xmltv_id="WACP47.us@SD">Fun Roads (WACP-DT7) Atlantic City, NJ</channel>
   <channel site="pluto.tv" site_id="580e87ff497c73ba2f321dd3" lang="en" xmltv_id="FunnyAF.us@SD">Funny AF</channel>
   <channel site="tvpassport.com" site_id="fuse-tv-hd--eastern/6221" lang="en" xmltv_id="Fuse.us@East">FUSE TV HD - Eastern</channel>
@@ -1536,6 +1589,7 @@
   <channel site="pluto.tv" site_id="60faf9ddfcc1f200070a5932" lang="en" xmltv_id="GarfieldandFriends.us@US">Garfield and Friends</channel>
   <channel site="tvtv.us" site_id="74751" lang="en" xmltv_id="WTXLTV273.us@SD">Geit (WTXL3) Tallahassee, FL</channel>
   <channel site="tvtv.us" site_id="26643" lang="en" xmltv_id="GemShoppingNetwork.us@SD">Gem Shopping Network</channel>
+  <channel site="plex.tv" site_id="6933441e4b745570462f3d34" lang="en" xmltv_id="GreatEntertainmentTelevision.us@SD">GET</channel>
   <channel site="plex.tv" site_id="6699937717c9985deeb74e39" lang="en" xmltv_id="Getfactual.us@UK">Get.Factual</channel>
   <channel site="tvtv.us" site_id="86445" lang="en" xmltv_id="KBTFCD312.us@SD">GetTV (KBTF-CD2) Bakersfield, CA</channel>
   <channel site="tvtv.us" site_id="115738" lang="en" xmltv_id="KDFW44.us@SD">GetTV (KDFW-DT4) Dallas, TX</channel>
@@ -1559,6 +1613,7 @@
   <channel site="tvtv.us" site_id="74895" lang="en" xmltv_id="KKPMCD282.us@SD">God TV (KKPM-DT2) Sacramento, CA</channel>
   <channel site="tvpassport.com" site_id="gol-tv-usa-hd/12608" lang="en" xmltv_id="GolTVUSA.us@SD">Gol TV USA HD</channel>
   <channel site="pluto.tv" site_id="63a0e33a45264d000850ed7e" lang="en" xmltv_id="CBSSportsGolazoNetwork.us@SD">Golazo Network</channel>
+  <channel site="xumo.tv" site_id="150#99951493" lang="en" xmltv_id="GoldenTV.us@SD">GoldenTV</channel>
   <channel site="tvpassport.com" site_id="golf-channel-usa-hd/6039" lang="en" xmltv_id="GolfChannel.us@SD">Golf Channel USA HD</channel>
   <channel site="pluto.tv" site_id="5b4e99f4423e067bd6df6903" lang="en" xmltv_id="GordonRamsaysHellsKitchen.us@SD">Gordon Ramsay&apos;s Hell&apos;s Kitchen</channel>
   <channel site="tvtv.us" site_id="18229" lang="en" xmltv_id="K26GSD8.us@SD">Gospel Broadcasting (K26GS-DT8) Harrison, AR</channel>
@@ -1611,6 +1666,7 @@
   <channel site="tvguide.com" site_id="9233013351" lang="en" xmltv_id="HallmarkMoviesMysteries.us@East">Hallmark Mystery</channel>
   <channel site="tvpassport.com" site_id="hallmark-movies--mysteries--pacific/11414" lang="en" xmltv_id="HallmarkMoviesMysteries.us@West">Hallmark Mystery - Pacific</channel>
   <channel site="pluto.tv" site_id="5f7794162a4559000781fc12" lang="en" xmltv_id="HappyDays.us@SD">Happy Days</channel>
+  <channel site="plex.tv" site_id="69153a4be449c6fdde65a65d" lang="en" xmltv_id="HasbroLegends.us@SD">Hasbro Legends</channel>
   <channel site="tvtv.us" site_id="109140" lang="en" xmltv_id="KITV43.us@HD">Hawaii TV (KITV-DT3) Honolulu, HI</channel>
   <channel site="plex.tv" site_id="631a212e82b744e0309aa56e" lang="en" xmltv_id="HBCUGOSports.us@SD">HBCUGO SPORTS</channel>
   <channel site="tvpassport.com" site_id="hbo-comedy-hd--east/7105" lang="en" xmltv_id="HBOComedy.us@East">HBO Comedy HD - East</channel>
@@ -1667,9 +1723,12 @@
   <channel site="tvtv.us" site_id="17142" lang="en" xmltv_id="HITN.us@SD">HITN</channel>
   <channel site="tvpassport.com" site_id="hln-hd/6994" lang="en" xmltv_id="HLN.us@SD">HLN HD</channel>
   <channel site="tvtv.us" site_id="71852" lang="en" xmltv_id="KJEOLD326.us@HD">Hmong TV USA (KJEO-DT6) Fresno, CA</channel>
+  <channel site="pluto.tv" site_id="68939e206727ec919bb39061" lang="en" xmltv_id="HogansHeroes.us@SD">Hogan&apos;s Heroes</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBC2400015DO" lang="en" xmltv_id="HollyWire.us@SD">Hollywire</channel>
-  <channel site="plex.tv" site_id="5f74cf82ffbe690040689f47" lang="en" xmltv_id="HomeMadeNation.us@SD">Home.Made.Nation</channel>
+  <channel site="pluto.tv" site_id="5dc1cb279c91420009db261d" lang="en" xmltv_id="HomeMadeNation.us@SD">Home.Made.Nation</channel>
+  <channel site="xumo.tv" site_id="200#99991693" lang="en" xmltv_id="Homeful.ca@US">Homeful</channel>
   <channel site="tvpassport.com" site_id="hope-channel/6827" lang="en" xmltv_id="HopeChannelNorthAmerica.us@SD">Hope Channel</channel>
+  <channel site="pluto.tv" site_id="6036e6e7ac69c400072afca2" lang="en" xmltv_id="HotBench.us@SD">Hot Bench</channel>
   <channel site="tvpassport.com" site_id="hsn--home-shopping-network/14985" lang="en" xmltv_id="HSN.us@East">HSN - Home Shopping Network</channel>
   <channel site="tvtv.us" site_id="35557" lang="en" xmltv_id="K25OMD2.us@SD">HSN (K25OM-D2) Prescott, AZ</channel>
   <channel site="tvtv.us" site_id="72529" lang="en" xmltv_id="KAZTCD73.us@SD">HSN (KAZT-CD3) Phoenix, AZ</channel>
@@ -1686,6 +1745,7 @@
   <channel site="tvpassport.com" site_id="hsn-2/13495" lang="en" xmltv_id="HSN2.us@SD">HSN 2</channel>
   <channel site="tvtv.us" site_id="15969" lang="en" xmltv_id="HTV.us@SD">HTV</channel>
   <channel site="xumo.tv" site_id="200#99991380" lang="en" xmltv_id="Hungry.us@SD">Hungry</channel>
+  <channel site="pluto.tv" site_id="634f3011f4fff20007431641" lang="en" xmltv_id="ILoveLucy.us@SD">I Love Lucy</channel>
   <channel site="pluto.tv" site_id="6450209d939a5900084dba1d" lang="en" xmltv_id="iCarly.us@East">iCarly TV</channel>
   <channel site="plex.tv" site_id="5fc705eb052f6f002ef46057" lang="en" xmltv_id="IFCFilmsPicks.us@SD">IFC Films Picks</channel>
   <channel site="tvtv.us" site_id="61866" lang="en" xmltv_id="IFC.us@West">IFC West</channel>
@@ -1693,6 +1753,7 @@
   <channel site="tvtv.us" site_id="71798" lang="en" xmltv_id="ImpactNetwork.us@SD">Impact Network</channel>
   <channel site="ontvtonight.com" site_id="us#69026955/impact-television-network" lang="en" xmltv_id="ImpactTVNetwork.us@SD">Impact Television Network</channel>
   <channel site="plex.tv" site_id="6308fa9c0417b7074a4ad959" lang="en" xmltv_id="ImpossibleQuizShow.us@SD">Impossible - Quiz Show</channel>
+  <channel site="xumo.tv" site_id="300#99951481" lang="en" xmltv_id="InTouchPlus.us@HD">In Touch +</channel>
   <channel site="tvpassport.com" site_id="independent-film-channel-us-hd/6215" lang="en" xmltv_id="IFC.us@East">Independent Film Channel US HD</channel>
   <channel site="tvtv.us" site_id="49751" lang="en" xmltv_id="IndiePlex.us@East">IndiePlex East</channel>
   <channel site="tvtv.us" site_id="63181" lang="en" xmltv_id="IndiePlex.us@West">IndiePlex West</channel>
@@ -1711,6 +1772,7 @@
   <channel site="tvtv.us" site_id="36323" lang="en" xmltv_id="WVTTCD344.us@SD">Infomercials (WVTT-CD4) Olean, NY</channel>
   <channel site="pluto.tv" site_id="60807fd5db701400078219c2" lang="en" xmltv_id="InkMaster.us@SD">Ink Master</channel>
   <channel site="tvtv.us" site_id="11066" lang="en" xmltv_id="INSP.us@SD">INSP</channel>
+  <channel site="pluto.tv" site_id="5cf96b8f4f1ca3f0629f4bf1" lang="es" xmltv_id="Investiga.us@LatAm">Investiga</channel>
   <channel site="tvpassport.com" site_id="investigation-discovery-usa-hd--eastern/6997" lang="en" xmltv_id="InvestigationDiscovery.us@East">Investigation Discovery USA HD - Eastern</channel>
   <channel site="tvpassport.com" site_id="investigation-discovery-usa-hd--pacific/19950" lang="en" xmltv_id="InvestigationDiscovery.us@West">Investigation Discovery USA HD - Pacific</channel>
   <channel site="tvguide.com" site_id="9233011910" lang="en" xmltv_id="IONTV.us@East">ION</channel>
@@ -1725,6 +1787,7 @@
   <channel site="tvpassport.com" site_id="ion-wpxu-jacksonville-nc/7774" lang="en" xmltv_id="WPXUTV351.us@HD">ION (WPXU) Jacksonville, NC</channel>
   <channel site="tvtv.us" site_id="71490" lang="en" xmltv_id="WRICTV82.us@SD">ION (WRIC-DT2) Richmond, VA</channel>
   <channel site="tvpassport.com" site_id="ion-wrpx-raleigh-durham-nc-hd/7773" lang="en" xmltv_id="WRPXTV621.us@HD">ION (WRPX) Raleigh-Durham, NC HD</channel>
+  <channel site="plex.tv" site_id="62b45f15b4508e0eedacdf26" lang="en" xmltv_id="IONMystery.us@SD">Ion Mystery</channel>
   <channel site="tvtv.us" site_id="98169" lang="en" xmltv_id="KTVI23.us@SD">Ion Mystery (KTVI-DT3) St Louis, MO</channel>
   <channel site="tvtv.us" site_id="90227" lang="en" xmltv_id="KXLNDT453.us@SD">Ion Mystery (KXLN-DT3) Houston, TX</channel>
   <channel site="tvtv.us" site_id="42901" lang="en" xmltv_id="WFSB32.us@SD">ION Mystery (WFSB-DT2) Hartford, CT</channel>
@@ -1761,6 +1824,7 @@
   <channel site="tvtv.us" site_id="31252" lang="en" xmltv_id="WALELD4.us@SD">Jewelry TV (WALE-LD4) Montgomery, AL</channel>
   <channel site="tvtv.us" site_id="18174" lang="en" xmltv_id="WBXZLP3.us@SD">Jewelry TV (WBXZ-LP3) Buffalo, NY</channel>
   <channel site="tvtv.us" site_id="60165" lang="en" xmltv_id="JewishLifeTelevision.us@SD">Jewish Life Television</channel>
+  <channel site="xumo.tv" site_id="300#99951344" lang="en" xmltv_id="JoelOsteenNetwork.us@HD">Joel Osteen Network</channel>
   <channel site="tvtv.us" site_id="115370" lang="en" xmltv_id="JohnnyCarsonTV.us@SD">Johnny Carson</channel>
   <channel site="plex.tv" site_id="5f5132df62fe160040f26bc2" lang="en" xmltv_id="Journy.us@SD">Journy</channel>
   <channel site="plex.tv" site_id="5f5132da62fe160040f26b5b" lang="en" xmltv_id="JudgeFaith.us@SD">Judge Faith</channel>
@@ -1791,6 +1855,7 @@
   <channel site="i.mjh.nz" site_id="PBS/all#KFME" lang="en" xmltv_id="KFME131.us@HD">KFMEDT</channel>
   <channel site="ontvtonight.com" site_id="us#69025354/kfth-hdtv-unimas-67" lang="en" xmltv_id="KFTHDT671.us@HD">KFTH HDTV UniMás 67</channel>
   <channel site="plex.tv" site_id="5eea605574085f0040ddc79a" lang="en" xmltv_id="KidoodleTV.us@SD">Kidoodle TV</channel>
+  <channel site="pluto.tv" site_id="5db0ad56edc89300090d2ebb" lang="en" xmltv_id="KidsMovieClub.us@SD">Kids Movie Club</channel>
   <channel site="plex.tv" site_id="5eea605574085f0040ddc797" lang="en" xmltv_id="KidsFlix.us@SD">KidsFlix</channel>
   <channel site="tvtv.us" site_id="43452" lang="en" xmltv_id="KIKU201.us@HD">KIKU (KIKU) Honolulu, HI</channel>
   <channel site="ontvtonight.com" site_id="us#69033134/kinc-hdtv-univision-15" lang="en" xmltv_id="KINC151.us@HD">KINC HDTV Univision 15</channel>
@@ -1871,6 +1936,7 @@
   <channel site="tvtv.us" site_id="73364" lang="en" xmltv_id="WRTV63.us@SD">Laff (WRTV-DT3) Indianapolis, IN</channel>
   <channel site="tvtv.us" site_id="100646" lang="en" xmltv_id="WTAJTV103.us@SD">Laff (WTAJ3) Altoona, PA</channel>
   <channel site="tvtv.us" site_id="35425" lang="en" xmltv_id="WXYZTV73.us@SD">Laff (WXYZ-DT3) Detroit, MI</channel>
+  <channel site="plex.tv" site_id="648095b14e104622d093d902" lang="en" xmltv_id="LaffMore.us@HD">Laff More</channel>
   <channel site="plex.tv" site_id="6685a97b59703916799193a5" lang="es" xmltv_id="LATV.us@SD">LATV</channel>
   <channel site="tvtv.us" site_id="75511" lang="en" xmltv_id="KBNTCD172.us@SD">LATV (KBNT-CD2) San Diego, CA</channel>
   <channel site="tvtv.us" site_id="64878" lang="en" xmltv_id="KCNZCD281.us@HD">LATV (KCNZ-CD) San Francisco, CA</channel>
@@ -1892,10 +1958,12 @@
   <channel site="tvtv.us" site_id="29612" lang="en" xmltv_id="LifetimeRealWomen.us@SD">Lifetime Real Women East</channel>
   <channel site="tvtv.us" site_id="21450" lang="en" xmltv_id="LinkTV.us@SD">Link TV</channel>
   <channel site="pluto.tv" site_id="51c75f7bb6f26ba1cd00002f" lang="en" xmltv_id="LittleStarsUniverse.us@SD">Little Stars Universe</channel>
+  <channel site="pluto.tv" site_id="5873fc21cad696fb37aa9054" lang="en" xmltv_id="LiveMusic.us@SD">Live Music</channel>
   <channel site="tvtv.us" site_id="119219" lang="en" xmltv_id="LiveNOWfromFOX.us@SD">LiveNow From FOX</channel>
   <channel site="tvtv.us" site_id="58595" lang="en" xmltv_id="LivingFaithTV.us@SD">Living Faith TV</channel>
   <channel site="tvguide.com" site_id="9233009825" lang="en" xmltv_id="LifetimeMovies.us@East">LMN</channel>
   <channel site="tvtv.us" site_id="19192" lang="en" xmltv_id="LifetimeMovies.us@West">LMN West</channel>
+  <channel site="xumo.tv" site_id="0#99991282" lang="en" xmltv_id="LocalNow.us@SD">Local Now</channel>
   <channel site="tvtv.us" site_id="99692" lang="en" xmltv_id="KDOCTV566.us@SD">Local Now (KDOC-DT6) Los Angeles, CA</channel>
   <channel site="tvtv.us" site_id="81896" lang="en" xmltv_id="WNWTLD371.us@SD">Local Now (WNWT-LD1) New York, NY</channel>
   <channel site="tvtv.us" site_id="16175" lang="en" xmltv_id="KVHDLD2.us@SD">Local Programming (KVHD-LD2) Los Angeles, CA</channel>
@@ -1914,6 +1982,7 @@
   <channel site="plex.tv" site_id="682511d9ae4546e02a6ba4f9" lang="es" xmltv_id="LosAsesinatosdeMidsomer.us@Spain">Los Asesinatos de Midsomer</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBB1000002TK" lang="en" xmltv_id="Loupe4K.us@SD">Loupe 4K</channel>
   <channel site="pluto.tv" site_id="5d51ddf0369acdb278dfb05e" lang="en" xmltv_id="LoveHipHop.us@SD">Love &amp; Hip Hop</channel>
+  <channel site="plex.tv" site_id="63fe7d7eb6312779f56504d3" lang="en" xmltv_id="LovePets.ca@US">Love Pets</channel>
   <channel site="plex.tv" site_id="685f0e1fa7111a932d28f1a6" lang="en" xmltv_id="LoveThyNeighbor.us@SD">Love Thy Neighbor</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBA3000044BJ" lang="en" xmltv_id="LuckyDog.us@SD">Lucky Dog</channel>
   <channel site="tvtv.us" site_id="62804" lang="en" xmltv_id="WCAU103.us@SD">LX (WCAU-DT3) Philadelphia, PA</channel>
@@ -1929,6 +1998,7 @@
   <channel site="tvtv.us" site_id="69084" lang="en" xmltv_id="KJEOLD4.us@SD">Mana Vision 3 (KJEO-DT4) Fresno, CA</channel>
   <channel site="tvtv.us" site_id="88400" lang="en" xmltv_id="KVBCLP4.us@SD">Market (KVBC-DT4) Reedley, CA</channel>
   <channel site="tvtv.us" site_id="113776" lang="en" xmltv_id="MarqueeSportsNetwork.us@SD">Marquee Sports Network</channel>
+  <channel site="pluto.tv" site_id="687fea9a4fa995eff284a1c8" lang="es" xmltv_id="Masadrenalina.us@SD">Más adrenalina</channel>
   <channel site="tvtv.us" site_id="46817" lang="en" xmltv_id="MASN.us@SD">MASN</channel>
   <channel site="tvtv.us" site_id="55433" lang="en" xmltv_id="MASN2.us@SD">MASN2</channel>
   <channel site="pluto.tv" site_id="60f754f98185580007eb0754" lang="en" xmltv_id="Matlock.us@SD">Matlock</channel>
@@ -2065,6 +2135,7 @@
   <channel site="tvtv.us" site_id="60885" lang="en" xmltv_id="MLBExtraInnings9.us@SD">MLB Extra Innings 9</channel>
   <channel site="tvpassport.com" site_id="mlb-network-hd/6218" lang="en" xmltv_id="MLBNetwork.us@SD">MLB Network HD</channel>
   <channel site="tvtv.us" site_id="80404" lang="en" xmltv_id="MLBStrikeZone.us@SD">MLB Strike Zone</channel>
+  <channel site="distro.tv" site_id="145585" lang="en" xmltv_id="MMATV.us@SD">MMA-TV</channel>
   <channel site="tvpassport.com" site_id="mnt-kcop-los-angeles-ca/1811" lang="en" xmltv_id="KCOPTV51.us@HD">MNT (KCOP) Los Angeles, CA</channel>
   <channel site="tvpassport.com" site_id="mnt-ktvd-denver-co/1565" lang="en" xmltv_id="KTVD201.us@HD">MNT (KTVD) Denver, CO</channel>
   <channel site="tvpassport.com" site_id="mnt-wnyo-buffalo-ny/324" lang="en" xmltv_id="WNYOTV71.us@HD">MNT (WNYO) Buffalo, NY</channel>
@@ -2072,6 +2143,7 @@
   <channel site="tvpassport.com" site_id="mnt-wrdc-raleigh-nc-hd/7776" lang="en" xmltv_id="WRDC401.us@HD">MNT (WRDC) Raleigh, NC HD</channel>
   <channel site="tvpassport.com" site_id="mnt-wwor-new-york-ny/1612" lang="en" xmltv_id="WWORTV91.us@HD">MNT (WWOR) New York, NY</channel>
   <channel site="pluto.tv" site_id="65c69b683ba51e00084534a3" lang="en" xmltv_id="MonsterJam.us@SD">Monster Jam</channel>
+  <channel site="pluto.tv" site_id="6532e6a9bdf3cf000887ab29" lang="en" xmltv_id="MoreTrueCrime.us@SD">More True Crime</channel>
   <channel site="pluto.tv" site_id="613260e4bdb71c00070d63fa" lang="en" xmltv_id="MoreTVDrama.us@SD">More TV Drama</channel>
   <channel site="pluto.tv" site_id="6132619f9ddaa50007e7dd86" lang="en" xmltv_id="MoreTVSitcoms.us@SD">More TV Sitcoms</channel>
   <channel site="tvtv.us" site_id="10121" lang="en" xmltv_id="MoreMax.us@East">MoreMax East</channel>
@@ -2102,7 +2174,7 @@
   <channel site="tvtv.us" site_id="30763" lang="en" xmltv_id="WNYW52.us@SD">Movies! (WNYW-DT2) New York, NY</channel>
   <channel site="tvtv.us" site_id="35648" lang="en" xmltv_id="WTVUCD226.us@SD">Movies! (WTVU-CD6) Syracuse, NY</channel>
   <channel site="tvtv.us" site_id="82027" lang="en" xmltv_id="WTXFTV572.us@SD">Movies!(WTXF-DT2) Philadelphia, PA</channel>
-  <channel site="plex.tv" site_id="5fb84bc1b7ad2d002dcb735f" lang="en" xmltv_id="MovieSphere.us@US">MOVIESPHERE</channel>
+  <channel site="pluto.tv" site_id="645e7828e1979c00087b75b4" lang="en" xmltv_id="MovieSphere.us@US">MovieSphere by Lionsgate</channel>
   <channel site="tvpassport.com" site_id="msnbc-usa-hd/6995" lang="en" xmltv_id="MSNBC.us@SD">MS NOW HD</channel>
   <channel site="tvpassport.com" site_id="msg-madison-square-gardens-hd/4695" lang="en" xmltv_id="MSG.us@SD">MSG (Madison Square Gardens) HD</channel>
   <channel site="tvpassport.com" site_id="msg-2-hd/31491" lang="en" xmltv_id="MSG2.us@SD">MSG 2 HD</channel>
@@ -2114,6 +2186,7 @@
   <channel site="tvpassport.com" site_id="mtv-classic--east/2093" lang="en" xmltv_id="MTVClassic.us@East">MTV Classic - East</channel>
   <channel site="tvpassport.com" site_id="mtv-classic--west/14615" lang="en" xmltv_id="MTVClassic.us@West">MTV Classic - West</channel>
   <channel site="pluto.tv" site_id="5cf96d351652631e36d4331f" lang="es" xmltv_id="MTVenEspanol.us@SD">MTV en español</channel>
+  <channel site="pluto.tv" site_id="5d3609cd6a6c78d7672f2a81" lang="en" xmltv_id="MTVFlowLatino.us@SD">MTV Flow Latino</channel>
   <channel site="tvpassport.com" site_id="mtv-live-hd/6081" lang="en" xmltv_id="MTVLive.us@SD">MTV Live HD</channel>
   <channel site="pluto.tv" site_id="5ca672f515a62078d2ec0ad2" lang="en" xmltv_id="MTVPlutoTV.us@US">MTV Pluto TV</channel>
   <channel site="pluto.tv" site_id="5d14fdb8ca91eedee1633117" lang="en" xmltv_id="MTVSpankinNew.us@US">MTV Spankin&apos; New</channel>
@@ -2194,7 +2267,8 @@
   <channel site="tvtv.us" site_id="17839" lang="en" xmltv_id="K13AVD6.us@SD">NASA (K13AV-DT6) Denver, CO</channel>
   <channel site="tvtv.us" site_id="12553" lang="en" xmltv_id="NASATV.us@SD">NASA TV</channel>
   <channel site="tvtv.us" site_id="34466" lang="en" xmltv_id="NASATVUHD.us@SD">NASA TV UHD</channel>
-  <channel site="plex.tv" site_id="6668b69889c051b3733f9b60" lang="en" xmltv_id="NashBridges.us@SD">Nash Bridges</channel>
+  <channel site="xumo.tv" site_id="100#99951413" lang="en" xmltv_id="NASCARChannel.us@SD">NASCAR Channel</channel>
+  <channel site="pluto.tv" site_id="6675c742ca74680008566b88" lang="en" xmltv_id="NashBridges.us@SD">Nash Bridges</channel>
   <channel site="plex.tv" site_id="6087ff3ae99ff1002ce1465b" lang="en" xmltv_id="Nashville.us@SD">Nashville</channel>
   <channel site="tvtv.us" site_id="117788" lang="en" xmltv_id="NatGeoMundo.us@SD">Nat Geo Mundo</channel>
   <channel site="tvpassport.com" site_id="national-geographic-us-hd--eastern/4436" lang="en" xmltv_id="NationalGeographic.us@East">National Geographic US HD - Eastern</channel>
@@ -2465,13 +2539,14 @@
   <channel site="tvtv.us" site_id="21647" lang="en" xmltv_id="WESH241.us@HD">NBC 2 (WESH-DT1) Orlando, FL</channel>
   <channel site="xumo.tv" site_id="150#99951244" lang="en" xmltv_id="NBCComedyVault.us@SD">NBC Comedy Vault</channel>
   <channel site="tvpassport.com" site_id="nbc-kjac-kvhp-ld2-jasper-tx/31336" lang="en" xmltv_id="KVHPLD2.us@SD">NBC KJAC (KVHP-LD2) Jasper, TX</channel>
+  <channel site="xumo.tv" site_id="200#99991651" lang="en" xmltv_id="NBCLXHome.us@HD">NBC LX Home</channel>
   <channel site="tvtv.us" site_id="114174" lang="en" xmltv_id="NBCNewsNOW.us@SD">NBC News Now</channel>
   <channel site="tvtv.us" site_id="11104" lang="en" xmltv_id="NBCSportsBoston.us@SD">NBC Sports Boston</channel>
   <channel site="tvtv.us" site_id="44917" lang="en" xmltv_id="NBCSportsCalifornia.us@SD">NBC Sports California</channel>
   <channel site="tvtv.us" site_id="44447" lang="en" xmltv_id="NBCSportsChicago.us@SD">NBC Sports Chicago</channel>
   <channel site="tvtv.us" site_id="45948" lang="en" xmltv_id="NBCSportsChicagoPlus.us@SD">NBC Sports Chicago Plus</channel>
   <channel site="tvtv.us" site_id="55875" lang="en" xmltv_id="NBCSportsChicagoPlus2.us@SD">NBC Sports Chicago Plus 2</channel>
-  <channel site="plex.tv" site_id="5fc70600598c41002da3dd43" lang="en" xmltv_id="NBCSportsNOW.us@SD">NBC Sports NOW</channel>
+  <channel site="pluto.tv" site_id="6549306c83595c000815a696" lang="en" xmltv_id="NBCSportsNOW.us@SD">NBC Sports NOW</channel>
   <channel site="tvtv.us" site_id="17596" lang="en" xmltv_id="NBCSportsPhiladelphia.us@SD">NBC Sports Philadelphia</channel>
   <channel site="tvtv.us" site_id="10271" lang="en" xmltv_id="NBCSportsWashington.us@SD">NBC Sports Washington</channel>
   <channel site="tvpassport.com" site_id="nbc-universo-hd--eastern/16418" lang="en" xmltv_id="NBCUniverso.us@East">NBC Universo HD - Eastern</channel>
@@ -2564,7 +2639,7 @@
   <channel site="tvtv.us" site_id="30648" lang="en" xmltv_id="WUNCTV44.us@SD">North Carolina Channel (WUNC-DT4) Chapel Hill, NC</channel>
   <channel site="tvtv.us" site_id="67155" lang="en" xmltv_id="KEETDT3.us@SD">North Coast Create (KEET3) Eureka, CA</channel>
   <channel site="tvpassport.com" site_id="metv-kxlt-dt2-rochester-mn-hd/9223" lang="en" xmltv_id="KXLTTV472.us@SD">North Star SEN (KXLT-DT2) Rochester, MN HD</channel>
-  <channel site="xumo.tv" site_id="350#99991366" lang="en" xmltv_id="Nosey.us@US">Nosey</channel>
+  <channel site="pluto.tv" site_id="5aec96ec5126c2157123c657" lang="en" xmltv_id="Nosey.us@US">Nosey</channel>
   <channel site="tvtv.us" site_id="113864" lang="en" xmltv_id="WKOBLD8.us@SD">Novelisima (WKOB-LD8) New York, NY</channel>
   <channel site="tvtv.us" site_id="49097" lang="en" xmltv_id="NRBTV.us@SD">NRBTV</channel>
   <channel site="tvtv.us" site_id="88559" lang="en" xmltv_id="KCNS386.us@SD">NTD Eng! (KCNS-DT6) San Francisco, CA</channel>
@@ -2586,6 +2661,7 @@
   <channel site="tvguide.com" site_id="9200014841" lang="en" xmltv_id="OuterMax.us@East">OuterMax</channel>
   <channel site="tvtv.us" site_id="61174" lang="en" xmltv_id="OuterMax.us@West">OuterMax West</channel>
   <channel site="plex.tv" site_id="641496bf238e21f260e7844a" lang="en" xmltv_id="OuterSphere.us@SD">OuterSphere by Lionsgate</channel>
+  <channel site="plex.tv" site_id="66213052abd90e037ccd1fe4" lang="en" xmltv_id="Outlaw.us@SD">Outlaw</channel>
   <channel site="plex.tv" site_id="629e522ed1bc5f1b16c6b98d" lang="en" xmltv_id="OutsideTV.us@SD">Outside</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ3504707A" lang="en" xmltv_id="OutsideTVPlus.us@SD">Outside TV</channel>
   <channel site="tvguide.com" site_id="9233011240" lang="en" xmltv_id="Ovation.us@SD">Ovation</channel>
@@ -2731,10 +2807,12 @@
   <channel site="tvtv.us" site_id="57737" lang="en" xmltv_id="WVIZDT3.us@SD">PBS World (WVIZ-DT3) Cleveland, OH</channel>
   <channel site="tvtv.us" site_id="61567" lang="en" xmltv_id="WGTV83.us@SD">PBS World(WUPA-DT3) Atlanta, GA</channel>
   <channel site="tvtv.us" site_id="107584" lang="en" xmltv_id="PeopleTV.us@SD">People TV</channel>
+  <channel site="pluto.tv" site_id="5d14fb6c84dd37df3b4290c5" lang="en" xmltv_id="PeppaPig.us@SD">Peppa Pig</channel>
   <channel site="pluto.tv" site_id="6197086891ddd4000739941a" lang="en" xmltv_id="PerryMason.us@SD">Perry Mason</channel>
   <channel site="tvtv.us" site_id="71297" lang="en" xmltv_id="PetsTV.us@SD">Pets.TV</channel>
   <channel site="pluto.tv" site_id="6334a574605f140007e233c4" lang="en" xmltv_id="PFLMMA.us@SD">PFL MMA</channel>
   <channel site="pluto.tv" site_id="5de94dacb394a300099fa22a" lang="en" xmltv_id="PGATour.us@SD">PGA TOUR</channel>
+  <channel site="plex.tv" site_id="6583507e0938f2993a23375c" lang="en" xmltv_id="PickleballTV.us@HD">PickleballTV</channel>
   <channel site="plex.tv" site_id="6876f76054325376973fd314" lang="en" xmltv_id="ThePinkPanther.us@SD">Pink Panther</channel>
   <channel site="tvtv.us" site_id="70113" lang="en" xmltv_id="PixLTV.us@SD">PixL TV</channel>
   <channel site="tvtv.us" site_id="16788" lang="en" xmltv_id="PlayboyTVLatinAmerica.us@SD">Playboy TV Latin America</channel>
@@ -2752,6 +2830,7 @@
   <channel site="pluto.tv" site_id="5c665db3e6c01b72c4977bc2" lang="en" xmltv_id="PlutoTVCultFilms.us@US">Pluto TV Cult Films</channel>
   <channel site="pluto.tv" site_id="5b4e92e4694c027be6ecece1" lang="en" xmltv_id="PlutoTVDrama.us@US">Pluto TV Drama</channel>
   <channel site="pluto.tv" site_id="5b64a245a202b3337f09e51d" lang="en" xmltv_id="PlutoTVFantastic.us@SD">Pluto TV Fantastic</channel>
+  <channel site="pluto.tv" site_id="68fbf8101d26140175db8b58" lang="en" xmltv_id="PlutoTVFranchiseFavorites.us@SD">Pluto TV Franchise Favorites</channel>
   <channel site="pluto.tv" site_id="6036e7c385749f00075dbd3b" lang="en" xmltv_id="PlutoTVGameShows.us@SD">Pluto TV Game Shows</channel>
   <channel site="pluto.tv" site_id="5a4d35dfa5c02e717a234f86" lang="en" xmltv_id="PlutoTVHistory.us@US">Pluto TV History</channel>
   <channel site="pluto.tv" site_id="69d6c7befde57cd5ba0160c3" lang="en" xmltv_id="PlutoTVHometownDrama.us@SD">Pluto TV Hometown Drama</channel>
@@ -2762,8 +2841,8 @@
   <channel site="pluto.tv" site_id="5cf96c0222df39f1a338d163" lang="es" xmltv_id="PlutoTVNovelas.us@US">Pluto TV Novelas</channel>
   <channel site="pluto.tv" site_id="5adf96e3e738977e2c31cb04" lang="en" xmltv_id="PlutoTVParanormal.us@US">Pluto TV Paranormal</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAJ3504531A" lang="en" xmltv_id="MinecrafTV.us@US">Pluto TV Pixel World</channel>
+  <channel site="pluto.tv" site_id="69fa3faab9c0f0d444e64de3" lang="en" xmltv_id="PlutoTVReality.us@US">Pluto TV Pride</channel>
   <channel site="pluto.tv" site_id="617b37b361e0fd0008cfd8c5" lang="en" xmltv_id="PlutoTVReaction.us@SD">Pluto TV Reaction</channel>
-  <channel site="pluto.tv" site_id="5d8bf0b06d2d855ee15115e3" lang="en" xmltv_id="PlutoTVReality.us@US">Pluto TV Reality</channel>
   <channel site="pluto.tv" site_id="5a66795ef91fef2c7031c599" lang="en" xmltv_id="PlutoTVRomance.us@US">Pluto TV Romance</channel>
   <channel site="pluto.tv" site_id="5b4fc274694c027be6ed3eea" lang="en" xmltv_id="PlutoTVSciFi.us@US">Pluto TV Sci-Fi</channel>
   <channel site="pluto.tv" site_id="563a970aa1a1f7fe7c9daad7" lang="en" xmltv_id="PlutoTVScience.us@US">Pluto TV Science</channel>
@@ -2785,6 +2864,7 @@
   <channel site="tvtv.us" site_id="53399" lang="en" xmltv_id="KTBNTV405.us@SD">PosiTiV (KTBN-TV5) Los Angeles, CA</channel>
   <channel site="tvtv.us" site_id="50102" lang="en" xmltv_id="WKOIDT3.us@SD">PosiTiV (WKOI-DT3) Richmond, IN</channel>
   <channel site="pluto.tv" site_id="63b48016d9dd51000828fa37" lang="en" xmltv_id="PowerNationTV.us@SD">POWERNATION</channel>
+  <channel site="xumo.tv" site_id="300#99951407" lang="en" xmltv_id="PureFlixTV.us@SD">Pure Flix TV</channel>
   <channel site="tvtv.us" site_id="60111" lang="en" xmltv_id="PursuitChannel.us@SD">Pursuit Channel</channel>
   <channel site="tvtv.us" site_id="112487" lang="en" xmltv_id="PursuitUP.us@SD">Pursuit Up</channel>
   <channel site="tvtv.us" site_id="106838" lang="en" xmltv_id="Quest.us@SD">Quest</channel>
@@ -2822,7 +2902,9 @@
   <channel site="tvtv.us" site_id="101260" lang="en" xmltv_id="QVC3.us@SD">QVC3</channel>
   <channel site="plex.tv" site_id="5f0641d0e8ffda004033aff4" lang="en" xmltv_id="RacerSelect.us@SD">RACER Select</channel>
   <channel site="plex.tv" site_id="60d4edd8b2fdec002c14112f" lang="en" xmltv_id="RakutenViki.us@US">Rakuten Viki</channel>
+  <channel site="pluto.tv" site_id="634f307c7a068e00072c9982" lang="en" xmltv_id="Rawhide.us@SD">Rawhide</channel>
   <channel site="distro.tv" site_id="64501" lang="en" xmltv_id="RealAmericasVoice.us@SD">Real America&apos;s Voice</channel>
+  <channel site="plex.tv" site_id="64f0d3ddc2bc9b9001d46ea4" lang="en" xmltv_id="ReelzFamousInfamous.us@HD">REELZ Famous &amp; Infamous</channel>
   <channel site="tvpassport.com" site_id="reelzchannel/4175" lang="en" xmltv_id="Reelz.us@SD">ReelzChannel</channel>
   <channel site="tvtv.us" site_id="18223" lang="en" xmltv_id="K26CID265.us@SD">Retro TV (K26CI-DT5) Cortez, CO</channel>
   <channel site="tvtv.us" site_id="87906" lang="en" xmltv_id="KBTVCD85.us@SD">Retro TV (KBTV-CA5) Sacramento, CA</channel>
@@ -2859,6 +2941,7 @@
   <channel site="tvtv.us" site_id="120698" lang="en" xmltv_id="WUCWDT5.us@SD">Rewind TV (WUCW-DT5) St Paul, MN</channel>
   <channel site="tvpassport.com" site_id="rewind-tv-us-wncn2-raleigh-durham-nc/9991" lang="en" xmltv_id="WNCN282.us@SD">Rewind TV US (WNCN2) Raleigh-Durham, NC</channel>
   <channel site="tvtv.us" site_id="25148" lang="en" xmltv_id="RFDTV.us@SD">RFD-TV</channel>
+  <channel site="pluto.tv" site_id="6996296087742204bff43147" lang="en" xmltv_id="Ridiculousness.us@SD">Ridiculousness</channel>
   <channel site="pluto.tv" site_id="58d947b9e420d8656ee101ab" lang="en" xmltv_id="RiffTrax.us@US">RiffTrax</channel>
   <channel site="tvtv.us" site_id="73845" lang="en" xmltv_id="KVHFLD42.us@SD">Right Now TV (KVHF-LD2) Fresno, CA</channel>
   <channel site="tvpassport.com" site_id="fox-koki-tulsa-ok-hd/8151" lang="en" xmltv_id="KOKITV231.us@HD">ROAR (KOKI) Tulsa, OK HD</channel>
@@ -2868,11 +2951,14 @@
   <channel site="plex.tv" site_id="5f5132e362fe160040f26c15" lang="es" xmltv_id="RuntimeEspanol.us@SD">Runtime Español</channel>
   <channel site="distro.tv" site_id="144407" lang="en" xmltv_id="RVTV.us@HD">RVTV</channel>
   <channel site="pluto.tv" site_id="5fb584b7613a31000789de5a" lang="en" xmltv_id="RyanandFriends.us@SD">Ryan and Friends</channel>
+  <channel site="pluto.tv" site_id="65033c4b98020f0008547124" lang="en" xmltv_id="SWAT.us@SD">S.W.A.T.</channel>
   <channel site="tvtv.us" site_id="102804" lang="en" xmltv_id="KBIDLP8.us@SD">SAB TV (KBID-DT8) Fresno, CA</channel>
+  <channel site="pluto.tv" site_id="66a7f0a78561260008c177f2" lang="en" xmltv_id="SalemNewsChannel.us@SD">Salem News Channel</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBA3000043LH" lang="en" xmltv_id="SamsungWildlife.us@SD">Samsung Wild Life</channel>
   <channel site="plex.tv" site_id="6233ee9222dcc1d9a93916b6" lang="en" xmltv_id="SamuelGoldwynChannel.us@SD">Samuel Goldwyn Channel</channel>
   <channel site="plex.tv" site_id="6233ef13ce37cac7a278664b" lang="en" xmltv_id="SamuelGoldwynClassics.us@SD">Samuel Goldwyn Classics</channel>
   <channel site="tvtv.us" site_id="37213" lang="en" xmltv_id="KSCI502.us@SD">SBS (KSCI-DT2) Long Beach, CA</channel>
+  <channel site="plex.tv" site_id="650b38f490baad1963ad96f9" lang="en" xmltv_id="ScaresbyShudder.us@SD">Scares by Shudder</channel>
   <channel site="distro.tv" site_id="36454" lang="en" xmltv_id="SchwabNetwork.us@SD">Schwab Network</channel>
   <channel site="tvguide.com" site_id="9200019847" lang="en" xmltv_id="Science.us@East">Science</channel>
   <channel site="plex.tv" site_id="6351991cccee3e1547a8831e" lang="en" xmltv_id="ScreamFactoryTV.us@SD">Scream Factory TV</channel>
@@ -2881,6 +2967,7 @@
   <channel site="tvtv.us" site_id="113004" lang="en" xmltv_id="ScreenPixVoices.us@SD">ScreenPix Voices</channel>
   <channel site="tvtv.us" site_id="113002" lang="en" xmltv_id="ScreenPixWesterns.us@SD">ScreenPix Westerns</channel>
   <channel site="tvpassport.com" site_id="scripps-news/5999" lang="en" xmltv_id="ScrippsNews.us@SD">Scripps News</channel>
+  <channel site="plex.tv" site_id="69b047eed42e70e462105dbb" lang="en" xmltv_id="ScrippsSportsNetwork.us@SD">Scripps Sports Network</channel>
   <channel site="tvpassport.com" site_id="sec-network-hd/13712" lang="en" xmltv_id="SECNetwork.us@SD">SEC Network HD</channel>
   <channel site="tvtv.us" site_id="32518" lang="en" xmltv_id="ShepherdsChapel.us@SD">Shepherd&apos;s Chapel</channel>
   <channel site="tvpassport.com" site_id="shop-lc/36273" lang="en" xmltv_id="ShopLC.us@SD">Shop LC</channel>
@@ -2919,6 +3006,8 @@
   <channel site="tvguide.com" site_id="9233017018" lang="en" xmltv_id="ShoxBet.us@East">SHOxBET</channel>
   <channel site="tvtv.us" site_id="20625" lang="en" xmltv_id="ShoxBet.us@West">SHOxBET West</channel>
   <channel site="tvtv.us" site_id="55773" lang="en" xmltv_id="WMBCTV634.us@SD">SinoVision (WMBC-DT4) Newton, NJ</channel>
+  <channel site="pluto.tv" site_id="633354b63df9700007f6a1b7" lang="en" xmltv_id="SitcomLegends.us@SD">Sitcom Legends</channel>
+  <channel site="pluto.tv" site_id="67882c1c7b11714b795c2008" lang="en" xmltv_id="SketchyAF.us@SD">Sketchy AF</channel>
   <channel site="plex.tv" site_id="5f12332eeca6a20040b328e5" lang="en" xmltv_id="SKWAD.us@SD">SKWAD</channel>
   <channel site="tvtv.us" site_id="49492" lang="en" xmltv_id="SkyLinkTV.us@SD">Sky Link TV</channel>
   <channel site="tvtv.us" site_id="64656" lang="en" xmltv_id="KXLA573.us@SD">Sky Link TV (KXLA-DT3) Los Angeles, CA</channel>
@@ -2935,6 +3024,7 @@
   <channel site="tvtv.us" site_id="49208" lang="en" xmltv_id="SmileTV.us@SD">Smile TV</channel>
   <channel site="tvguide.com" site_id="9233002112" lang="en" xmltv_id="SmithsonianChannel.us@East">Smithsonian</channel>
   <channel site="pluto.tv" site_id="5f21ea08007a49000762d349" lang="en" xmltv_id="SmithsonianChannelSelects.us@SD">Smithsonian Channel Selects</channel>
+  <channel site="plex.tv" site_id="639b8d803f4612cc150a5721" lang="en" xmltv_id="SmurfTV.us@SD">Smurf TV</channel>
   <channel site="plex.tv" site_id="5fc70600598c41002da3dd34" lang="en" xmltv_id="SNLVault.us@SD">SNL Vault</channel>
   <channel site="tvtv.us" site_id="115674" lang="en" xmltv_id="SoYummy.us@SD">So Yummy!</channel>
   <channel site="plex.tv" site_id="5f0ff262d71dcb00449ec012" lang="en" xmltv_id="SoReal.us@US">So... Real</channel>
@@ -2979,6 +3069,9 @@
   <channel site="tvtv.us" site_id="26078" lang="en" xmltv_id="StadiumCollegeSports.us@Central">Stadium College Sports Central</channel>
   <channel site="tvtv.us" site_id="26079" lang="en" xmltv_id="StadiumCollegeSports.us@Pacific">Stadium College Sports Pacific</channel>
   <channel site="pluto.tv" site_id="5efbd39f8c4ce900075d7698" lang="en" xmltv_id="StarTrek.us@US">Star Trek</channel>
+  <channel site="pluto.tv" site_id="65c69bbfd77d450008c7ffee" lang="en" xmltv_id="StarTrekDeepSpaceNine.us@SD">Star Trek: Deep Space Nine</channel>
+  <channel site="pluto.tv" site_id="695c32e61ca20bb8ca802eb9" lang="en" xmltv_id="StarTrekTheNextGeneration.us@SD">Star Trek: The Next Generation</channel>
+  <channel site="pluto.tv" site_id="634dacf51d90320007fcd5fa" lang="en" xmltv_id="StarTrekVoyager.us@SD">Star Trek: Voyager</channel>
   <channel site="tvtv.us" site_id="109454" lang="en" xmltv_id="StartTV.us@SD">Start TV</channel>
   <channel site="tvtv.us" site_id="92072" lang="en" xmltv_id="KDKATV22.us@SD">Start TV (KDKA-DT2) Pittsburgh, PA</channel>
   <channel site="tvtv.us" site_id="109818" lang="en" xmltv_id="KNLC246.us@SD">Start TV (KNLC-DT6) St Louis MO</channel>
@@ -3033,6 +3126,7 @@
   <channel site="tvtv.us" site_id="64008" lang="en" xmltv_id="WZME491.us@SD">Story Television (WZME-DT1) New York, NY</channel>
   <channel site="tvpassport.com" site_id="sundancetv-usa--east/1848" lang="en" xmltv_id="SundanceTV.us@East">SundanceTV USA - East</channel>
   <channel site="tvpassport.com" site_id="sundancetv-usa--west/4169" lang="en" xmltv_id="SundanceTV.us@West">SundanceTV USA - West</channel>
+  <channel site="pluto.tv" site_id="5f24662bebe0f0000767de32" lang="en" xmltv_id="SupernaturalDrama.us@SD">Supernatural Drama</channel>
   <channel site="plex.tv" site_id="6227c215c9f485cc7afe8c41" lang="en" xmltv_id="SurfNowTV.us@SD">Surfer TV</channel>
   <channel site="pluto.tv" site_id="5f21e7b24744c60007c1f6fc" lang="en" xmltv_id="Survivor.us@SD">Survivor</channel>
   <channel site="pluto.tv" site_id="683df56f5195c2a60a3f5559" lang="en" xmltv_id="SwerveSports.us@SD">Swerve Sports</channel>
@@ -3125,6 +3219,7 @@
   <channel site="xumo.tv" site_id="50#99991331" lang="en" xmltv_id="TheAsylum.us@US">The Asylum</channel>
   <channel site="pluto.tv" site_id="5f36d726234ce10007784f2a" lang="en" xmltv_id="TheBobRossChannel.us@SD">The Bob Ross Channel</channel>
   <channel site="xumo.tv" site_id="350#99951476" lang="en" xmltv_id="TheBoldtheBeautiful.us@UK">The Bold and the Beautiful</channel>
+  <channel site="pluto.tv" site_id="68e40b54cba140ddfe5fb3b5" lang="en" xmltv_id="TheBradyBunch.us@SD">The Brady Bunch</channel>
   <channel site="tvtv.us" site_id="122609" lang="en" xmltv_id="TheCarolBurnettShow.us@SD">The Carol Burnett Show</channel>
   <channel site="pluto.tv" site_id="5d48685da7e9f476aa8a1888" lang="en" xmltv_id="TheChallenge.us@SD">The Challenge</channel>
   <channel site="plex.tv" site_id="6668b7a5e4f56766e556a415" lang="en" xmltv_id="TheConners.us@SD">The Conners</channel>
@@ -3140,6 +3235,7 @@
   <channel site="tvtv.us" site_id="15616" lang="en" xmltv_id="WSSFLD512.us@SD">The Cowboy Channel (WSSF-LD2) Fayette, AL</channel>
   <channel site="tvtv.us" site_id="64020" lang="en" xmltv_id="WPCWDT1.us@SD">The CW (WPCW-DT1) Pittsburgh, PA</channel>
   <channel site="xumo.tv" site_id="200#99991390" lang="en" xmltv_id="TheDesignNetwork.us@SD">The Design Network</channel>
+  <channel site="plex.tv" site_id="6720271c727d52d7a0e0b495" lang="en" xmltv_id="TheDoctors.us@HD">The Doctors</channel>
   <channel site="tvtv.us" site_id="50839" lang="en" xmltv_id="WTTV42.us@SD">the Dot (WTTV-DT2) Indianapolis, IN</channel>
   <channel site="tvtv.us" site_id="11156" lang="en" xmltv_id="TheFamilyChannel.us@East">The Family Channel</channel>
   <channel site="tvtv.us" site_id="103862" lang="en" xmltv_id="WACP46.us@SD">The Family Channel (WACP-DT6) Atlantic City, NJ</channel>
@@ -3158,6 +3254,7 @@
   <channel site="tvtv.us" site_id="104952" lang="en" xmltv_id="WAGATV54.us@SD">the GrioTV (WAGA-DT4) Atanta, GA</channel>
   <channel site="tvtv.us" site_id="108537" lang="en" xmltv_id="WFLD324.us@SD">The GrioTV (WFLD-DT4) Chicago, IL</channel>
   <channel site="tvtv.us" site_id="82029" lang="en" xmltv_id="WTXFTV573.us@SD">The Griotv (WTXF-DT3) Philadelphia, PA</channel>
+  <channel site="pluto.tv" site_id="68e40bc9a1646a6c555a7e85" lang="en" xmltv_id="TheHillsLagunaBeach.us@SD">The Hills / Laguna Beach</channel>
   <channel site="pluto.tv" site_id="64dab9df3d48f40008868091" lang="en" xmltv_id="TheJamieOliverChannel.us@SD">The Jamie Oliver Channel</channel>
   <channel site="pluto.tv" site_id="6283d51144ad8f0007fa382d" lang="en" xmltv_id="TheJudgeJudyChannel.us@SD">The Judge Judy Channel</channel>
   <channel site="pluto.tv" site_id="5f7794a788d29000079d2f07" lang="en" xmltv_id="TheLoveBoat.us@SD">The Love Boat</channel>
@@ -3181,6 +3278,7 @@
   <channel site="pluto.tv" site_id="5e82bb378601b80007b4bd78" lang="es" xmltv_id="TheWalkingDeadenEspanol.us@SD">The Walking Dead en español</channel>
   <channel site="pluto.tv" site_id="62fa8176b9884200074ef5ae" lang="en" xmltv_id="TheWalkingDeadUniverse.us@SD">The Walking Dead Universe</channel>
   <channel site="tvpassport.com" site_id="the-weather-channel-hd/5599" lang="en" xmltv_id="TheWeatherChannel.us@SD">The Weather Channel HD</channel>
+  <channel site="pluto.tv" site_id="664e640a0120f40008be4582" lang="en" xmltv_id="TheWildWildWest.us@SD">The Wild Wild West</channel>
   <channel site="tvtv.us" site_id="21781" lang="en" xmltv_id="TheWordNetwork.us@SD">The Word Network</channel>
   <channel site="tvtv.us" site_id="17835" lang="en" xmltv_id="K13AVD5.us@SD">THIS (K13AV) Denver, CO</channel>
   <channel site="tvtv.us" site_id="42616" lang="en" xmltv_id="KABCTV73.us@SD">THIS (KABC-TV3) Los Angeles, CA</channel>
@@ -3225,8 +3323,11 @@
   <channel site="pluto.tv" site_id="5d695f7db53adf96b78e7ce3" lang="en" xmltv_id="TODAYAllDay.us@SD">TODAY All Day</channel>
   <channel site="tvtv.us" site_id="50914" lang="en" xmltv_id="Toku.us@SD">Toku</channel>
   <channel site="plex.tv" site_id="5f170d60b898490041b49359" lang="en" xmltv_id="ToonGoggles.us@SD">Toon Goggles</channel>
+  <channel site="pluto.tv" site_id="5dae084727c8af0009fe40a4" lang="en" xmltv_id="Tosh0.us@SD">Tosh.0</channel>
   <channel site="pluto.tv" site_id="5d0c16d686454ead733d08f8" lang="en" xmltv_id="TotallyTurtles.us@US">TOTALLY TURTLES</channel>
+  <channel site="pluto.tv" site_id="65c69bf23ef47d0008583967" lang="en" xmltv_id="ToughJobs.us@SD">Tough Jobs</channel>
   <channel site="plex.tv" site_id="6348b2cb1159f6a5ce819b89" lang="en" xmltv_id="TrailerParkBoysTheSwearNetShow.us@SD">Trailer Park Boys: The SwearNet Show</channel>
+  <channel site="pluto.tv" site_id="60fb053712f22a0007ff14d2" lang="en" xmltv_id="TransformersTV.us@SD">Transformers TV</channel>
   <channel site="tvguide.com" site_id="9233000035" lang="en" xmltv_id="TravelChannel.us@East">Travel</channel>
   <channel site="plex.tv" site_id="60ede94f7da2ef002c55ce9b" lang="en" xmltv_id="TribecaChannel.us@SD">Tribeca Channel</channel>
   <channel site="tvtv.us" site_id="91496" lang="en" xmltv_id="TrueCrimeNetwork.us@SD">True Crime Network</channel>
@@ -3366,9 +3467,11 @@
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBC3600015GF" lang="en" xmltv_id="VevoLatino.us@SD">Vevo Latino</channel>
   <channel site="pluto.tv" site_id="5d93b635b43dd1a399b39eee" lang="en" xmltv_id="VevoPop.us@SD">Vevo Pop</channel>
   <channel site="pluto.tv" site_id="5da0d83f66c9700009b96d0e" lang="en" xmltv_id="VevoRB.us@SD">Vevo R&amp;B</channel>
+  <channel site="pluto.tv" site_id="61d4c2817a823d00070ba53e" lang="en" xmltv_id="VevoTrueSchoolHipHop.us@SD">Vevo True School Hip-Hop</channel>
   <channel site="tvtv.us" site_id="83053" lang="en" xmltv_id="KDOCTV565.us@SD">VGNTV (KDOC-DT5) Los Angeles, CA</channel>
   <channel site="tvpassport.com" site_id="vh1-hd--eastern/6204" lang="en" xmltv_id="VH1.us@East">VH1 HD - Eastern</channel>
   <channel site="tvpassport.com" site_id="vh1-hd--pacific-feed/16234" lang="en" xmltv_id="VH1.us@West">VH1 HD - Pacific Feed</channel>
+  <channel site="pluto.tv" site_id="66abefe5d2d50d00082c7d12" lang="en" xmltv_id="VH1QueensofReality.us@SD">VH1 Queens of Reality</channel>
   <channel site="tvguide.com" site_id="9233002242" lang="en" xmltv_id="VICETV.us@SD">VICE</channel>
   <channel site="plex.tv" site_id="635ff8bb66f96b46951ab7f3" lang="en" xmltv_id="ViceNews.us@SD">Vice News</channel>
   <channel site="tvtv.us" site_id="52208" lang="en" xmltv_id="ViendoMovies.us@SD">ViendoMovies</channel>
@@ -3408,6 +3511,7 @@
   <channel site="i.mjh.nz" site_id="PBS/all#WEIU" lang="en" xmltv_id="WEIUTV511.us@HD">WEIUDT</channel>
   <channel site="plex.tv" site_id="685f0f5c593aba51f211823b" lang="en" xmltv_id="TheWendyWilliamsShow.us@SD">Wendy Williams</channel>
   <channel site="i.mjh.nz" site_id="PBS/all#WENH" lang="en" xmltv_id="WENHTV111.us@HD">WENHDT</channel>
+  <channel site="pluto.tv" site_id="5e8df4bc16e34700077e77d3" lang="en" xmltv_id="WesternTV.us@SD">Western TV</channel>
   <channel site="tvtv.us" site_id="21526" lang="en" xmltv_id="WETATV262.us@HD">WETA UK (WETA-DT2) Washington D.C.</channel>
   <channel site="i.mjh.nz" site_id="PBS/all#WETP" lang="en" xmltv_id="WETPTV21.us@HD">WETPDT</channel>
   <channel site="ontvtonight.com" site_id="us#69033219/wfdc-hdtv-univision-14" lang="en" xmltv_id="WFDCDT501.us@HD">WFDC HDTV Univision 14</channel>
@@ -3516,16 +3620,21 @@
   <channel site="ontvtonight.com" site_id="us#5739936960/wyou-cozi-tv" lang="en" xmltv_id="WYOU224.us@SD">WYOU COZI TV</channel>
   <channel site="ontvtonight.com" site_id="us#4044136931/wyou-ion-mystery" lang="en" xmltv_id="WYOU222.us@SD">WYOU ION Mystery</channel>
   <channel site="plex.tv" site_id="621670feab2095ca85353ad4" lang="en" xmltv_id="XFCTV.us@SD">XFC TV</channel>
+  <channel site="plex.tv" site_id="688005bc015fe7e375a1a0aa" lang="en" xmltv_id="XITE60s70sGroove.nl@US">XITE 60s &amp; 70s Groove</channel>
   <channel site="plex.tv" site_id="6889430a3b7708975e7c07e3" lang="en" xmltv_id="XITE90sThrowback.us@SD">XITE 90s Throwback</channel>
   <channel site="plex.tv" site_id="68894a9267ddc0ef2cdbf503" lang="en" xmltv_id="XITECelebrates.us@SD">XITE Celebrates</channel>
   <channel site="plex.tv" site_id="68894b6e10df0c242e4136cc" lang="en" xmltv_id="XITEHipHopEvolution.us@SD">XITE Hip-Hop Evolution</channel>
+  <channel site="plex.tv" site_id="688002cd996f1a2fb393a6e3" lang="en" xmltv_id="XITEHits.nl@US">XITE Hits</channel>
+  <channel site="plex.tv" site_id="6889467267ddc0ef2cdbf4ff" lang="en" xmltv_id="XITEJustChill.nl@US">XITE Just Chill</channel>
   <channel site="plex.tv" site_id="6889479e67ddc0ef2cdbf501" lang="en" xmltv_id="XITENuevoLatino.us@SD">XITE Nuevo Latino</channel>
   <channel site="plex.tv" site_id="68800c6c4033a6a442ad923b" lang="en" xmltv_id="XITERBFeels.us@SD">XITE R&amp;B Feels</channel>
   <channel site="plex.tv" site_id="68800b694033a6a442ad9239" lang="en" xmltv_id="XITERapGame.us@SD">XITE Rap Game</channel>
+  <channel site="plex.tv" site_id="68800806996f1a2fb393a6e5" lang="en" xmltv_id="XITERockxMetal.nl@US">XITE Rock x Metal</channel>
   <channel site="plex.tv" site_id="68800a594033a6a442ad9237" lang="en" xmltv_id="XITESiempreLatino.us@SD">XITE Siempre Latino</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USBC2100008DP" lang="en" xmltv_id="XploreTV.us@SD">Xplore</channel>
   <channel site="i.mjh.nz" site_id="SamsungTVPlus/us#USAK3508706A" lang="en" xmltv_id="SkillsPlusThrills.us@SD">Xtreme Outdoor Presented by HISTORY</channel>
   <channel site="xumo.tv" site_id="0#99991397" lang="en" xmltv_id="XumoFreeWesterns.us@SD">Xumo Free Westerns</channel>
+  <channel site="plex.tv" site_id="68b0af6097cf9742e13391a5" lang="en" xmltv_id="YahooSportsNetwork.us@HD">Yahoo! Sports Network</channel>
   <channel site="tvpassport.com" site_id="yes-network/1953" lang="en" xmltv_id="YesNetwork.us@SD">YES Network</channel>
   <channel site="tvtv.us" site_id="17279" lang="en" xmltv_id="YES2Overflow.us@SD">YES2 Overflow</channel>
   <channel site="pluto.tv" site_id="5d14fc31252d35decbc4080b" lang="en" xmltv_id="YoMTV.us@SD">Yo! MTV</channel>

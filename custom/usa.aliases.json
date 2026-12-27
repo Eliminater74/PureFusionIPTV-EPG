@@ -1,5 +1,20 @@
 [
   {
+    "id": "00sreplay.pluto",
+    "xmltv_id": "00sReplay.us@SD",
+    "name": "PLUTO US 00S REPLAY"
+  },
+  {
+    "id": "00sreplay.us",
+    "xmltv_id": "00sReplay.us@SD",
+    "name": "00s Replay"
+  },
+  {
+    "id": "00sReplay.us",
+    "xmltv_id": "00sReplay.us@SD",
+    "name": "00s Replay"
+  },
+  {
     "id": "24hourfreemovies.us",
     "xmltv_id": "24HourFreeMovies.us@SD",
     "name": "24 Hour Free Movies"
@@ -93,6 +108,31 @@
     "id": "80sRewind.us",
     "xmltv_id": "80sRewind.us@SD",
     "name": "80s Rewind"
+  },
+  {
+    "id": "90skids.pluto",
+    "xmltv_id": "90sKids.us@SD",
+    "name": "PLUTO US 90 S KIDS"
+  },
+  {
+    "id": "90skids.us",
+    "xmltv_id": "90sKids.us@SD",
+    "name": "90's Kids"
+  },
+  {
+    "id": "90sKids.us",
+    "xmltv_id": "90sKids.us@SD",
+    "name": "90's Kids"
+  },
+  {
+    "id": "90skidstv2.us",
+    "xmltv_id": "90sKidsTV2.us@SD",
+    "name": "90s Kids TV 2"
+  },
+  {
+    "id": "90sKidsTV2.us",
+    "xmltv_id": "90sKidsTV2.us@SD",
+    "name": "90s Kids TV 2"
   },
   {
     "id": "90sthrowback.pluto",
@@ -425,6 +465,16 @@
     "name": "American Heroes Channel"
   },
   {
+    "id": "americanninjawarrior.us",
+    "xmltv_id": "AmericanNinjaWarrior.us@SD",
+    "name": "American Ninja Warrior"
+  },
+  {
+    "id": "AmericanNinjaWarrior.us",
+    "xmltv_id": "AmericanNinjaWarrior.us@SD",
+    "name": "American Ninja Warrior"
+  },
+  {
     "id": "americasauctionchannel.us",
     "xmltv_id": "AmericasAuctionChannel.us@SD",
     "name": "America's Auction Channel"
@@ -433,6 +483,16 @@
     "id": "AmericasAuctionChannel.us",
     "xmltv_id": "AmericasAuctionChannel.us@SD",
     "name": "America's Auction Channel"
+  },
+  {
+    "id": "americasnexttopmodel.us",
+    "xmltv_id": "AmericasNextTopModel.us@SD",
+    "name": "America's Next Top Model"
+  },
+  {
+    "id": "AmericasNextTopModel.us",
+    "xmltv_id": "AmericasNextTopModel.us@SD",
+    "name": "America's Next Top Model"
   },
   {
     "id": "americastestkitchen.pluto",
@@ -465,6 +525,16 @@
     "name": "America's Voice News"
   },
   {
+    "id": "americateve.us",
+    "xmltv_id": "AmericaTeVe.us@SD",
+    "name": "AMERICATEVÉ"
+  },
+  {
+    "id": "AmericaTeVe.us",
+    "xmltv_id": "AmericaTeVe.us@SD",
+    "name": "AMERICATEVÉ"
+  },
+  {
     "id": "amp2.us",
     "xmltv_id": "AMP2.us@SD",
     "name": "AMP2"
@@ -473,6 +543,16 @@
     "id": "AMP2.us",
     "xmltv_id": "AMP2.us@SD",
     "name": "AMP2"
+  },
+  {
+    "id": "andromeda.us",
+    "xmltv_id": "Andromeda.us@Spain",
+    "name": "Andromeda"
+  },
+  {
+    "id": "Andromeda.us",
+    "xmltv_id": "Andromeda.us@Spain",
+    "name": "Andromeda"
   },
   {
     "id": "angermanagement.us",
@@ -705,6 +785,26 @@
     "name": "AWE"
   },
   {
+    "id": "aweplus.us",
+    "xmltv_id": "AWEPlus.us@SD",
+    "name": "AWE Plus"
+  },
+  {
+    "id": "AWEPlus.us",
+    "xmltv_id": "AWEPlus.us@SD",
+    "name": "AWE Plus"
+  },
+  {
+    "id": "awsn.us",
+    "xmltv_id": "AWSN.us@SD",
+    "name": "AWSN"
+  },
+  {
+    "id": "AWSN.us",
+    "xmltv_id": "AWSN.us@SD",
+    "name": "AWSN"
+  },
+  {
     "id": "axstv.us",
     "xmltv_id": "AXSTV.us@SD",
     "name": "AXS TV"
@@ -713,6 +813,21 @@
     "id": "AXSTV.us",
     "xmltv_id": "AXSTV.us@SD",
     "name": "AXS TV"
+  },
+  {
+    "id": "b4umusic.in",
+    "xmltv_id": "B4UMusic.in@USA",
+    "name": "B4U Music USA"
+  },
+  {
+    "id": "B4UMusic.in",
+    "xmltv_id": "B4UMusic.in@USA",
+    "name": "B4U Music USA"
+  },
+  {
+    "id": "b4umusic.us",
+    "xmltv_id": "B4UMusic.in@USA",
+    "name": "B4U MUSIC"
   },
   {
     "id": "babyfirst.us",
@@ -795,6 +910,16 @@
     "name": "Bally Sports San Diego"
   },
   {
+    "id": "barktv.us",
+    "xmltv_id": "BarkTV.us@SD",
+    "name": "Bark TV"
+  },
+  {
+    "id": "BarkTV.us",
+    "xmltv_id": "BarkTV.us@SD",
+    "name": "Bark TV"
+  },
+  {
     "id": "barrescue.us",
     "xmltv_id": "BarRescue.us@SD",
     "name": "Bar Rescue"
@@ -803,6 +928,16 @@
     "id": "BarRescue.us",
     "xmltv_id": "BarRescue.us@SD",
     "name": "Bar Rescue"
+  },
+  {
+    "id": "battlestargalactica.us",
+    "xmltv_id": "BattlestarGalactica.us@SD",
+    "name": "Battlestar Galactica"
+  },
+  {
+    "id": "BattlestarGalactica.us",
+    "xmltv_id": "BattlestarGalactica.us@SD",
+    "name": "Battlestar Galactica"
   },
   {
     "id": "baywatch.us",
@@ -823,6 +958,26 @@
     "id": "BBCAmerica.us",
     "xmltv_id": "BBCAmerica.us@East",
     "name": "BBC America - East HD"
+  },
+  {
+    "id": "bbcearth.pluto",
+    "xmltv_id": "BBCEarth.uk@US",
+    "name": "PLUTO US BBC EARTH"
+  },
+  {
+    "id": "bbcearth.uk",
+    "xmltv_id": "BBCEarth.uk@US",
+    "name": "BBC Earth"
+  },
+  {
+    "id": "BBCEarth.uk",
+    "xmltv_id": "BBCEarth.uk@US",
+    "name": "BBC Earth"
+  },
+  {
+    "id": "bbcearth.us",
+    "xmltv_id": "BBCEarth.uk@US",
+    "name": "BBC Earth"
   },
   {
     "id": "bbcfood.us",
@@ -853,6 +1008,91 @@
     "id": "BBCTravel.us",
     "xmltv_id": "BBCTravel.us@Germany",
     "name": "BBC Travel"
+  },
+  {
+    "id": "beinsports3.qa",
+    "xmltv_id": "beINSports3.qa@USA",
+    "name": "beIN SPORTS 3"
+  },
+  {
+    "id": "beINSports3.qa",
+    "xmltv_id": "beINSports3.qa@USA",
+    "name": "beIN SPORTS 3"
+  },
+  {
+    "id": "beinsports4.qa",
+    "xmltv_id": "beINSports4.qa@USA",
+    "name": "beIN SPORTS 4"
+  },
+  {
+    "id": "beINSports4.qa",
+    "xmltv_id": "beINSports4.qa@USA",
+    "name": "beIN SPORTS 4"
+  },
+  {
+    "id": "beinsports4.us",
+    "xmltv_id": "beINSports4.qa@USA",
+    "name": "BEIN SPORTS 4"
+  },
+  {
+    "id": "beinsports5.qa",
+    "xmltv_id": "beINSports5.qa@USA",
+    "name": "beIN SPORTS 5"
+  },
+  {
+    "id": "beINSports5.qa",
+    "xmltv_id": "beINSports5.qa@USA",
+    "name": "beIN SPORTS 5"
+  },
+  {
+    "id": "beinsports5.us",
+    "xmltv_id": "beINSports5.qa@USA",
+    "name": "BEIN SPORTS 5"
+  },
+  {
+    "id": "beinsports6.qa",
+    "xmltv_id": "beINSports6.qa@USA",
+    "name": "beIN SPORTS 6"
+  },
+  {
+    "id": "beINSports6.qa",
+    "xmltv_id": "beINSports6.qa@USA",
+    "name": "beIN SPORTS 6"
+  },
+  {
+    "id": "beinsports6.us",
+    "xmltv_id": "beINSports6.qa@USA",
+    "name": "BEIN SPORTS 6"
+  },
+  {
+    "id": "beinsports7.qa",
+    "xmltv_id": "beINSports7.qa@USA",
+    "name": "beIN SPORTS 7"
+  },
+  {
+    "id": "beINSports7.qa",
+    "xmltv_id": "beINSports7.qa@USA",
+    "name": "beIN SPORTS 7"
+  },
+  {
+    "id": "beinsports7.us",
+    "xmltv_id": "beINSports7.qa@USA",
+    "name": "BEIN SPORTS 7"
+  },
+  {
+    "id": "beinsports8.qa",
+    "xmltv_id": "beINSports8.qa@USA",
+    "name": "beIN SPORTS 8"
+  },
+  {
+    "id": "beINSports8.qa",
+    "xmltv_id": "beINSports8.qa@USA",
+    "name": "beIN SPORTS 8"
+  },
+  {
+    "id": "beinsports8.us",
+    "xmltv_id": "beINSports8.qa@USA",
+    "name": "BEIN SPORTS 8"
   },
   {
     "id": "beinsportsusa.us",
@@ -905,14 +1145,19 @@
     "name": "Bellator MMA"
   },
   {
+    "id": "bestofdrphil.pluto",
+    "xmltv_id": "BestofDrPhil.us@SD",
+    "name": "PLUTO US BEST OF DR PHIL"
+  },
+  {
     "id": "bestofdrphil.us",
     "xmltv_id": "BestofDrPhil.us@SD",
-    "name": "Dr. Phil"
+    "name": "Best of Dr. Phil"
   },
   {
     "id": "BestofDrPhil.us",
     "xmltv_id": "BestofDrPhil.us@SD",
-    "name": "Dr. Phil"
+    "name": "Best of Dr. Phil"
   },
   {
     "id": "bet.us",
@@ -933,6 +1178,16 @@
     "id": "BETClassicsPlutoTV.us",
     "xmltv_id": "BETClassicsPlutoTV.us@France",
     "name": "BET Classics"
+  },
+  {
+    "id": "betcomedymovies.us",
+    "xmltv_id": "BETComedyMovies.us@SD",
+    "name": "BET Comedy Movies"
+  },
+  {
+    "id": "BETComedyMovies.us",
+    "xmltv_id": "BETComedyMovies.us@SD",
+    "name": "BET Comedy Movies"
   },
   {
     "id": "betgospel.us",
@@ -990,6 +1245,26 @@
     "name": "The Weather Channel"
   },
   {
+    "id": "betthrowbacks.us",
+    "xmltv_id": "BETThrowbacks.us@SD",
+    "name": "BET Throwbacks"
+  },
+  {
+    "id": "BETThrowbacks.us",
+    "xmltv_id": "BETThrowbacks.us@SD",
+    "name": "BET Throwbacks"
+  },
+  {
+    "id": "betvisionaries.us",
+    "xmltv_id": "BETVisionaries.us@SD",
+    "name": "BET Visionaries"
+  },
+  {
+    "id": "BETVisionaries.us",
+    "xmltv_id": "BETVisionaries.us@SD",
+    "name": "BET Visionaries"
+  },
+  {
     "id": "betwest.us",
     "xmltv_id": "BET.us@West",
     "name": "TV BET WEST"
@@ -1028,6 +1303,26 @@
     "id": "BeyondBeliefFactorFiction.us",
     "xmltv_id": "BeyondBeliefFactorFiction.us@UK",
     "name": "Beyond Belief"
+  },
+  {
+    "id": "beyondthegates.us",
+    "xmltv_id": "BeyondtheGates.us@SD",
+    "name": "Beyond the Gates"
+  },
+  {
+    "id": "BeyondtheGates.us",
+    "xmltv_id": "BeyondtheGates.us@SD",
+    "name": "Beyond the Gates"
+  },
+  {
+    "id": "bigbrother.us",
+    "xmltv_id": "BigBrother.us@SD",
+    "name": "Big Brother"
+  },
+  {
+    "id": "BigBrother.us",
+    "xmltv_id": "BigBrother.us@SD",
+    "name": "Big Brother"
   },
   {
     "id": "bigten.us",
@@ -1160,6 +1455,16 @@
     "name": "BET Cinema"
   },
   {
+    "id": "blackfamilysitcoms.us",
+    "xmltv_id": "BlackFamilySitcoms.us@SD",
+    "name": "Black Family Sitcoms"
+  },
+  {
+    "id": "BlackFamilySitcoms.us",
+    "xmltv_id": "BlackFamilySitcoms.us@SD",
+    "name": "Black Family Sitcoms"
+  },
+  {
     "id": "blackinkcrew.pluto",
     "xmltv_id": "BlackInkCrew.us@SD",
     "name": "PLUTO US BLACK INK CREW"
@@ -1253,6 +1558,26 @@
     "id": "BlueBloods.us",
     "xmltv_id": "BlueBloods.us@SD",
     "name": "Blue Bloods"
+  },
+  {
+    "id": "bonanza.us",
+    "xmltv_id": "Bonanza.us@SD",
+    "name": "Bonanza"
+  },
+  {
+    "id": "Bonanza.us",
+    "xmltv_id": "Bonanza.us@SD",
+    "name": "Bonanza"
+  },
+  {
+    "id": "bondirescue.us",
+    "xmltv_id": "BondiRescue.us@CA",
+    "name": "Bondi Rescue"
+  },
+  {
+    "id": "BondiRescue.us",
+    "xmltv_id": "BondiRescue.us@CA",
+    "name": "Bondi Rescue"
   },
   {
     "id": "boomerang.us",
@@ -1405,6 +1730,21 @@
     "name": "Discovery Family Channel"
   },
   {
+    "id": "carchase.pluto",
+    "xmltv_id": "CarChase.us@SD",
+    "name": "PLUTO US CAR CHASE"
+  },
+  {
+    "id": "carchase.us",
+    "xmltv_id": "CarChase.us@SD",
+    "name": "Car Chase"
+  },
+  {
+    "id": "CarChase.us",
+    "xmltv_id": "CarChase.us@SD",
+    "name": "Car Chase"
+  },
+  {
     "id": "carstv.us",
     "xmltv_id": "CarsTV.us@SD",
     "name": "Cars.TV HD"
@@ -1458,6 +1798,16 @@
     "id": "CBS.us",
     "xmltv_id": "CBS.us@East",
     "name": "CBS - Eastern"
+  },
+  {
+    "id": "cbsenespanol.us",
+    "xmltv_id": "CBSenespanol.us@SD",
+    "name": "CBS en español"
+  },
+  {
+    "id": "CBSenespanol.us",
+    "xmltv_id": "CBSenespanol.us@SD",
+    "name": "CBS en español"
   },
   {
     "id": "cbskcbs.us",
@@ -1550,6 +1900,16 @@
     "name": "CBS News Detroit"
   },
   {
+    "id": "cbsnewsdfw.us",
+    "xmltv_id": "CBSNewsDFW.us@SD",
+    "name": "CBS News Texas"
+  },
+  {
+    "id": "CBSNewsDFW.us",
+    "xmltv_id": "CBSNewsDFW.us@SD",
+    "name": "CBS News Texas"
+  },
+  {
     "id": "cbsnewslosangeles.us",
     "xmltv_id": "CBSNewsLosAngeles.us@SD",
     "name": "CBS News Los Angeles"
@@ -1595,6 +1955,16 @@
     "name": "CBS News New York"
   },
   {
+    "id": "cbsnewsphilly.us",
+    "xmltv_id": "CBSNewsPhilly.us@SD",
+    "name": "CBS News Philadelphia"
+  },
+  {
+    "id": "CBSNewsPhilly.us",
+    "xmltv_id": "CBSNewsPhilly.us@SD",
+    "name": "CBS News Philadelphia"
+  },
+  {
     "id": "cbsnewspittsburgh.us",
     "xmltv_id": "CBSNewsPittsburgh.us@SD",
     "name": "CBS News Pittsburgh"
@@ -1613,6 +1983,11 @@
     "id": "CBSNewsSacramento.us",
     "xmltv_id": "CBSNewsSacramento.us@SD",
     "name": "CBS News Sacramento"
+  },
+  {
+    "id": "cbsnewstexas.pluto",
+    "xmltv_id": "CBSNewsDFW.us@SD",
+    "name": "PLUTO US CBS NEWS TEXAS"
   },
   {
     "id": "cbssportsgolazonetwork.us",
@@ -1765,6 +2140,16 @@
     "name": "TEEN NICK"
   },
   {
+    "id": "cheersplusfrasier.us",
+    "xmltv_id": "CheersPlusFrasier.us@SD",
+    "name": "Cheers + Frasier"
+  },
+  {
+    "id": "CheersPlusFrasier.us",
+    "xmltv_id": "CheersPlusFrasier.us@SD",
+    "name": "Cheers + Frasier"
+  },
+  {
     "id": "cineadrenalina.pluto",
     "xmltv_id": "CineAdrenalina.us@SD",
     "name": "PLUTO US CINE ADRENALINA"
@@ -1778,6 +2163,36 @@
     "id": "CineAdrenalina.us",
     "xmltv_id": "CineAdrenalina.us@SD",
     "name": "Cine adrenalina"
+  },
+  {
+    "id": "cineamor.us",
+    "xmltv_id": "CineAmor.us@SD",
+    "name": "Cine Amor"
+  },
+  {
+    "id": "CineAmor.us",
+    "xmltv_id": "CineAmor.us@SD",
+    "name": "Cine Amor"
+  },
+  {
+    "id": "cineaventura.us",
+    "xmltv_id": "Cineaventura.us@SD",
+    "name": "Cine aventura"
+  },
+  {
+    "id": "Cineaventura.us",
+    "xmltv_id": "Cineaventura.us@SD",
+    "name": "Cine aventura"
+  },
+  {
+    "id": "cineenespanol.us",
+    "xmltv_id": "Cineenespanol.us@SD",
+    "name": "Cine en español"
+  },
+  {
+    "id": "Cineenespanol.us",
+    "xmltv_id": "Cineenespanol.us@SD",
+    "name": "Cine en español"
   },
   {
     "id": "cineestelar.us",
@@ -1960,6 +2375,16 @@
     "name": "Circle"
   },
   {
+    "id": "circlecountry.us",
+    "xmltv_id": "CircleCountry.us@SD",
+    "name": "Circle Country"
+  },
+  {
+    "id": "CircleCountry.us",
+    "xmltv_id": "CircleCountry.us@SD",
+    "name": "Circle Country"
+  },
+  {
     "id": "circletv.us",
     "xmltv_id": "Circle.us@SD",
     "name": "Circle"
@@ -2030,6 +2455,16 @@
     "name": "Classic Movies Channel"
   },
   {
+    "id": "classicmoviewesterns.us",
+    "xmltv_id": "ClassicMovieWesterns.us@SD",
+    "name": "Classic Movie Westerns"
+  },
+  {
+    "id": "ClassicMovieWesterns.us",
+    "xmltv_id": "ClassicMovieWesterns.us@SD",
+    "name": "Classic Movie Westerns"
+  },
+  {
     "id": "classictvcomedy.pluto",
     "xmltv_id": "ClassicTVComedy.us@SD",
     "name": "PLUTO US CLASSIC TV COMEDY"
@@ -2043,6 +2478,21 @@
     "id": "ClassicTVComedy.us",
     "xmltv_id": "ClassicTVComedy.us@SD",
     "name": "Classic TV Comedy"
+  },
+  {
+    "id": "classictvcrimedrama.pluto",
+    "xmltv_id": "ClassicTVCrimeDrama.us@SD",
+    "name": "PLUTO US CLASSIC TV CRIME DRAMA"
+  },
+  {
+    "id": "classictvcrimedrama.us",
+    "xmltv_id": "ClassicTVCrimeDrama.us@SD",
+    "name": "Classic TV Crime Drama"
+  },
+  {
+    "id": "ClassicTVCrimeDrama.us",
+    "xmltv_id": "ClassicTVCrimeDrama.us@SD",
+    "name": "Classic TV Crime Drama"
   },
   {
     "id": "classictvdrama.pluto",
@@ -2167,12 +2617,12 @@
   {
     "id": "cnnheadlines.us",
     "xmltv_id": "CNNHeadlines.us@SD",
-    "name": "CNN Headlines"
+    "name": "CNN HEADLINES"
   },
   {
     "id": "CNNHeadlines.us",
     "xmltv_id": "CNNHeadlines.us@SD",
-    "name": "CNN Headlines"
+    "name": "CNN HEADLINES"
   },
   {
     "id": "cnninternational.us",
@@ -2280,6 +2730,21 @@
     "name": "Comet TV"
   },
   {
+    "id": "confessbynosey.pluto",
+    "xmltv_id": "ConfessbyNosey.us@US",
+    "name": "PLUTO US CONFESS BY NOSEY"
+  },
+  {
+    "id": "confessbynosey.us",
+    "xmltv_id": "ConfessbyNosey.us@US",
+    "name": "Confess by Nosey"
+  },
+  {
+    "id": "ConfessbyNosey.us",
+    "xmltv_id": "ConfessbyNosey.us@US",
+    "name": "Confess by Nosey"
+  },
+  {
     "id": "contv.us",
     "xmltv_id": "CONtv.us@SD",
     "name": "CONtv"
@@ -2333,6 +2798,16 @@
     "id": "CourtTV.us",
     "xmltv_id": "CourtTV.us@SD",
     "name": "Court TV Network"
+  },
+  {
+    "id": "courttvlegendarytrials.us",
+    "xmltv_id": "CourtTVLegendaryTrials.us@SD",
+    "name": "Court TV Legendary Trials"
+  },
+  {
+    "id": "CourtTVLegendaryTrials.us",
+    "xmltv_id": "CourtTVLegendaryTrials.us@SD",
+    "name": "Court TV Legendary Trials"
   },
   {
     "id": "courttvmystery.us",
@@ -2455,6 +2930,61 @@
     "name": "CSI en Español"
   },
   {
+    "id": "csimiami.us",
+    "xmltv_id": "CSIMiami.us@SD",
+    "name": "CSI: Miami"
+  },
+  {
+    "id": "CSIMiami.us",
+    "xmltv_id": "CSIMiami.us@SD",
+    "name": "CSI: Miami"
+  },
+  {
+    "id": "csimiamienespañol.pluto",
+    "xmltv_id": "CSIMiamienespanol.us@SD",
+    "name": "PLUTO US CSI MIAMI EN ESPAÑOL"
+  },
+  {
+    "id": "csimiamienespanol.us",
+    "xmltv_id": "CSIMiamienespanol.us@SD",
+    "name": "CSI: Miami en español"
+  },
+  {
+    "id": "CSIMiamienespanol.us",
+    "xmltv_id": "CSIMiamienespanol.us@SD",
+    "name": "CSI: Miami en español"
+  },
+  {
+    "id": "csiny.pluto",
+    "xmltv_id": "CSINY.us@SD",
+    "name": "PLUTO US CSI NY"
+  },
+  {
+    "id": "csiny.us",
+    "xmltv_id": "CSINY.us@SD",
+    "name": "CSI: NY"
+  },
+  {
+    "id": "CSINY.us",
+    "xmltv_id": "CSINY.us@SD",
+    "name": "CSI: NY"
+  },
+  {
+    "id": "csinyenespañol.pluto",
+    "xmltv_id": "CSINYenespanol.us@SD",
+    "name": "PLUTO US CSI NY EN ESPAÑOL"
+  },
+  {
+    "id": "csinyenespanol.us",
+    "xmltv_id": "CSINYenespanol.us@SD",
+    "name": "CSI: NY en español"
+  },
+  {
+    "id": "CSINYenespanol.us",
+    "xmltv_id": "CSINYenespanol.us@SD",
+    "name": "CSI: NY en español"
+  },
+  {
     "id": "cspan.us",
     "xmltv_id": "CSPAN.us@SD",
     "name": "C-SPAN"
@@ -2547,12 +3077,27 @@
   {
     "id": "dateline247.us",
     "xmltv_id": "Dateline247.us@SD",
-    "name": "Dateline"
+    "name": "Dateline 24/7"
   },
   {
     "id": "Dateline247.us",
     "xmltv_id": "Dateline247.us@SD",
-    "name": "Dateline"
+    "name": "Dateline 24/7"
+  },
+  {
+    "id": "datingdisasters.pluto",
+    "xmltv_id": "DatingDisasters.us@SD",
+    "name": "PLUTO US DATING DISASTERS"
+  },
+  {
+    "id": "datingdisasters.us",
+    "xmltv_id": "DatingDisasters.us@SD",
+    "name": "Dating Disasters"
+  },
+  {
+    "id": "DatingDisasters.us",
+    "xmltv_id": "DatingDisasters.us@SD",
+    "name": "Dating Disasters"
   },
   {
     "id": "daystarespañol.us",
@@ -2578,6 +3123,16 @@
     "id": "DaystarTVEspanol.us",
     "xmltv_id": "DaystarTVEspanol.us@SD",
     "name": "Daystar Español"
+  },
+  {
+    "id": "dccmakingtheteam.us",
+    "xmltv_id": "DCCMakingtheTeam.us@SD",
+    "name": "DCC: Making the Team"
+  },
+  {
+    "id": "DCCMakingtheTeam.us",
+    "xmltv_id": "DCCMakingtheTeam.us@SD",
+    "name": "DCC: Making the Team"
   },
   {
     "id": "dealornodeal.pluto",
@@ -2920,6 +3475,16 @@
     "name": "Dry Bar Comedy"
   },
   {
+    "id": "dungeonsdragonsadventures.us",
+    "xmltv_id": "DungeonsDragonsAdventures.us@SD",
+    "name": "Dungeons & Dragons Adventures"
+  },
+  {
+    "id": "DungeonsDragonsAdventures.us",
+    "xmltv_id": "DungeonsDragonsAdventures.us@SD",
+    "name": "Dungeons & Dragons Adventures"
+  },
+  {
     "id": "dungeontv.us",
     "xmltv_id": "DungeonTV.us@SD",
     "name": "Dungeon TV"
@@ -2945,6 +3510,21 @@
     "name": "Dust"
   },
   {
+    "id": "dynasty.pluto",
+    "xmltv_id": "Dynasty.us@SD",
+    "name": "PLUTO US DYNASTY"
+  },
+  {
+    "id": "dynasty.us",
+    "xmltv_id": "Dynasty.us@SD",
+    "name": "Dynasty"
+  },
+  {
+    "id": "Dynasty.us",
+    "xmltv_id": "Dynasty.us@SD",
+    "name": "Dynasty"
+  },
+  {
     "id": "e.us",
     "xmltv_id": "E.us@East",
     "name": "E! Entertainment USA HD - East"
@@ -2963,6 +3543,16 @@
     "id": "EbonyTVbyLionsgate.us",
     "xmltv_id": "EbonyTVbyLionsgate.us@SD",
     "name": "Ebony TV by Lionsgate"
+  },
+  {
+    "id": "eddieswonderland.us",
+    "xmltv_id": "EddiesWonderland.us@SD",
+    "name": "Eddie's Wonderland"
+  },
+  {
+    "id": "EddiesWonderland.us",
+    "xmltv_id": "EddiesWonderland.us@SD",
+    "name": "Eddie's Wonderland"
   },
   {
     "id": "eentertainment.us",
@@ -3013,6 +3603,16 @@
     "id": "ElectricNow.us",
     "xmltv_id": "ElectricNow.us@SD",
     "name": "Electric Now"
+  },
+  {
+    "id": "elevationchurchnetwork.us",
+    "xmltv_id": "ElevationChurchNetwork.us@HD",
+    "name": "Elevation Church Network"
+  },
+  {
+    "id": "ElevationChurchNetwork.us",
+    "xmltv_id": "ElevationChurchNetwork.us@HD",
+    "name": "Elevation Church Network"
   },
   {
     "id": "enlacetbn.us",
@@ -3395,6 +3995,16 @@
     "name": "Extreme Jobs"
   },
   {
+    "id": "f1channel.ie",
+    "xmltv_id": "F1Channel.ie@US",
+    "name": "F1 Channel"
+  },
+  {
+    "id": "F1Channel.ie",
+    "xmltv_id": "F1Channel.ie@US",
+    "name": "F1 Channel"
+  },
+  {
     "id": "failarmy.pluto",
     "xmltv_id": "FailArmy.us@UK",
     "name": "PLUTO US FAILARMY"
@@ -3483,6 +4093,21 @@
     "id": "FearFactor.us",
     "xmltv_id": "FearFactor.us@UK",
     "name": "Fear Factor"
+  },
+  {
+    "id": "feelgooddrama.pluto",
+    "xmltv_id": "FeelGoodDrama.us@SD",
+    "name": "PLUTO US FEEL GOOD DRAMA"
+  },
+  {
+    "id": "feelgooddrama.us",
+    "xmltv_id": "FeelGoodDrama.us@SD",
+    "name": "Feel Good Drama"
+  },
+  {
+    "id": "FeelGoodDrama.us",
+    "xmltv_id": "FeelGoodDrama.us@SD",
+    "name": "Feel Good Drama"
   },
   {
     "id": "fetv.us",
@@ -3895,6 +4520,26 @@
     "name": "Fubo Sports Network"
   },
   {
+    "id": "fueltv.pt",
+    "xmltv_id": "FUELTV.pt@US",
+    "name": "FUEL TV"
+  },
+  {
+    "id": "FUELTV.pt",
+    "xmltv_id": "FUELTV.pt@US",
+    "name": "FUEL TV"
+  },
+  {
+    "id": "fueltv.us",
+    "xmltv_id": "FUELTV.pt@US",
+    "name": "Fuel TV"
+  },
+  {
+    "id": "FuelTV.us",
+    "xmltv_id": "FUELTV.pt@US",
+    "name": "Fuel TV"
+  },
+  {
     "id": "funnyaf.pluto",
     "xmltv_id": "FunnyAF.us@SD",
     "name": "PLUTO US FUNNY AF"
@@ -4135,6 +4780,16 @@
     "name": "PLUTO US GOLAZO NETWORK"
   },
   {
+    "id": "goldentv.us",
+    "xmltv_id": "GoldenTV.us@SD",
+    "name": "GoldenTV"
+  },
+  {
+    "id": "GoldenTV.us",
+    "xmltv_id": "GoldenTV.us@SD",
+    "name": "GoldenTV"
+  },
+  {
     "id": "golfchannel.us",
     "xmltv_id": "GolfChannel.us@SD",
     "name": "Golf Channel USA HD"
@@ -4228,6 +4883,16 @@
     "id": "GreatAmericanFamily.us",
     "xmltv_id": "GreatAmericanFamily.us@SD",
     "name": "Great American Family"
+  },
+  {
+    "id": "greatentertainmenttelevision.us",
+    "xmltv_id": "GreatEntertainmentTelevision.us@SD",
+    "name": "GET"
+  },
+  {
+    "id": "GreatEntertainmentTelevision.us",
+    "xmltv_id": "GreatEntertainmentTelevision.us@SD",
+    "name": "GET"
   },
   {
     "id": "grit.us",
@@ -4343,6 +5008,16 @@
     "id": "HappyDays.us",
     "xmltv_id": "HappyDays.us@SD",
     "name": "Happy Days"
+  },
+  {
+    "id": "hasbrolegends.us",
+    "xmltv_id": "HasbroLegends.us@SD",
+    "name": "Hasbro Legends"
+  },
+  {
+    "id": "HasbroLegends.us",
+    "xmltv_id": "HasbroLegends.us@SD",
+    "name": "Hasbro Legends"
   },
   {
     "id": "hbcugosports.us",
@@ -4625,6 +5300,16 @@
     "name": "HLN HD"
   },
   {
+    "id": "hogansheroes.us",
+    "xmltv_id": "HogansHeroes.us@SD",
+    "name": "Hogan's Heroes"
+  },
+  {
+    "id": "HogansHeroes.us",
+    "xmltv_id": "HogansHeroes.us@SD",
+    "name": "Hogan's Heroes"
+  },
+  {
     "id": "hollywire.us",
     "xmltv_id": "HollyWire.us@SD",
     "name": "Hollywire"
@@ -4633,6 +5318,26 @@
     "id": "HollyWire.us",
     "xmltv_id": "HollyWire.us@SD",
     "name": "Hollywire"
+  },
+  {
+    "id": "homeful.ca",
+    "xmltv_id": "Homeful.ca@US",
+    "name": "Homeful"
+  },
+  {
+    "id": "Homeful.ca",
+    "xmltv_id": "Homeful.ca@US",
+    "name": "Homeful"
+  },
+  {
+    "id": "homeful.us",
+    "xmltv_id": "Homeful.ca@US",
+    "name": "Homeful"
+  },
+  {
+    "id": "HOMEFUL.us",
+    "xmltv_id": "Homeful.ca@US",
+    "name": "Homeful"
   },
   {
     "id": "homemadenation.pluto",
@@ -4663,6 +5368,21 @@
     "id": "HopeChannelNorthAmerica.us",
     "xmltv_id": "HopeChannelNorthAmerica.us@SD",
     "name": "Hope Channel"
+  },
+  {
+    "id": "hotbench.pluto",
+    "xmltv_id": "HotBench.us@SD",
+    "name": "PLUTO US HOT BENCH"
+  },
+  {
+    "id": "hotbench.us",
+    "xmltv_id": "HotBench.us@SD",
+    "name": "Hot Bench"
+  },
+  {
+    "id": "HotBench.us",
+    "xmltv_id": "HotBench.us@SD",
+    "name": "Hot Bench"
   },
   {
     "id": "hsn.us",
@@ -4745,6 +5465,21 @@
     "name": "iHeart90s"
   },
   {
+    "id": "ilovelucy.pluto",
+    "xmltv_id": "ILoveLucy.us@SD",
+    "name": "PLUTO US I LOVE LUCY"
+  },
+  {
+    "id": "ilovelucy.us",
+    "xmltv_id": "ILoveLucy.us@SD",
+    "name": "I Love Lucy"
+  },
+  {
+    "id": "ILoveLucy.us",
+    "xmltv_id": "ILoveLucy.us@SD",
+    "name": "I Love Lucy"
+  },
+  {
     "id": "impactnetwork.us",
     "xmltv_id": "ImpactNetwork.us@SD",
     "name": "Impact Network"
@@ -4815,6 +5550,31 @@
     "name": "INSP"
   },
   {
+    "id": "intouchplus.us",
+    "xmltv_id": "InTouchPlus.us@HD",
+    "name": "In Touch +"
+  },
+  {
+    "id": "InTouchPlus.us",
+    "xmltv_id": "InTouchPlus.us@HD",
+    "name": "In Touch +"
+  },
+  {
+    "id": "investiga.pluto",
+    "xmltv_id": "Investiga.us@LatAm",
+    "name": "PLUTO US INVESTIGA"
+  },
+  {
+    "id": "investiga.us",
+    "xmltv_id": "Investiga.us@LatAm",
+    "name": "Investiga"
+  },
+  {
+    "id": "Investiga.us",
+    "xmltv_id": "Investiga.us@LatAm",
+    "name": "Investiga"
+  },
+  {
     "id": "investigationdiscovery.us",
     "xmltv_id": "InvestigationDiscovery.us@East",
     "name": "Investigation Discovery USA HD - Eastern"
@@ -4833,6 +5593,16 @@
     "id": "ion.us",
     "xmltv_id": "IONTV.us@East",
     "name": "ION"
+  },
+  {
+    "id": "ionmystery.us",
+    "xmltv_id": "IONMystery.us@SD",
+    "name": "Ion Mystery"
+  },
+  {
+    "id": "IONMystery.us",
+    "xmltv_id": "IONMystery.us@SD",
+    "name": "Ion Mystery"
   },
   {
     "id": "ionplus.us",
@@ -4928,6 +5698,21 @@
     "id": "JewishLifeTelevision.us",
     "xmltv_id": "JewishLifeTelevision.us@SD",
     "name": "Jewish Life Television"
+  },
+  {
+    "id": "joelosteen.us",
+    "xmltv_id": "JoelOsteenNetwork.us@HD",
+    "name": "Joel Osteen Network"
+  },
+  {
+    "id": "joelosteennetwork.us",
+    "xmltv_id": "JoelOsteenNetwork.us@HD",
+    "name": "Joel Osteen Network"
+  },
+  {
+    "id": "JoelOsteenNetwork.us",
+    "xmltv_id": "JoelOsteenNetwork.us@HD",
+    "name": "Joel Osteen Network"
   },
   {
     "id": "johnnycarsontv.us",
@@ -10533,6 +11318,16 @@
     "id": "KidsFlix.us",
     "xmltv_id": "KidsFlix.us@SD",
     "name": "KidsFlix"
+  },
+  {
+    "id": "kidsmovieclub.us",
+    "xmltv_id": "KidsMovieClub.us@SD",
+    "name": "Kids Movie Club"
+  },
+  {
+    "id": "KidsMovieClub.us",
+    "xmltv_id": "KidsMovieClub.us@SD",
+    "name": "Kids Movie Club"
   },
   {
     "id": "kidy61.us",
@@ -18680,6 +19475,11 @@
     "name": "NBC (KYUS) Miles City, MT"
   },
   {
+    "id": "kyw.us",
+    "xmltv_id": "CBSNewsPhilly.us@SD",
+    "name": "CBS News Philadelphia"
+  },
+  {
     "id": "kywdt1.us",
     "xmltv_id": "KYWDT1.us@SD",
     "name": "CBS (KYW) Philadelphia, PA HD"
@@ -18840,6 +19640,16 @@
     "name": "Laff - Network HD"
   },
   {
+    "id": "laffmore.us",
+    "xmltv_id": "LaffMore.us@HD",
+    "name": "Laff More"
+  },
+  {
+    "id": "LaffMore.us",
+    "xmltv_id": "LaffMore.us@HD",
+    "name": "Laff More"
+  },
+  {
     "id": "lafftv.us",
     "xmltv_id": "Laff.us@SD",
     "name": "Laff - Network HD"
@@ -18955,6 +19765,21 @@
     "name": "Little Stars Universe"
   },
   {
+    "id": "livemusic.pluto",
+    "xmltv_id": "LiveMusic.us@SD",
+    "name": "PLUTO US LIVE MUSIC"
+  },
+  {
+    "id": "livemusic.us",
+    "xmltv_id": "LiveMusic.us@SD",
+    "name": "Live Music"
+  },
+  {
+    "id": "LiveMusic.us",
+    "xmltv_id": "LiveMusic.us@SD",
+    "name": "Live Music"
+  },
+  {
     "id": "livenowfromfox.us",
     "xmltv_id": "LiveNOWfromFOX.us@SD",
     "name": "LiveNow From FOX"
@@ -18978,6 +19803,16 @@
     "id": "lmn.us",
     "xmltv_id": "LifetimeMovies.us@East",
     "name": "TV LMN"
+  },
+  {
+    "id": "localnow.us",
+    "xmltv_id": "LocalNow.us@SD",
+    "name": "Local Now"
+  },
+  {
+    "id": "LocalNow.us",
+    "xmltv_id": "LocalNow.us@SD",
+    "name": "Local Now"
   },
   {
     "id": "logo.pluto",
@@ -19055,6 +19890,16 @@
     "name": "Love & Hip Hop"
   },
   {
+    "id": "lovepets.ca",
+    "xmltv_id": "LovePets.ca@US",
+    "name": "Love Pets"
+  },
+  {
+    "id": "LovePets.ca",
+    "xmltv_id": "LovePets.ca@US",
+    "name": "Love Pets"
+  },
+  {
     "id": "lovethyneighbor.us",
     "xmltv_id": "LoveThyNeighbor.us@SD",
     "name": "Love Thy Neighbor"
@@ -19123,6 +19968,16 @@
     "id": "MarqueeSportsNetwork.us",
     "xmltv_id": "MarqueeSportsNetwork.us@SD",
     "name": "Marquee Sports Network"
+  },
+  {
+    "id": "masadrenalina.us",
+    "xmltv_id": "Masadrenalina.us@SD",
+    "name": "Más adrenalina"
+  },
+  {
+    "id": "Masadrenalina.us",
+    "xmltv_id": "Masadrenalina.us@SD",
+    "name": "Más adrenalina"
   },
   {
     "id": "masn.us",
@@ -19535,6 +20390,16 @@
     "name": "MLB Strike Zone"
   },
   {
+    "id": "mmatv.us",
+    "xmltv_id": "MMATV.us@SD",
+    "name": "MMA-TV"
+  },
+  {
+    "id": "MMATV.us",
+    "xmltv_id": "MMATV.us@SD",
+    "name": "MMA-TV"
+  },
+  {
     "id": "mnt.us",
     "xmltv_id": "MNT.us@East",
     "name": "MyNetworkTV National"
@@ -19568,6 +20433,21 @@
     "id": "MoreMax.us",
     "xmltv_id": "MoreMax.us@East",
     "name": "MoreMax East"
+  },
+  {
+    "id": "moretruecrime.pluto",
+    "xmltv_id": "MoreTrueCrime.us@SD",
+    "name": "PLUTO US MORE TRUE CRIME"
+  },
+  {
+    "id": "moretruecrime.us",
+    "xmltv_id": "MoreTrueCrime.us@SD",
+    "name": "More True Crime"
+  },
+  {
+    "id": "MoreTrueCrime.us",
+    "xmltv_id": "MoreTrueCrime.us@SD",
+    "name": "More True Crime"
   },
   {
     "id": "moretvdrama.pluto",
@@ -19642,17 +20522,22 @@
   {
     "id": "moviesphere.us",
     "xmltv_id": "MovieSphere.us@US",
-    "name": "MOVIESPHERE"
+    "name": "MovieSphere by Lionsgate"
   },
   {
     "id": "MovieSphere.us",
     "xmltv_id": "MovieSphere.us@US",
-    "name": "MOVIESPHERE"
+    "name": "MovieSphere by Lionsgate"
   },
   {
     "id": "MOVIESPHERE.us",
     "xmltv_id": "MovieSphere.us@US",
     "name": "MovieSphere"
+  },
+  {
+    "id": "moviespherebylionsgate.pluto",
+    "xmltv_id": "MovieSphere.us@US",
+    "name": "PLUTO US MOVIESPHERE BY LIONSGATE"
   },
   {
     "id": "msg.us",
@@ -19783,6 +20668,21 @@
     "id": "MTVenEspanol.us",
     "xmltv_id": "MTVenEspanol.us@SD",
     "name": "MTV en español"
+  },
+  {
+    "id": "mtvflow.pluto",
+    "xmltv_id": "MTVFlowLatino.us@SD",
+    "name": "PLUTO US MTV FLOW LATINO"
+  },
+  {
+    "id": "mtvflowlatino.us",
+    "xmltv_id": "MTVFlowLatino.us@SD",
+    "name": "MTV Flow Latino"
+  },
+  {
+    "id": "MTVFlowLatino.us",
+    "xmltv_id": "MTVFlowLatino.us@SD",
+    "name": "MTV Flow Latino"
   },
   {
     "id": "mtvlive.us",
@@ -20495,6 +21395,11 @@
     "name": "NASA TV UHD"
   },
   {
+    "id": "NASCARChannel.us",
+    "xmltv_id": "NASCARChannel.us@SD",
+    "name": "NASCAR Channel"
+  },
+  {
     "id": "nashbridges.us",
     "xmltv_id": "NashBridges.us@SD",
     "name": "Nash Bridges"
@@ -20688,6 +21593,16 @@
     "id": "NBCLX.us",
     "xmltv_id": "NBCLX.us@SD",
     "name": "NBCLX (National)"
+  },
+  {
+    "id": "nbclxhome.us",
+    "xmltv_id": "NBCLXHome.us@HD",
+    "name": "NBC LX Home"
+  },
+  {
+    "id": "NBCLXHome.us",
+    "xmltv_id": "NBCLXHome.us@HD",
+    "name": "NBC LX Home"
   },
   {
     "id": "nbcnewsnow.pluto",
@@ -21580,6 +22495,16 @@
     "name": "OuterSphere by Lionsgate"
   },
   {
+    "id": "outlaw.us",
+    "xmltv_id": "Outlaw.us@SD",
+    "name": "Outlaw"
+  },
+  {
+    "id": "Outlaw.us",
+    "xmltv_id": "Outlaw.us@SD",
+    "name": "Outlaw"
+  },
+  {
     "id": "outsidetelevision.us",
     "xmltv_id": "OutsideTVPlus.us@SD",
     "name": "Outside TV"
@@ -21920,6 +22845,16 @@
     "name": "People TV"
   },
   {
+    "id": "peppapig.us",
+    "xmltv_id": "PeppaPig.us@SD",
+    "name": "Peppa Pig"
+  },
+  {
+    "id": "PeppaPig.us",
+    "xmltv_id": "PeppaPig.us@SD",
+    "name": "Peppa Pig"
+  },
+  {
     "id": "perrymason.pluto",
     "xmltv_id": "PerryMason.us@SD",
     "name": "PLUTO US PERRY MASON"
@@ -21983,6 +22918,16 @@
     "id": "PGATour.us",
     "xmltv_id": "PGATour.us@SD",
     "name": "PGA TOUR"
+  },
+  {
+    "id": "pickleballtv.us",
+    "xmltv_id": "PickleballTV.us@HD",
+    "name": "PickleballTV"
+  },
+  {
+    "id": "PickleballTV.us",
+    "xmltv_id": "PickleballTV.us@HD",
+    "name": "PickleballTV"
   },
   {
     "id": "pixltv.us",
@@ -22155,6 +23100,16 @@
     "name": "Pluto TV Fantastic"
   },
   {
+    "id": "plutotvfranchisefavorites.us",
+    "xmltv_id": "PlutoTVFranchiseFavorites.us@SD",
+    "name": "Pluto TV Franchise Favorites"
+  },
+  {
+    "id": "PlutoTVFranchiseFavorites.us",
+    "xmltv_id": "PlutoTVFranchiseFavorites.us@SD",
+    "name": "Pluto TV Franchise Favorites"
+  },
+  {
     "id": "plutotvgameshows.us",
     "xmltv_id": "PlutoTVGameShows.us@SD",
     "name": "Pluto TV Game Shows"
@@ -22267,12 +23222,12 @@
   {
     "id": "plutotvreality.us",
     "xmltv_id": "PlutoTVReality.us@US",
-    "name": "Pluto TV Reality"
+    "name": "Pluto TV Pride"
   },
   {
     "id": "PlutoTVReality.us",
     "xmltv_id": "PlutoTVReality.us@US",
-    "name": "Pluto TV Reality"
+    "name": "Pluto TV Pride"
   },
   {
     "id": "plutotvromance.us",
@@ -22475,6 +23430,16 @@
     "name": "POWERNATION"
   },
   {
+    "id": "pureflixtv.us",
+    "xmltv_id": "PureFlixTV.us@SD",
+    "name": "Pure Flix TV"
+  },
+  {
+    "id": "PureFlixTV.us",
+    "xmltv_id": "PureFlixTV.us@SD",
+    "name": "Pure Flix TV"
+  },
+  {
     "id": "pursuitchannel.us",
     "xmltv_id": "PursuitChannel.us@SD",
     "name": "Pursuit Channel"
@@ -22560,6 +23525,16 @@
     "name": "Rakuten Viki"
   },
   {
+    "id": "rawhide.us",
+    "xmltv_id": "Rawhide.us@SD",
+    "name": "Rawhide"
+  },
+  {
+    "id": "Rawhide.us",
+    "xmltv_id": "Rawhide.us@SD",
+    "name": "Rawhide"
+  },
+  {
     "id": "realamericasvoice.us",
     "xmltv_id": "RealAmericasVoice.us@SD",
     "name": "Real America's Voice"
@@ -22608,6 +23583,16 @@
     "id": "ReelzChannel.us",
     "xmltv_id": "Reelz.us@SD",
     "name": "ReelzChannel"
+  },
+  {
+    "id": "reelzfamousinfamous.us",
+    "xmltv_id": "ReelzFamousInfamous.us@HD",
+    "name": "REELZ Famous & Infamous"
+  },
+  {
+    "id": "ReelzFamousInfamous.us",
+    "xmltv_id": "ReelzFamousInfamous.us@HD",
+    "name": "REELZ Famous & Infamous"
   },
   {
     "id": "retrocrush.us",
@@ -22700,6 +23685,16 @@
     "name": "RFD-TV"
   },
   {
+    "id": "ridiculousness.us",
+    "xmltv_id": "Ridiculousness.us@SD",
+    "name": "Ridiculousness"
+  },
+  {
+    "id": "Ridiculousness.us",
+    "xmltv_id": "Ridiculousness.us@SD",
+    "name": "Ridiculousness"
+  },
+  {
     "id": "rifftrax.pluto",
     "xmltv_id": "RiffTrax.us@US",
     "name": "PLUTO US RIFFTRAX"
@@ -22775,6 +23770,16 @@
     "name": "Ryan and Friends"
   },
   {
+    "id": "salemnewschannel.us",
+    "xmltv_id": "SalemNewsChannel.us@SD",
+    "name": "Salem News Channel"
+  },
+  {
+    "id": "SalemNewsChannel.us",
+    "xmltv_id": "SalemNewsChannel.us@SD",
+    "name": "Salem News Channel"
+  },
+  {
     "id": "samsungwildlife.us",
     "xmltv_id": "SamsungWildlife.us@SD",
     "name": "Samsung Wild Life"
@@ -22813,6 +23818,16 @@
     "id": "SBNTV.us",
     "xmltv_id": "SBNTV.us@SD",
     "name": "SonLife Broadcasting Network"
+  },
+  {
+    "id": "scaresbyshudder.us",
+    "xmltv_id": "ScaresbyShudder.us@SD",
+    "name": "Scares by Shudder"
+  },
+  {
+    "id": "ScaresbyShudder.us",
+    "xmltv_id": "ScaresbyShudder.us@SD",
+    "name": "Scares by Shudder"
   },
   {
     "id": "schwabnetwork.us",
@@ -22918,6 +23933,16 @@
     "id": "ScrippsNews.us",
     "xmltv_id": "ScrippsNews.us@SD",
     "name": "Scripps News"
+  },
+  {
+    "id": "scrippssportsnetwork.us",
+    "xmltv_id": "ScrippsSportsNetwork.us@SD",
+    "name": "Scripps Sports Network"
+  },
+  {
+    "id": "ScrippsSportsNetwork.us",
+    "xmltv_id": "ScrippsSportsNetwork.us@SD",
+    "name": "Scripps Sports Network"
   },
   {
     "id": "secnetwork.us",
@@ -23060,6 +24085,31 @@
     "name": "SHOxBET"
   },
   {
+    "id": "sitcomlegends.pluto",
+    "xmltv_id": "SitcomLegends.us@SD",
+    "name": "PLUTO US SITCOM LEGENDS"
+  },
+  {
+    "id": "sitcomlegends.us",
+    "xmltv_id": "SitcomLegends.us@SD",
+    "name": "Sitcom Legends"
+  },
+  {
+    "id": "SitcomLegends.us",
+    "xmltv_id": "SitcomLegends.us@SD",
+    "name": "Sitcom Legends"
+  },
+  {
+    "id": "sketchyaf.us",
+    "xmltv_id": "SketchyAF.us@SD",
+    "name": "Sketchy AF"
+  },
+  {
+    "id": "SketchyAF.us",
+    "xmltv_id": "SketchyAF.us@SD",
+    "name": "Sketchy AF"
+  },
+  {
     "id": "skillsplusthrills.us",
     "xmltv_id": "SkillsPlusThrills.us@SD",
     "name": "Xtreme Outdoor Presented by HISTORY"
@@ -23178,6 +24228,16 @@
     "id": "SmithsonianNetwork.us",
     "xmltv_id": "SmithsonianChannel.us@East",
     "name": "Smithsonian"
+  },
+  {
+    "id": "smurftv.us",
+    "xmltv_id": "SmurfTV.us@SD",
+    "name": "Smurf TV"
+  },
+  {
+    "id": "SmurfTV.us",
+    "xmltv_id": "SmurfTV.us@SD",
+    "name": "Smurf TV"
   },
   {
     "id": "snlvault.peacocktv",
@@ -23415,6 +24475,46 @@
     "name": "Star Trek"
   },
   {
+    "id": "startrekdeepspacenine.pluto",
+    "xmltv_id": "StarTrekDeepSpaceNine.us@SD",
+    "name": "PLUTO US STAR TREK DEEP SPACE NINE"
+  },
+  {
+    "id": "startrekdeepspacenine.us",
+    "xmltv_id": "StarTrekDeepSpaceNine.us@SD",
+    "name": "Star Trek: Deep Space Nine"
+  },
+  {
+    "id": "StarTrekDeepSpaceNine.us",
+    "xmltv_id": "StarTrekDeepSpaceNine.us@SD",
+    "name": "Star Trek: Deep Space Nine"
+  },
+  {
+    "id": "startrekthenextgeneration.us",
+    "xmltv_id": "StarTrekTheNextGeneration.us@SD",
+    "name": "Star Trek: The Next Generation"
+  },
+  {
+    "id": "StarTrekTheNextGeneration.us",
+    "xmltv_id": "StarTrekTheNextGeneration.us@SD",
+    "name": "Star Trek: The Next Generation"
+  },
+  {
+    "id": "startrekvoyager.pluto",
+    "xmltv_id": "StarTrekVoyager.us@SD",
+    "name": "PLUTO US STAR TREK VOYAGER"
+  },
+  {
+    "id": "startrekvoyager.us",
+    "xmltv_id": "StarTrekVoyager.us@SD",
+    "name": "Star Trek: Voyager"
+  },
+  {
+    "id": "StarTrekVoyager.us",
+    "xmltv_id": "StarTrekVoyager.us@SD",
+    "name": "Star Trek: Voyager"
+  },
+  {
     "id": "starttv.us",
     "xmltv_id": "StartTV.us@SD",
     "name": "Start TV"
@@ -23630,6 +24730,21 @@
     "name": "SundanceTV USA - East"
   },
   {
+    "id": "supernaturaldrama.pluto",
+    "xmltv_id": "SupernaturalDrama.us@SD",
+    "name": "PLUTO US SUPERNATURAL DRAMA"
+  },
+  {
+    "id": "supernaturaldrama.us",
+    "xmltv_id": "SupernaturalDrama.us@SD",
+    "name": "Supernatural Drama"
+  },
+  {
+    "id": "SupernaturalDrama.us",
+    "xmltv_id": "SupernaturalDrama.us@SD",
+    "name": "Supernatural Drama"
+  },
+  {
     "id": "surfnowtv.us",
     "xmltv_id": "SurfNowTV.us@SD",
     "name": "Surfer TV"
@@ -23653,6 +24768,16 @@
     "id": "Survivor.us",
     "xmltv_id": "Survivor.us@SD",
     "name": "Survivor"
+  },
+  {
+    "id": "swat.us",
+    "xmltv_id": "SWAT.us@SD",
+    "name": "S.W.A.T."
+  },
+  {
+    "id": "SWAT.us",
+    "xmltv_id": "SWAT.us@SD",
+    "name": "S.W.A.T."
   },
   {
     "id": "swervesports.us",
@@ -23930,6 +25055,16 @@
     "name": "The Bold and the Beautiful"
   },
   {
+    "id": "thebradybunch.us",
+    "xmltv_id": "TheBradyBunch.us@SD",
+    "name": "The Brady Bunch"
+  },
+  {
+    "id": "TheBradyBunch.us",
+    "xmltv_id": "TheBradyBunch.us@SD",
+    "name": "The Brady Bunch"
+  },
+  {
     "id": "thecarolburnettshow.us",
     "xmltv_id": "TheCarolBurnettShow.us@SD",
     "name": "The Carol Burnett Show"
@@ -24015,6 +25150,16 @@
     "name": "The Design Network"
   },
   {
+    "id": "thedoctors.us",
+    "xmltv_id": "TheDoctors.us@HD",
+    "name": "The Doctors"
+  },
+  {
+    "id": "TheDoctors.us",
+    "xmltv_id": "TheDoctors.us@HD",
+    "name": "The Doctors"
+  },
+  {
     "id": "thefamilychannel.us",
     "xmltv_id": "TheFamilyChannel.us@East",
     "name": "The Family Channel"
@@ -24068,6 +25213,16 @@
     "id": "TheGrioTV.us",
     "xmltv_id": "TheGrioTV.us@SD",
     "name": "The Grio"
+  },
+  {
+    "id": "thehillslagunabeach.us",
+    "xmltv_id": "TheHillsLagunaBeach.us@SD",
+    "name": "The Hills / Laguna Beach"
+  },
+  {
+    "id": "TheHillsLagunaBeach.us",
+    "xmltv_id": "TheHillsLagunaBeach.us@SD",
+    "name": "The Hills / Laguna Beach"
   },
   {
     "id": "thejamieoliverchannel.pluto",
@@ -24290,6 +25445,16 @@
     "name": "Wendy Williams"
   },
   {
+    "id": "thewildwildwest.us",
+    "xmltv_id": "TheWildWildWest.us@SD",
+    "name": "The Wild Wild West"
+  },
+  {
+    "id": "TheWildWildWest.us",
+    "xmltv_id": "TheWildWildWest.us@SD",
+    "name": "The Wild Wild West"
+  },
+  {
     "id": "thewordnetwork.us",
     "xmltv_id": "TheWordNetwork.us@SD",
     "name": "The Word Network"
@@ -24455,6 +25620,21 @@
     "name": "Toon Goggles"
   },
   {
+    "id": "tosh0.pluto",
+    "xmltv_id": "Tosh0.us@SD",
+    "name": "PLUTO US TOSH 0"
+  },
+  {
+    "id": "tosh0.us",
+    "xmltv_id": "Tosh0.us@SD",
+    "name": "Tosh.0"
+  },
+  {
+    "id": "Tosh0.us",
+    "xmltv_id": "Tosh0.us@SD",
+    "name": "Tosh.0"
+  },
+  {
     "id": "totallyturtles.pluto",
     "xmltv_id": "TotallyTurtles.us@US",
     "name": "PLUTO US TOTALLY TURTLES"
@@ -24468,6 +25648,21 @@
     "id": "TotallyTurtles.us",
     "xmltv_id": "TotallyTurtles.us@US",
     "name": "TOTALLY TURTLES"
+  },
+  {
+    "id": "toughjobs.pluto",
+    "xmltv_id": "ToughJobs.us@SD",
+    "name": "PLUTO US TOUGH JOBS"
+  },
+  {
+    "id": "toughjobs.us",
+    "xmltv_id": "ToughJobs.us@SD",
+    "name": "Tough Jobs"
+  },
+  {
+    "id": "ToughJobs.us",
+    "xmltv_id": "ToughJobs.us@SD",
+    "name": "Tough Jobs"
   },
   {
     "id": "tr3s.us",
@@ -24488,6 +25683,21 @@
     "id": "TrailerParkBoysTheSwearNetShow.us",
     "xmltv_id": "TrailerParkBoysTheSwearNetShow.us@SD",
     "name": "Trailer Park Boys: The SwearNet Show"
+  },
+  {
+    "id": "transformerstv.pluto",
+    "xmltv_id": "TransformersTV.us@SD",
+    "name": "PLUTO US TRANSFORMERS TV"
+  },
+  {
+    "id": "transformerstv.us",
+    "xmltv_id": "TransformersTV.us@SD",
+    "name": "Transformers TV"
+  },
+  {
+    "id": "TransformersTV.us",
+    "xmltv_id": "TransformersTV.us@SD",
+    "name": "Transformers TV"
   },
   {
     "id": "travelchannel.us",
@@ -24880,6 +26090,11 @@
     "name": "PLUTO US BLUE BLOODS"
   },
   {
+    "id": "uscsimiami.pluto",
+    "xmltv_id": "CSIMiami.us@SD",
+    "name": "PLUTO US CSI MIAMI"
+  },
+  {
     "id": "usinkmaster.pluto",
     "xmltv_id": "InkMaster.us@SD",
     "name": "PLUTO US INK MASTER"
@@ -25020,6 +26235,21 @@
     "name": "Vevo R&B"
   },
   {
+    "id": "vevotrueschoolhiphop.pluto",
+    "xmltv_id": "VevoTrueSchoolHipHop.us@SD",
+    "name": "PLUTO US VEVO TRUE SCHOOL HIP HOP"
+  },
+  {
+    "id": "vevotrueschoolhiphop.us",
+    "xmltv_id": "VevoTrueSchoolHipHop.us@SD",
+    "name": "Vevo True School Hip-Hop"
+  },
+  {
+    "id": "VevoTrueSchoolHipHop.us",
+    "xmltv_id": "VevoTrueSchoolHipHop.us@SD",
+    "name": "Vevo True School Hip-Hop"
+  },
+  {
     "id": "vh1.us",
     "xmltv_id": "VH1.us@East",
     "name": "VH1 HD - Eastern"
@@ -25028,6 +26258,16 @@
     "id": "VH1.us",
     "xmltv_id": "VH1.us@East",
     "name": "VH1 HD - Eastern"
+  },
+  {
+    "id": "vh1queensofreality.us",
+    "xmltv_id": "VH1QueensofReality.us@SD",
+    "name": "VH1 Queens of Reality"
+  },
+  {
+    "id": "VH1QueensofReality.us",
+    "xmltv_id": "VH1QueensofReality.us@SD",
+    "name": "VH1 Queens of Reality"
   },
   {
     "id": "vice.us",
@@ -27633,6 +28873,21 @@
     "id": "WESHDT2.us",
     "xmltv_id": "WESHDT2.us@SD",
     "name": "MeTV (WESH-DT2) Orlando, FL"
+  },
+  {
+    "id": "westerntv.pluto",
+    "xmltv_id": "WesternTV.us@SD",
+    "name": "PLUTO US WESTERN TV"
+  },
+  {
+    "id": "westerntv.us",
+    "xmltv_id": "WesternTV.us@SD",
+    "name": "Western TV"
+  },
+  {
+    "id": "WesternTV.us",
+    "xmltv_id": "WesternTV.us@SD",
+    "name": "Western TV"
   },
   {
     "id": "wetatv261.us",
@@ -36890,6 +38145,16 @@
     "name": "LATV (XHAS-DT2) San Diego, CA"
   },
   {
+    "id": "xite60s70sgroove.nl",
+    "xmltv_id": "XITE60s70sGroove.nl@US",
+    "name": "XITE 60s & 70s Groove"
+  },
+  {
+    "id": "XITE60s70sGroove.nl",
+    "xmltv_id": "XITE60s70sGroove.nl@US",
+    "name": "XITE 60s & 70s Groove"
+  },
+  {
     "id": "xite90sthrowback.us",
     "xmltv_id": "XITE90sThrowback.us@SD",
     "name": "XITE 90s Throwback"
@@ -36918,6 +38183,31 @@
     "id": "XITEHipHopEvolution.us",
     "xmltv_id": "XITEHipHopEvolution.us@SD",
     "name": "XITE Hip-Hop Evolution"
+  },
+  {
+    "id": "xitehits.nl",
+    "xmltv_id": "XITEHits.nl@US",
+    "name": "XITE Hits"
+  },
+  {
+    "id": "XITEHits.nl",
+    "xmltv_id": "XITEHits.nl@US",
+    "name": "XITE Hits"
+  },
+  {
+    "id": "xitehits.us",
+    "xmltv_id": "XITEHits.nl@US",
+    "name": "PRIME XITE HITS"
+  },
+  {
+    "id": "xitejustchill.nl",
+    "xmltv_id": "XITEJustChill.nl@US",
+    "name": "XITE Just Chill"
+  },
+  {
+    "id": "XITEJustChill.nl",
+    "xmltv_id": "XITEJustChill.nl@US",
+    "name": "XITE Just Chill"
   },
   {
     "id": "xitenuevo.us",
@@ -36953,6 +38243,21 @@
     "id": "XITERBFeels.us",
     "xmltv_id": "XITERBFeels.us@SD",
     "name": "XITE R&B Feels"
+  },
+  {
+    "id": "xiterockxmetal.nl",
+    "xmltv_id": "XITERockxMetal.nl@US",
+    "name": "XITE Rock x Metal"
+  },
+  {
+    "id": "XITERockxMetal.nl",
+    "xmltv_id": "XITERockxMetal.nl@US",
+    "name": "XITE Rock x Metal"
+  },
+  {
+    "id": "xiterockxmetal.us",
+    "xmltv_id": "XITERockxMetal.nl@US",
+    "name": "PRIME XITE ROCK X METAL"
   },
   {
     "id": "xitesiemprelatino.us",
@@ -36998,6 +38303,21 @@
     "id": "XumoFreeWesterns.us",
     "xmltv_id": "XumoFreeWesterns.us@SD",
     "name": "Xumo Free Westerns"
+  },
+  {
+    "id": "yahoo!sportsnetwork.us",
+    "xmltv_id": "YahooSportsNetwork.us@HD",
+    "name": "Yahoo! Sports Network"
+  },
+  {
+    "id": "yahoosportsnetwork.us",
+    "xmltv_id": "YahooSportsNetwork.us@HD",
+    "name": "Yahoo! Sports Network"
+  },
+  {
+    "id": "YahooSportsNetwork.us",
+    "xmltv_id": "YahooSportsNetwork.us@HD",
+    "name": "Yahoo! Sports Network"
   },
   {
     "id": "yes2overflow.us",

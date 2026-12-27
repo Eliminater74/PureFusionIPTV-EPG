@@ -1,10 +1,10 @@
 # Configured USA channels
 
-3535 USA channels. One row is one unique XMLTV id in [`usa.channels.xml`](usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
+3644 USA channels. One row is one unique XMLTV id in [`usa.channels.xml`](usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
 
-Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 8325 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`.
+Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 7681 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`.
 
-Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 146, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 31, distro.tv 11, tcm.com 1.
+Sources in this file: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
 
 | Channel | XMLTV id | Source | Site id |
 | --- | --- | --- | --- |
@@ -12,6 +12,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | (KMTP) San Francisco, CA | `KMTPTV501.us@HD` | `tvtv.us` | `47121` |
 | [adult swim]East | `AdultSwim.us@East` | `tvtv.us` | `83166` |
 | [adult swim]West | `AdultSwim.us@West` | `tvtv.us` | `110135` |
+| 00s Replay | `00sReplay.us@SD` | `pluto.tv` | `62ba60f059624e000781c436` |
 | 24 Hour Free Movies | `24HourFreeMovies.us@SD` | `plex.tv` | `5fd115bab7ef8d002dcf181d` |
 | 360 North (K05FW-D3) Girdwood, AK | `K05FWD73.us@SD` | `tvtv.us` | `12531` |
 | 365BLK [FAST] | `365BLK.us@SD` | `plex.tv` | `6745dca72832b870acf53220` |
@@ -28,9 +29,11 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | 45tv (KSTC-DT2) St Paul, MN | `KSTCTV52.us@HD` | `tvtv.us` | `32822` |
 | 48 Hours | `48Hours.us@SD` | `pluto.tv` | `6176f39e709f160007ec61c3` |
 | 5 StarMax East | `5StarMax.us@East` | `tvtv.us` | `25620` |
-| 50 Cent Action | `50CentAction.us@SD` | `plex.tv` | `6827b9579beea89c38b6df55` |
+| 50 Cent Action | `50CentAction.us@SD` | `pluto.tv` | `68487fb3f212bedacf5a53e3` |
 | 70s Cinema | `70sCinema.us@SD` | `pluto.tv` | `5f4d878d3d19b30007d2e782` |
 | 80s Rewind | `80sRewind.us@SD` | `pluto.tv` | `5ca525b650be2571e3943c63` |
+| 90's Kids | `90sKids.us@SD` | `pluto.tv` | `6452c814939a590008567a3b` |
+| 90s Kids TV 2 | `90sKidsTV2.us@SD` | `pluto.tv` | `6452c77ed3fdde00080eb3a8` |
 | 90s Throwback | `90sThrowback.us@SD` | `pluto.tv` | `5f4d86f519358a00072b978e` |
 | A&E | `AE.us@East` | `tvguide.com` | `9200004889` |
 | A&E Crime 360 | `Crime360.us@SD` | `plex.tv` | `5f74cf7effbe690040689f41` |
@@ -324,9 +327,12 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | AMC Thrillers | `AMCThrillers.us@SD` | `plex.tv` | `5fc705e2a2236e002d69f36d` |
 | América TeVé (WPXO-LD1) East Orange, NJ | `WPXOLD1.us@SD` | `tvtv.us` | `64144` |
 | America's Auction Channel | `AmericasAuctionChannel.us@SD` | `tvtv.us` | `50180` |
+| America's Next Top Model | `AmericasNextTopModel.us@SD` | `pluto.tv` | `68757c45759366af05b3b199` |
 | America's Test Kitchen | `AmericasTestKitchen.us@SD` | `pluto.tv` | `5e84f54a82f05300080e6746` |
 | America's Voice News | `AmericasVoiceNews.us@SD` | `pluto.tv` | `5e1f7da4bc7d740009831259` |
 | American Heroes Channel | `AmericanHeroesChannel.us@SD` | `tvpassport.com` | `american-heroes-channel/2035` |
+| American Ninja Warrior | `AmericanNinjaWarrior.us@SD` | `xumo.tv` | `200#99951318` |
+| AMERICATEVÉ | `AmericaTeVe.us@SD` | `xumo.tv` | `250#99951140` |
 | AMG TV (WBON-LD) Richmond, KY | `WBONLD91.us@HD` | `tvtv.us` | `77242` |
 | AMG-TV (K38IZ-D4) Phoenix, AZ | `K38IZD4.us@SD` | `tvtv.us` | `16730` |
 | AMG-TV (KDDC-LD6) Dodge City, KS | `KDDCLD236.us@SD` | `tvpassport.com` | `amg-tv-kddc-ld6-dodge-city-ks/31082` |
@@ -335,6 +341,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | amga TV (KBID-LP5) Fresno, CA | `KBIDLP5.us@SD` | `tvtv.us` | `97413` |
 | amga TV (KXLA10) Los Angeles, CA | `KXLA5710.us@SD` | `tvtv.us` | `69858` |
 | AMP2 | `AMP2.us@SD` | `tvpassport.com` | `amp2/13283` |
+| Andromeda | `Andromeda.us@Spain` | `pluto.tv` | `66c638726838ee00085ac20d` |
 | Anger Management | `AngerManagementChannel.us@SD` | `plex.tv` | `6303ca568a01b5d4dae57d0e` |
 | Animal Planet US - East | `AnimalPlanet.us@East` | `tvpassport.com` | `animal-planet-us--east/645` |
 | Animal Planet US - West | `AnimalPlanet.us@West` | `tvpassport.com` | `animal-planet-us--west/3549` |
@@ -382,6 +389,8 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | AT&T SportsNet Southwest | `ATTSportsNetSouthwest.us@SD` | `tvtv.us` | `77744` |
 | AT&T SportsNet Southwest Plus | `ATTSportsNetSouthwestPlus.us@SD` | `tvtv.us` | `81287` |
 | AWE | `AWE.us@SD` | `tvtv.us` | `44895` |
+| AWE Plus | `AWEPlus.us@SD` | `distro.tv` | `34009` |
+| AWSN | `AWSN.us@SD` | `pluto.tv` | `682e43b21295f98347710917` |
 | AXS TV | `AXSTV.us@SD` | `tvtv.us` | `92053` |
 | Azteca (K46LG) Monterey, CA | `K46LGD1.us@SD` | `tvtv.us` | `98273` |
 | Azteca (KAKZ-LD3) Palm Springs, CA | `KAKZLD43.us@SD` | `tvtv.us` | `83294` |
@@ -397,6 +406,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Azteca (WMBC) Newton, NJ | `WMBCTV636.us@SD` | `tvpassport.com` | `azteca-wmbc-newton-nj/11536` |
 | Azteca (WYAM-LD2) Huntsville, AL | `WYAMLD512.us@SD` | `tvtv.us` | `17341` |
 | Azteca America (KYAZ-DT3) Houston TX | `KYAZ513.us@SD` | `tvtv.us` | `72288` |
+| B4U Music USA | `B4UMusic.in@USA` | `tvtv.us` | `24465` |
 | Baby Shark TV | `BabySharkTV.us@SD` | `pluto.tv` | `60faffc3fbbc120007fc4376` |
 | BabyFirst TV | `BabyFirst.us@US` | `tvtv.us` | `50338` |
 | Bally Sports Arizona | `BallySportsArizona.us@SD` | `tvtv.us` | `75119` |
@@ -404,19 +414,30 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Bally Sports New Orleans | `BallySportsNewOrleans.us@SD` | `tvtv.us` | `108162` |
 | Bally Sports San Diego | `BallySportsSanDiego.us@SD` | `tvtv.us` | `102061` |
 | Bar Rescue | `BarRescue.us@SD` | `pluto.tv` | `60a3d889a5b3690008dc7fe8` |
+| Bark TV | `BarkTV.us@SD` | `xumo.tv` | `150#99951409` |
+| Battlestar Galactica | `BattlestarGalactica.us@SD` | `pluto.tv` | `69d7ebff029c431826bd328e` |
 | Baywatch | `Baywatch.us@US` | `plex.tv` | `63e63f20abacad42ed3d1acf` |
 | BBC America - East HD | `BBCAmerica.us@East` | `tvpassport.com` | `bbc-america--east-hd/11121` |
 | BBC America - West HD | `BBCAmerica.us@West` | `tvpassport.com` | `bbc-america--west-hd/17061` |
+| BBC Earth | `BBCEarth.uk@US` | `pluto.tv` | `656535fc2c46f30008870fae` |
 | BBC Food | `BBCFood.us@SD` | `plex.tv` | `630905af0417b7074a4ad95e` |
 | BBC Home & Garden | `BBCHomeGarden.us@SD` | `plex.tv` | `6308eda9ac9983739c8a29bb` |
 | BBC Travel | `BBCTravel.us@Germany` | `plex.tv` | `65622eddb7d737841f30a4fd` |
 | beIN Sport USA HD | `beINSportsUSA.us@SD` | `tvpassport.com` | `bein-sport-usa-hd/10854` |
+| beIN SPORTS 3 | `beINSports3.qa@USA` | `tvtv.us` | `92442` |
+| beIN SPORTS 4 | `beINSports4.qa@USA` | `tvtv.us` | `92443` |
+| beIN SPORTS 5 | `beINSports5.qa@USA` | `tvtv.us` | `92439` |
+| beIN SPORTS 6 | `beINSports6.qa@USA` | `tvtv.us` | `92437` |
+| beIN SPORTS 7 | `beINSports7.qa@USA` | `tvtv.us` | `92438` |
+| beIN SPORTS 8 | `beINSports8.qa@USA` | `tvtv.us` | `92436` |
 | beIN Sports Xtra (KSKJ-CD) Los Angeles, CA | `KSKJCD451.us@SD` | `tvtv.us` | `97134` |
 | beIN Sports Xtra En Espanol | `beINSPORTSXTRAenEspanol.us@SD` | `tvtv.us` | `122816` |
 | beIN Sports Xtra USA | `beINSPORTSXTRA.us@SD` | `tvtv.us` | `113143` |
 | Bellator MMA | `BellatorMMA.us@SD` | `pluto.tv` | `5ebc8688f3697d00072f7cf8` |
+| Best of Dr. Phil | `BestofDrPhil.us@SD` | `pluto.tv` | `60f760bbdf090700075d7bfe` |
 | BET Cinema | `BlackCinema.us@SD` | `pluto.tv` | `58af4c093a41ca9d4ecabe96` |
 | BET Classics | `BETClassicsPlutoTV.us@France` | `pluto.tv` | `60f85644a9493e0007a1f035` |
+| BET Comedy Movies | `BETComedyMovies.us@SD` | `pluto.tv` | `68c32d88f56983aba40052bd` |
 | BET Gospel | `BETGospel.us@SD` | `tvpassport.com` | `bet-gospel/6191` |
 | BET HD - Eastern Feed | `BET.us@East` | `tvpassport.com` | `bet-hd--eastern-feed/6205` |
 | BET HD - Pacific Feed | `BET.us@West` | `tvpassport.com` | `bet-hd--pacific-feed/6561` |
@@ -424,9 +445,13 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | BET Jams | `BETJams.us@SD` | `tvpassport.com` | `bet-jams/2113` |
 | BET Pluto TV | `BETPlutoTV.us@US` | `pluto.tv` | `5ca670f6593a5d78f0e85aed` |
 | BET Soul | `BETSoul.us@SD` | `tvpassport.com` | `bet-soul/3229` |
+| BET Throwbacks | `BETThrowbacks.us@SD` | `pluto.tv` | `61326275b3c86a00078e4833` |
+| BET Visionaries | `BETVisionaries.us@SD` | `pluto.tv` | `663946c1b18d700008d9c168` |
 | Beverly Hillbillies | `BeverlyHillbillies.us@US` | `pluto.tv` | `5f7796e470510900070d4e3d` |
 | Beverly Hills 90210 | `BeverlyHills90210.us@Germany` | `pluto.tv` | `5f4d83e0a382c00007bc02e7` |
 | Beyond Belief | `BeyondBeliefFactorFiction.us@UK` | `plex.tv` | `64f101b1c4b308f2fe3e7c0c` |
+| Beyond the Gates | `BeyondtheGates.us@SD` | `pluto.tv` | `687ff00ff6bc08130f16ab81` |
+| Big Brother | `BigBrother.us@SD` | `pluto.tv` | `6661f11a41af6400080e90d8` |
 | Big Ten Network - Alternate | `BigTenNetworkAlternate.us@SD` | `tvpassport.com` | `big-ten-network--alternate/11580` |
 | Big Ten Network HD | `BigTenNetwork.us@SD` | `tvpassport.com` | `big-ten-network-hd/4500` |
 | Big Ten Network Overflow 1 | `BigTenNetworkOverflow1.us@SD` | `tvpassport.com` | `big-ten-network-overflow-1/8822` |
@@ -436,6 +461,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Billiard TV | `BilliardTV.us@SD` | `plex.tv` | `6334a8e48a7b2a349d903b8c` |
 | Biz-TV (KFLA-LD4) Los Angeles, CA | `KFLALD84.us@SD` | `tvtv.us` | `66978` |
 | Biz-TV (KVHF-LD6) Fresno, CA | `KVHFLD46.us@SD` | `tvtv.us` | `73856` |
+| Black Family Sitcoms | `BlackFamilySitcoms.us@SD` | `pluto.tv` | `686d61503484d6073283059d` |
 | Black Ink Crew | `BlackInkCrew.us@SD` | `pluto.tv` | `5d51e2bceca5b4b2c0e06c50` |
 | BlackPix | `BlackPix.us@SD` | `plex.tv` | `62280644c9f485cc7afe8c48` |
 | Blaze Live | `BlazeLive.us@SD` | `pluto.tv` | `5e46fba0c43b0d00096e5ac1` |
@@ -445,6 +471,8 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Bloomberg TV+ | `BloombergTV.us@Plus` | `pluto.tv` | `54ff7ba69222cb1c2624c584` |
 | Blue Bloods | `BlueBloods.us@SD` | `pluto.tv` | `61b3b8c645b45d0007a9bb8d` |
 | Bold TV (KBTV-CD4) Sacramento, CA | `KBTVCD84.us@SD` | `tvtv.us` | `87904` |
+| Bonanza | `Bonanza.us@SD` | `pluto.tv` | `68e9913c4a666b9054849832` |
+| Bondi Rescue | `BondiRescue.us@CA` | `plex.tv` | `69ae4f38e657bab5f7a9b7ec` |
 | Boomerang HD | `Boomerang.us@SD` | `tvpassport.com` | `boomerang-hd/16413` |
 | Boston 25 News | `Boston25Now.us@SD` | `plex.tv` | `61f9a37f43ec158c3a3eb292` |
 | Bounce | `Bounce.us@SD` | `tvtv.us` | `73067` |
@@ -508,6 +536,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Canal 22 (KWHY-TV) Los Angeles, CA | `KWHY631.us@HD` | `tvtv.us` | `24023` |
 | Canal de La Fe (KTNC-TV2) San Francisco, CA | `KTNCTV502.us@HD` | `tvtv.us` | `65819` |
 | Canal de La Fe (WRNN-DT3) New York, NY | `WRNNTV93.us@SD` | `tvtv.us` | `55567` |
+| Car Chase | `CarChase.us@SD` | `pluto.tv` | `65244c403fd33c0008ffff31` |
 | Cars.TV HD | `CarsTV.us@SD` | `tvpassport.com` | `carstv-hd/18803` |
 | Cartoon Network USA HD - Eastern | `CartoonNetwork.us@East` | `tvpassport.com` | `cartoon-network-usa-hd--eastern/6917` |
 | Cartoon Network USA HD - Pacific | `CartoonNetwork.us@West` | `tvpassport.com` | `cartoon-network-usa-hd--pacific/8880` |
@@ -756,19 +785,22 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | CBS (WYMT) Hazard, KY HD | `WYMTTV571.us@HD` | `tvpassport.com` | `cbs-wymt-hazard-ky-hd/6117` |
 | CBS (WYOU) Scranton, PA HD | `WYOU221.us@HD` | `tvpassport.com` | `cbs-wyou-scranton-pa-hd/7535` |
 | CBS (ZBM) Hamilton, Bermuda | `WZMQ192.us@HD` | `tvpassport.com` | `cbs-zbm-hamilton-bermuda/5002` |
+| CBS en español | `CBSenespanol.us@SD` | `pluto.tv` | `668c5cb4f01dbe0008dd4082` |
 | CBS News 24/7 | `CBSNews247.us@SD` | `pluto.tv` | `5a6b92f6e22a617379789618` |
-| CBS News Baltimore | `CBSNewsBaltimore.us@SD` | `pluto.tv` | `60f75919718aed0007250d7a` |
-| CBS News Bay Area | `CBSNewsBayArea.us@SD` | `pluto.tv` | `5eb1afb21486df0007abc57c` |
-| CBS News Boston | `CBSNewsBoston.us@SD` | `pluto.tv` | `5eb1af2ad345340008fccd1e` |
+| CBS News Baltimore | `CBSNewsBaltimore.us@SD` | `pluto.tv` | `62cdcdf7393d8400076f3df1` |
+| CBS News Bay Area | `CBSNewsBayArea.us@SD` | `pluto.tv` | `62cdc6c5a698740007d299b1` |
+| CBS News Boston | `CBSNewsBoston.us@SD` | `pluto.tv` | `62cdc7c2a3e6270007f3f2f3` |
 | CBS News Chicago | `CBSNewsChicago.us@SD` | `pluto.tv` | `5eb1aeb2fd4b8a00076c2047` |
-| CBS News Colorado | `CBSNewsColorado.us@SD` | `pluto.tv` | `5eb1b12146cba40007aa7e5d` |
+| CBS News Colorado | `CBSNewsColorado.us@SD` | `pluto.tv` | `62cdc8709e20de00073045a5` |
 | CBS News Detroit | `CBSNewsDetroit.us@SD` | `pluto.tv` | `634f2610d5023700078f7dee` |
 | CBS News Los Angeles | `CBSNewsLosAngeles.us@SD` | `pluto.tv` | `5dc9b875e280c80009a8a44a` |
 | CBS News Miami | `CBSNewsMiami.us@SD` | `pluto.tv` | `60fb299b79498900070b29e0` |
 | CBS News Minnesota | `CBSNewsMinnesota.us@SD` | `pluto.tv` | `5eb1b0bf2240d8000732a09c` |
 | CBS News New York | `CBSNewsNewYork.us@SD` | `pluto.tv` | `5dc48170e280c80009a861ab` |
+| CBS News Philadelphia | `CBSNewsPhilly.us@SD` | `pluto.tv` | `62cdca1cda044a00077b903d` |
 | CBS News Pittsburgh | `CBSNewsPittsburgh.us@SD` | `pluto.tv` | `5eb1b17aa5277e00083f6521` |
 | CBS News Sacramento | `CBSNewsSacramento.us@SD` | `pluto.tv` | `60cb6df2b2ad610008cd5bea` |
+| CBS News Texas | `CBSNewsDFW.us@SD` | `pluto.tv` | `62cdc813f5def500070361eb` |
 | CBS Sports HQ | `CBSSportsHQ.us@SD` | `pluto.tv` | `5e9f2c05172a0f0007db4786` |
 | CBS Sports Network USA HD | `CBSSportsNetworkUSA.us@SD` | `tvpassport.com` | `cbs-sports-network-usa-hd/6985` |
 | CCTV 4 America (WNXY-LD2) New York, NY | `WNXYLD2.us@SD` | `tvtv.us` | `16457` |
@@ -803,8 +835,12 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Charge! (WUTV3) Buffalo, NY | `WUTV293.us@SD` | `tvtv.us` | `91397` |
 | Cheddar (KFMS-LD3) Sacramento, CA | `KFMSLD473.us@SD` | `tvtv.us` | `106413` |
 | Cheddar News | `CheddarNews.us@SD` | `tvtv.us` | `109333` |
+| Cheers + Frasier | `CheersPlusFrasier.us@SD` | `pluto.tv` | `66ba495ffe11e5000881f049` |
 | Cine adrenalina | `CineAdrenalina.us@SD` | `pluto.tv` | `5d8d164d92e97a5e107638d2` |
+| Cine Amor | `CineAmor.us@SD` | `pluto.tv` | `5f5136317aedfb0007016f93` |
+| Cine aventura | `Cineaventura.us@SD` | `pluto.tv` | `60fb2f47c133270007327375` |
 | Cine comedia | `PlutoTVCineComedia.us@US` | `pluto.tv` | `5f513564e4622a0007c578c0` |
+| Cine en español | `Cineenespanol.us@SD` | `pluto.tv` | `5cf96b1c4f1ca3f0629f4bf0` |
 | Cine Estelar | `CineEstelar.us@SD` | `tvtv.us` | `62125` |
 | Cine Premiere | `CinePremiere.us@SD` | `pluto.tv` | `5cf968040ab7d8f181e6a68b` |
 | Cine Romántico | `CineRomantico.us@SD` | `xumo.tv` | `250#99991142` |
@@ -837,12 +873,15 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Circle (WTHR-DT6) Indianapolis, IN | `WTHR136.us@SD` | `tvtv.us` | `114151` |
 | Circle (WUAB-DT3) Cleveland, OH | `WUAB433.us@SD` | `tvtv.us` | `74183` |
 | Circle (WWBT-DT3) Richmond, KY | `WWBT123.us@SD` | `tvtv.us` | `30675` |
+| Circle Country | `CircleCountry.us@SD` | `plex.tv` | `6995ed8173f56d61dc078f0d` |
 | Clarity 4K | `Clarity4K.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBA3800005NI` |
 | Classic Arts Showcase | `ClassicArtsShowcase.us@SD` | `tvtv.us` | `16325` |
 | Classic Doctor Who | `ClassicDoctorWho.us@SD` | `plex.tv` | `63068b870bbec3b06755a0ee` |
 | Classic Doctor Who | `DoctorWho.us@US` | `tvtv.us` | `120086` |
+| Classic Movie Westerns | `ClassicMovieWesterns.us@SD` | `pluto.tv` | `61f33318210549000806a530` |
 | Classic Movies Channel | `ClassicMoviesChannel.us@SD` | `pluto.tv` | `561c5b0dada51f8004c4d855` |
 | Classic TV Comedy | `ClassicTVComedy.us@SD` | `pluto.tv` | `5f15e32b297f96000768f928` |
+| Classic TV Crime Drama | `ClassicTVCrimeDrama.us@SD` | `pluto.tv` | `61325c4f982acd000723287e` |
 | Classic TV Drama | `ClassicTVDrama.us@SD` | `pluto.tv` | `5f15e3cccf49290007053c67` |
 | Classic TV: Families | `ClassicTVFamilies.us@US` | `pluto.tv` | `61325d18f5166c00081b84e0` |
 | Classica | `Classica.us@SD` | `pluto.tv` | `5f779951372da90007fd45e8` |
@@ -859,11 +898,11 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | CNBC World | `CNBCWorld.us@SD` | `tvtv.us` | `26849` |
 | CNN | `CNN.us@SD` | `tvpassport.com` | `cnn/70` |
 | CNN en Español | `CNNenEspanol.us@SD` | `tvtv.us` | `58631` |
-| CNN Headlines | `CNNHeadlines.us@SD` | `plex.tv` | `66b4fcc2530e39ea2ee79545` |
+| CNN HEADLINES | `CNNHeadlines.us@SD` | `pluto.tv` | `5421f71da6af422839419cb3` |
 | CNN International Asia | `CNNInternational.us@AsiaPacific` | `tvtv.us` | `40821` |
 | CNN International Latin America | `CNNInternational.us@LatinAmerica` | `tvtv.us` | `15192` |
 | CNN International North America | `CNNInternational.us@NorthAmerica` | `tvpassport.com` | `cnn-international-north-america/3008` |
-| CNN Originals | `CNNOriginals.us@SD` | `plex.tv` | `66ad6025cb5d3b7fb5011c2d` |
+| CNN Originals | `CNNOriginals.us@SD` | `pluto.tv` | `66e0b4536ad04d0008fff4b2` |
 | Comedy Central en español | `ComedyCentralenEspanol.us@SD` | `pluto.tv` | `5cf96dad1652631e36d43320` |
 | Comedy Central HD - Eastern Feed | `ComedyCentral.us@East` | `tvpassport.com` | `comedy-central-hd--eastern-feed/6957` |
 | Comedy Central HD - Pacific Feed | `ComedyCentral.us@West` | `tvpassport.com` | `comedy-central-hd--pacific-feed/16224` |
@@ -896,6 +935,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Comet TV (KMPH-CD3) Los Angeles, CA | `KMPHTV593.us@SD` | `tvtv.us` | `101739` |
 | Comet TV (WRLH-DT3) Richmond, KY | `WRLHTV653.us@SD` | `tvtv.us` | `69969` |
 | Complex TV | `Backstage.us@SD` | `plex.tv` | `608aec5fa09205002da4f28f` |
+| Confess by Nosey | `ConfessbyNosey.us@US` | `pluto.tv` | `634ee8f95aa9870007248333` |
 | Connecticut Public Television (WEDW) Bridgeport | `WEDW491.us@SD` | `tvpassport.com` | `connecticut-public-television-wedw-bridgeport/2065` |
 | CONtv | `CONtv.us@SD` | `tvtv.us` | `110483` |
 | Cooking Panda | `CookingPanda.us@SD` | `plex.tv` | `5f07e9fdf313eb0041bbecda` |
@@ -933,6 +973,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Court TV (WTVR-DT4) Richmond, KY | `WTVRTV64.us@SD` | `tvtv.us` | `47679` |
 | Court TV (WTXL5) Tallahassee, FL | `WTXLTV275.us@SD` | `tvtv.us` | `111254` |
 | Court TV (WXYZ-DT4) Detroit, MI | `WXYZTV74.us@SD` | `tvtv.us` | `111146` |
+| Court TV Legendary Trials | `CourtTVLegendaryTrials.us@SD` | `plex.tv` | `648095ad190e97d15c3470e9` |
 | Court TV Mystery | `CourtTVMystery.us@SD` | `tvtv.us` | `15773` |
 | Court TV Mystery (K26GS-D3) Harrison, AR | `K26GSD263.us@SD` | `tvtv.us` | `17260` |
 | Court TV Mystery (KBTF-CD3) Bakersfield, CA | `KBTFCD313.us@SD` | `tvtv.us` | `90187` |
@@ -1004,9 +1045,13 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Create and World (WTTW-DT3) Chicago, IL | `WTTW113.us@SD` | `tvtv.us` | `49346` |
 | Crime & Investigation Network | `CrimePlusInvestigation.us@SD` | `tvguide.com` | `9233003673` |
 | Crímenes imperfectos | `CrimenesImperfectos.us@SD` | `pluto.tv` | `5e94cd036cc69d0007e8a1ba` |
-| Crunchyroll | `Crunchyroll.us@SD` | `xumo.tv` | `100#99951332` |
+| Crunchyroll | `Crunchyroll.us@SD` | `pluto.tv` | `65652f7fc0fc88000883537a` |
 | CSI | `CSI.us@SD` | `pluto.tv` | `5efbd29e4aa26700076c0d06` |
 | CSI en Español | `CSIenespanol.us@SD` | `pluto.tv` | `604928d54a4f730007ff76bc` |
+| CSI: Miami | `CSIMiami.us@SD` | `pluto.tv` | `62f54c11b3af68000702c304` |
+| CSI: Miami en español | `CSIMiamienespanol.us@SD` | `pluto.tv` | `632b5950b515b000079e6b81` |
+| CSI: NY | `CSINY.us@SD` | `pluto.tv` | `62f54c6439183b000769fb8f` |
+| CSI: NY en español | `CSINYenespanol.us@SD` | `pluto.tv` | `632b606e12a67b0007c9e371` |
 | CUNY TV (WNYE-DT3) New York, NY | `WNYETV253.us@HD` | `tvtv.us` | `28271` |
 | CW (K21LC-DT5) Cortez, CO | `K21LCD45.us@SD` | `tvtv.us` | `18169` |
 | CW (KASW) Phoenix, AZ | `KASW611.us@HD` | `tvpassport.com` | `cw-kasw-phoenix-az/1181` |
@@ -1085,7 +1130,8 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Dallas Cowboys Cheer | `DallasCowboysCheerleaders.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBA300004TE` |
 | DangerTV | `DangerTV.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ3504708A` |
 | Dark Matter TV | `DarkMatterTV.us@SD` | `plex.tv` | `5eea605674085f0040ddc7a6` |
-| Dateline | `Dateline247.us@SD` | `plex.tv` | `5fc70600598c41002da3dd19` |
+| Dateline 24/7 | `Dateline247.us@SD` | `pluto.tv` | `637413d8531e0c0007442d6d` |
+| Dating Disasters | `DatingDisasters.us@SD` | `pluto.tv` | `651f239d9c7aeb0008286823` |
 | Daystar - Network HD | `DaystarTV.us@SD` | `tvpassport.com` | `daystar--network-hd/13634` |
 | Daystar (K14JS-D3) Denver, CO | `K14JSD143.us@SD` | `tvtv.us` | `17831` |
 | Daystar (KAKZ-LD2) Palm Springs, CA | `KAKZLD42.us@SD` | `tvtv.us` | `83293` |
@@ -1100,6 +1146,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Daystar (WACN) Raleigh, NC | `WACNLP1.us@SD` | `tvpassport.com` | `daystar-wacn-raleigh-nc/5074` |
 | Daystar (WKOB-LD2) New York, NY | `WKOBLD422.us@HD` | `tvtv.us` | `70833` |
 | Daystar Español | `DaystarTVEspanol.us@SD` | `distro.tv` | `144301` |
+| DCC: Making the Team | `DCCMakingtheTeam.us@SD` | `pluto.tv` | `5d40855b3fb0855028c99b6f` |
 | De Pelicula | `DePeliculaUS.us@SD` | `tvtv.us` | `35401` |
 | Deal or No Deal | `DealorNoDeal.us@SD` | `pluto.tv` | `5e9debf8c881310007d7bde1` |
 | Deals (KVHF-LD7) Fresno, CA | `KVHFLD47.us@SD` | `tvtv.us` | `96966` |
@@ -1153,21 +1200,24 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Dog TV | `DogTV.us@SD` | `tvtv.us` | `82446` |
 | Dog Whisperer | `DogWhisperer.us@UK` | `plex.tv` | `652a8b001b5c74bc83cf727c` |
 | Dove | `DoveChannel.us@SD` | `xumo.tv` | `300#99991333` |
-| Dr. Phil | `BestofDrPhil.us@SD` | `xumo.tv` | `350#99951370` |
 | DraftKings Network | `DraftKingsNetwork.us@SD` | `xumo.tv` | `50#99951265` |
 | Drama Life | `DramaLife.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ26000015Y` |
 | Dramon | `SonyCanalNovelas.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ3000002OC` |
 | Dry Bar Comedy | `DryBarComedyPlus.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ30000039U` |
 | Dungeon TV | `DungeonTV.us@SD` | `distro.tv` | `42162` |
+| Dungeons & Dragons Adventures | `DungeonsDragonsAdventures.us@SD` | `plex.tv` | `653d9d28d3e2e30d889226be` |
 | Dust | `DUST.us@SD` | `tvtv.us` | `112881` |
 | DW English (KBID-DT2) Fresno, CA | `KBIDLP2.us@SD` | `tvtv.us` | `89915` |
 | DW English (KPJK-DT4) San Mateo, CA | `KPJK604.us@SD` | `tvtv.us` | `109636` |
+| Dynasty | `Dynasty.us@SD` | `pluto.tv` | `64d1606b4c5ed80008e3b8b9` |
 | E! Entertainment USA HD - East | `E.us@East` | `tvpassport.com` | `e-entertainment-usa-hd--east/6659` |
 | E! Entertainment USA HD - Pacific | `E.us@West` | `tvpassport.com` | `e-entertainment-usa-hd--pacific/17059` |
 | E! Keeping Up | `EKeepingUp.us@SD` | `plex.tv` | `645e328e3ea1d2d705ef8ab2` |
 | Ebony TV by Lionsgate | `EbonyTVbyLionsgate.us@SD` | `plex.tv` | `6533de63bd43e1c8b1865152` |
+| Eddie's Wonderland | `EddiesWonderland.us@SD` | `plex.tv` | `618ab2f275913b296fbe56dd` |
 | El Reino Infantil | `PlutoTVElReinoInfantil.us@SD` | `pluto.tv` | `66fedd65d7de140008dccd66` |
 | Electric Now | `ElectricNow.us@SD` | `tvtv.us` | `112797` |
+| Elevation Church Network | `ElevationChurchNetwork.us@HD` | `xumo.tv` | `300#99951543` |
 | Empire PBS (KJHP-LP3) Morongo Valley, CA | `KJHPLP3.us@SD` | `tvtv.us` | `82641` |
 | Empire PBS (KVCR-DT3) San Bernardino, CA | `KVCRDT243.us@SD` | `tvtv.us` | `59978` |
 | Enlace | `EnlaceTBN.us@SD` | `tvpassport.com` | `enlace/3256` |
@@ -1210,6 +1260,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | EWTN USA | `EWTN.us@English` | `tvpassport.com` | `ewtn-usa/620` |
 | Explorer Channel (WUNC-DT3) Chapel Hill, NC | `WUNCTV43.us@SD` | `tvtv.us` | `30647` |
 | Extreme Jobs | `ExtremeJobs.us@SD` | `plex.tv` | `690ce1d0718f73527d832927` |
+| F1 Channel | `F1Channel.ie@US` | `plex.tv` | `6896595a58a6658b3d6a501a` |
 | FailArmy | `FailArmy.us@UK` | `plex.tv` | `5f170d62b898490041b4936e` |
 | FailArmy | `FailArmy.us@US` | `pluto.tv` | `554158e864526b29254ff105` |
 | FaithTV (KVMD-DT6) Twentynine Palms, CA | `KVMD316.us@SD` | `tvtv.us` | `67224` |
@@ -1230,6 +1281,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Fave TV (WWJ-DT4) Detroit, MI | `WWJDT4.us@SD` | `tvtv.us` | `42612` |
 | Fear Factor | `FearFactor.us@UK` | `plex.tv` | `651600fb2ff655e77635c62a` |
 | Fear Factor | `FearFactor.us@US` | `xumo.tv` | `200#99951130` |
+| Feel Good Drama | `FeelGoodDrama.us@SD` | `pluto.tv` | `65775af3b3801200084a3aa4` |
 | FETV | `FETV.us@SD` | `tvtv.us` | `73413` |
 | Fifth Gear | `FifthGear.us@UK` | `xumo.tv` | `100#99951207` |
 | Fil Am TV (KSMV-LD3) Los Angeles, CA | `KSMVLD313.us@SD` | `tvtv.us` | `78829` |
@@ -1523,6 +1575,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Freeform HD - Pacific Feed | `Freeform.us@West` | `tvpassport.com` | `freeform-hd--pacific-feed/13510` |
 | Frightflix | `FrightFlix.us@SD` | `distro.tv` | `42164` |
 | Fubo Sports Network | `FuboSportsNetwork.us@SD` | `plex.tv` | `5fc705f68aba71002d8b7b37` |
+| FUEL TV | `FUELTV.pt@US` | `plex.tv` | `62d15f16001c04178f555e40` |
 | Fun Roads (WACP-DT7) Atlantic City, NJ | `WACP47.us@SD` | `tvtv.us` | `106014` |
 | Funny AF | `FunnyAF.us@SD` | `pluto.tv` | `580e87ff497c73ba2f321dd3` |
 | FUSE TV HD - Eastern | `Fuse.us@East` | `tvpassport.com` | `fuse-tv-hd--eastern/6221` |
@@ -1544,6 +1597,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Garfield and Friends | `GarfieldandFriends.us@US` | `pluto.tv` | `60faf9ddfcc1f200070a5932` |
 | Geit (WTXL3) Tallahassee, FL | `WTXLTV273.us@SD` | `tvtv.us` | `74751` |
 | Gem Shopping Network | `GemShoppingNetwork.us@SD` | `tvtv.us` | `26643` |
+| GET | `GreatEntertainmentTelevision.us@SD` | `plex.tv` | `6933441e4b745570462f3d34` |
 | Get.Factual | `Getfactual.us@UK` | `plex.tv` | `6699937717c9985deeb74e39` |
 | GetTV (KBTF-CD2) Bakersfield, CA | `KBTFCD312.us@SD` | `tvtv.us` | `86445` |
 | GetTV (KDFW-DT4) Dallas, TX | `KDFW44.us@SD` | `tvtv.us` | `115738` |
@@ -1567,6 +1621,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | God TV (KKPM-DT2) Sacramento, CA | `KKPMCD282.us@SD` | `tvtv.us` | `74895` |
 | Gol TV USA HD | `GolTVUSA.us@SD` | `tvpassport.com` | `gol-tv-usa-hd/12608` |
 | Golazo Network | `CBSSportsGolazoNetwork.us@SD` | `pluto.tv` | `63a0e33a45264d000850ed7e` |
+| GoldenTV | `GoldenTV.us@SD` | `xumo.tv` | `150#99951493` |
 | Golf Channel USA HD | `GolfChannel.us@SD` | `tvpassport.com` | `golf-channel-usa-hd/6039` |
 | Gordon Ramsay's Hell's Kitchen | `GordonRamsaysHellsKitchen.us@SD` | `pluto.tv` | `5b4e99f4423e067bd6df6903` |
 | Gospel Broadcasting (K26GS-DT8) Harrison, AR | `K26GSD8.us@SD` | `tvtv.us` | `18229` |
@@ -1619,6 +1674,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Hallmark Mystery | `HallmarkMoviesMysteries.us@East` | `tvguide.com` | `9233013351` |
 | Hallmark Mystery - Pacific | `HallmarkMoviesMysteries.us@West` | `tvpassport.com` | `hallmark-movies--mysteries--pacific/11414` |
 | Happy Days | `HappyDays.us@SD` | `pluto.tv` | `5f7794162a4559000781fc12` |
+| Hasbro Legends | `HasbroLegends.us@SD` | `plex.tv` | `69153a4be449c6fdde65a65d` |
 | Hawaii TV (KITV-DT3) Honolulu, HI | `KITV43.us@HD` | `tvtv.us` | `109140` |
 | HBCUGO SPORTS | `HBCUGOSports.us@SD` | `plex.tv` | `631a212e82b744e0309aa56e` |
 | HBO Comedy HD - East | `HBOComedy.us@East` | `tvpassport.com` | `hbo-comedy-hd--east/7105` |
@@ -1675,9 +1731,12 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | HITN | `HITN.us@SD` | `tvtv.us` | `17142` |
 | HLN HD | `HLN.us@SD` | `tvpassport.com` | `hln-hd/6994` |
 | Hmong TV USA (KJEO-DT6) Fresno, CA | `KJEOLD326.us@HD` | `tvtv.us` | `71852` |
+| Hogan's Heroes | `HogansHeroes.us@SD` | `pluto.tv` | `68939e206727ec919bb39061` |
 | Hollywire | `HollyWire.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBC2400015DO` |
-| Home.Made.Nation | `HomeMadeNation.us@SD` | `plex.tv` | `5f74cf82ffbe690040689f47` |
+| Home.Made.Nation | `HomeMadeNation.us@SD` | `pluto.tv` | `5dc1cb279c91420009db261d` |
+| Homeful | `Homeful.ca@US` | `xumo.tv` | `200#99991693` |
 | Hope Channel | `HopeChannelNorthAmerica.us@SD` | `tvpassport.com` | `hope-channel/6827` |
+| Hot Bench | `HotBench.us@SD` | `pluto.tv` | `6036e6e7ac69c400072afca2` |
 | HSN - Home Shopping Network | `HSN.us@East` | `tvpassport.com` | `hsn--home-shopping-network/14985` |
 | HSN (K25OM-D2) Prescott, AZ | `K25OMD2.us@SD` | `tvtv.us` | `35557` |
 | HSN (KAZT-CD3) Phoenix, AZ | `KAZTCD73.us@SD` | `tvtv.us` | `72529` |
@@ -1694,6 +1753,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | HSN 2 | `HSN2.us@SD` | `tvpassport.com` | `hsn-2/13495` |
 | HTV | `HTV.us@SD` | `tvtv.us` | `15969` |
 | Hungry | `Hungry.us@SD` | `xumo.tv` | `200#99991380` |
+| I Love Lucy | `ILoveLucy.us@SD` | `pluto.tv` | `634f3011f4fff20007431641` |
 | iCarly TV | `iCarly.us@East` | `pluto.tv` | `6450209d939a5900084dba1d` |
 | IFC Films Picks | `IFCFilmsPicks.us@SD` | `plex.tv` | `5fc705eb052f6f002ef46057` |
 | IFC West | `IFC.us@West` | `tvtv.us` | `61866` |
@@ -1701,6 +1761,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Impact Network | `ImpactNetwork.us@SD` | `tvtv.us` | `71798` |
 | Impact Television Network | `ImpactTVNetwork.us@SD` | `ontvtonight.com` | `us#69026955/impact-television-network` |
 | Impossible - Quiz Show | `ImpossibleQuizShow.us@SD` | `plex.tv` | `6308fa9c0417b7074a4ad959` |
+| In Touch + | `InTouchPlus.us@HD` | `xumo.tv` | `300#99951481` |
 | Independent Film Channel US HD | `IFC.us@East` | `tvpassport.com` | `independent-film-channel-us-hd/6215` |
 | IndiePlex East | `IndiePlex.us@East` | `tvtv.us` | `49751` |
 | IndiePlex West | `IndiePlex.us@West` | `tvtv.us` | `63181` |
@@ -1719,6 +1780,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Infomercials (WVTT-CD4) Olean, NY | `WVTTCD344.us@SD` | `tvtv.us` | `36323` |
 | Ink Master | `InkMaster.us@SD` | `pluto.tv` | `60807fd5db701400078219c2` |
 | INSP | `INSP.us@SD` | `tvtv.us` | `11066` |
+| Investiga | `Investiga.us@LatAm` | `pluto.tv` | `5cf96b8f4f1ca3f0629f4bf1` |
 | Investigation Discovery USA HD - Eastern | `InvestigationDiscovery.us@East` | `tvpassport.com` | `investigation-discovery-usa-hd--eastern/6997` |
 | Investigation Discovery USA HD - Pacific | `InvestigationDiscovery.us@West` | `tvpassport.com` | `investigation-discovery-usa-hd--pacific/19950` |
 | ION | `IONTV.us@East` | `tvguide.com` | `9233011910` |
@@ -1733,6 +1795,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | ION (WPXU) Jacksonville, NC | `WPXUTV351.us@HD` | `tvpassport.com` | `ion-wpxu-jacksonville-nc/7774` |
 | ION (WRIC-DT2) Richmond, VA | `WRICTV82.us@SD` | `tvtv.us` | `71490` |
 | ION (WRPX) Raleigh-Durham, NC HD | `WRPXTV621.us@HD` | `tvpassport.com` | `ion-wrpx-raleigh-durham-nc-hd/7773` |
+| Ion Mystery | `IONMystery.us@SD` | `plex.tv` | `62b45f15b4508e0eedacdf26` |
 | Ion Mystery (KTVI-DT3) St Louis, MO | `KTVI23.us@SD` | `tvtv.us` | `98169` |
 | Ion Mystery (KXLN-DT3) Houston, TX | `KXLNDT453.us@SD` | `tvtv.us` | `90227` |
 | ION Mystery (WFSB-DT2) Hartford, CT | `WFSB32.us@SD` | `tvtv.us` | `42901` |
@@ -1769,6 +1832,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Jewelry TV (WALE-LD4) Montgomery, AL | `WALELD4.us@SD` | `tvtv.us` | `31252` |
 | Jewelry TV (WBXZ-LP3) Buffalo, NY | `WBXZLP3.us@SD` | `tvtv.us` | `18174` |
 | Jewish Life Television | `JewishLifeTelevision.us@SD` | `tvtv.us` | `60165` |
+| Joel Osteen Network | `JoelOsteenNetwork.us@HD` | `xumo.tv` | `300#99951344` |
 | Johnny Carson | `JohnnyCarsonTV.us@SD` | `tvtv.us` | `115370` |
 | Journy | `Journy.us@SD` | `plex.tv` | `5f5132df62fe160040f26bc2` |
 | Judge Faith | `JudgeFaith.us@SD` | `plex.tv` | `5f5132da62fe160040f26b5b` |
@@ -1799,6 +1863,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | KFMEDT | `KFME131.us@HD` | `i.mjh.nz` | `PBS/all#KFME` |
 | KFTH HDTV UniMás 67 | `KFTHDT671.us@HD` | `ontvtonight.com` | `us#69025354/kfth-hdtv-unimas-67` |
 | Kidoodle TV | `KidoodleTV.us@SD` | `plex.tv` | `5eea605574085f0040ddc79a` |
+| Kids Movie Club | `KidsMovieClub.us@SD` | `pluto.tv` | `5db0ad56edc89300090d2ebb` |
 | KidsFlix | `KidsFlix.us@SD` | `plex.tv` | `5eea605574085f0040ddc797` |
 | KIKU (KIKU) Honolulu, HI | `KIKU201.us@HD` | `tvtv.us` | `43452` |
 | KINC HDTV Univision 15 | `KINC151.us@HD` | `ontvtonight.com` | `us#69033134/kinc-hdtv-univision-15` |
@@ -1879,6 +1944,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Laff (WRTV-DT3) Indianapolis, IN | `WRTV63.us@SD` | `tvtv.us` | `73364` |
 | Laff (WTAJ3) Altoona, PA | `WTAJTV103.us@SD` | `tvtv.us` | `100646` |
 | Laff (WXYZ-DT3) Detroit, MI | `WXYZTV73.us@SD` | `tvtv.us` | `35425` |
+| Laff More | `LaffMore.us@HD` | `plex.tv` | `648095b14e104622d093d902` |
 | LATV | `LATV.us@SD` | `plex.tv` | `6685a97b59703916799193a5` |
 | LATV (KBNT-CD2) San Diego, CA | `KBNTCD172.us@SD` | `tvtv.us` | `75511` |
 | LATV (KCNZ-CD) San Francisco, CA | `KCNZCD281.us@HD` | `tvtv.us` | `64878` |
@@ -1900,10 +1966,12 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Lifetime Real Women East | `LifetimeRealWomen.us@SD` | `tvtv.us` | `29612` |
 | Link TV | `LinkTV.us@SD` | `tvtv.us` | `21450` |
 | Little Stars Universe | `LittleStarsUniverse.us@SD` | `pluto.tv` | `51c75f7bb6f26ba1cd00002f` |
+| Live Music | `LiveMusic.us@SD` | `pluto.tv` | `5873fc21cad696fb37aa9054` |
 | LiveNow From FOX | `LiveNOWfromFOX.us@SD` | `tvtv.us` | `119219` |
 | Living Faith TV | `LivingFaithTV.us@SD` | `tvtv.us` | `58595` |
 | LMN | `LifetimeMovies.us@East` | `tvguide.com` | `9233009825` |
 | LMN West | `LifetimeMovies.us@West` | `tvtv.us` | `19192` |
+| Local Now | `LocalNow.us@SD` | `xumo.tv` | `0#99991282` |
 | Local Now (KDOC-DT6) Los Angeles, CA | `KDOCTV566.us@SD` | `tvtv.us` | `99692` |
 | Local Now (WNWT-LD1) New York, NY | `WNWTLD371.us@SD` | `tvtv.us` | `81896` |
 | Local Programming (KVHD-LD2) Los Angeles, CA | `KVHDLD2.us@SD` | `tvtv.us` | `16175` |
@@ -1922,6 +1990,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Los Asesinatos de Midsomer | `LosAsesinatosdeMidsomer.us@Spain` | `plex.tv` | `682511d9ae4546e02a6ba4f9` |
 | Loupe 4K | `Loupe4K.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBB1000002TK` |
 | Love & Hip Hop | `LoveHipHop.us@SD` | `pluto.tv` | `5d51ddf0369acdb278dfb05e` |
+| Love Pets | `LovePets.ca@US` | `plex.tv` | `63fe7d7eb6312779f56504d3` |
 | Love Thy Neighbor | `LoveThyNeighbor.us@SD` | `plex.tv` | `685f0e1fa7111a932d28f1a6` |
 | Lucky Dog | `LuckyDog.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBA3000044BJ` |
 | LX (WCAU-DT3) Philadelphia, PA | `WCAU103.us@SD` | `tvtv.us` | `62804` |
@@ -1937,6 +2006,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Mana Vision 3 (KJEO-DT4) Fresno, CA | `KJEOLD4.us@SD` | `tvtv.us` | `69084` |
 | Market (KVBC-DT4) Reedley, CA | `KVBCLP4.us@SD` | `tvtv.us` | `88400` |
 | Marquee Sports Network | `MarqueeSportsNetwork.us@SD` | `tvtv.us` | `113776` |
+| Más adrenalina | `Masadrenalina.us@SD` | `pluto.tv` | `687fea9a4fa995eff284a1c8` |
 | MASN | `MASN.us@SD` | `tvtv.us` | `46817` |
 | MASN2 | `MASN2.us@SD` | `tvtv.us` | `55433` |
 | Matlock | `Matlock.us@SD` | `pluto.tv` | `60f754f98185580007eb0754` |
@@ -2073,6 +2143,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | MLB Extra Innings 9 | `MLBExtraInnings9.us@SD` | `tvtv.us` | `60885` |
 | MLB Network HD | `MLBNetwork.us@SD` | `tvpassport.com` | `mlb-network-hd/6218` |
 | MLB Strike Zone | `MLBStrikeZone.us@SD` | `tvtv.us` | `80404` |
+| MMA-TV | `MMATV.us@SD` | `distro.tv` | `145585` |
 | MNT (KCOP) Los Angeles, CA | `KCOPTV51.us@HD` | `tvpassport.com` | `mnt-kcop-los-angeles-ca/1811` |
 | MNT (KTVD) Denver, CO | `KTVD201.us@HD` | `tvpassport.com` | `mnt-ktvd-denver-co/1565` |
 | MNT (WNYO) Buffalo, NY | `WNYOTV71.us@HD` | `tvpassport.com` | `mnt-wnyo-buffalo-ny/324` |
@@ -2080,6 +2151,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | MNT (WRDC) Raleigh, NC HD | `WRDC401.us@HD` | `tvpassport.com` | `mnt-wrdc-raleigh-nc-hd/7776` |
 | MNT (WWOR) New York, NY | `WWORTV91.us@HD` | `tvpassport.com` | `mnt-wwor-new-york-ny/1612` |
 | Monster Jam | `MonsterJam.us@SD` | `pluto.tv` | `65c69b683ba51e00084534a3` |
+| More True Crime | `MoreTrueCrime.us@SD` | `pluto.tv` | `6532e6a9bdf3cf000887ab29` |
 | More TV Drama | `MoreTVDrama.us@SD` | `pluto.tv` | `613260e4bdb71c00070d63fa` |
 | More TV Sitcoms | `MoreTVSitcoms.us@SD` | `pluto.tv` | `6132619f9ddaa50007e7dd86` |
 | MoreMax East | `MoreMax.us@East` | `tvtv.us` | `10121` |
@@ -2110,7 +2182,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Movies! (WNYW-DT2) New York, NY | `WNYW52.us@SD` | `tvtv.us` | `30763` |
 | Movies! (WTVU-CD6) Syracuse, NY | `WTVUCD226.us@SD` | `tvtv.us` | `35648` |
 | Movies!(WTXF-DT2) Philadelphia, PA | `WTXFTV572.us@SD` | `tvtv.us` | `82027` |
-| MOVIESPHERE | `MovieSphere.us@US` | `plex.tv` | `5fb84bc1b7ad2d002dcb735f` |
+| MovieSphere by Lionsgate | `MovieSphere.us@US` | `pluto.tv` | `645e7828e1979c00087b75b4` |
 | MS NOW HD | `MSNBC.us@SD` | `tvpassport.com` | `msnbc-usa-hd/6995` |
 | MSG (Madison Square Gardens) HD | `MSG.us@SD` | `tvpassport.com` | `msg-madison-square-gardens-hd/4695` |
 | MSG 2 HD | `MSG2.us@SD` | `tvpassport.com` | `msg-2-hd/31491` |
@@ -2122,6 +2194,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | MTV Classic - East | `MTVClassic.us@East` | `tvpassport.com` | `mtv-classic--east/2093` |
 | MTV Classic - West | `MTVClassic.us@West` | `tvpassport.com` | `mtv-classic--west/14615` |
 | MTV en español | `MTVenEspanol.us@SD` | `pluto.tv` | `5cf96d351652631e36d4331f` |
+| MTV Flow Latino | `MTVFlowLatino.us@SD` | `pluto.tv` | `5d3609cd6a6c78d7672f2a81` |
 | MTV Live HD | `MTVLive.us@SD` | `tvpassport.com` | `mtv-live-hd/6081` |
 | MTV Pluto TV | `MTVPlutoTV.us@US` | `pluto.tv` | `5ca672f515a62078d2ec0ad2` |
 | MTV Spankin' New | `MTVSpankinNew.us@US` | `pluto.tv` | `5d14fdb8ca91eedee1633117` |
@@ -2202,7 +2275,8 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | NASA (K13AV-DT6) Denver, CO | `K13AVD6.us@SD` | `tvtv.us` | `17839` |
 | NASA TV | `NASATV.us@SD` | `tvtv.us` | `12553` |
 | NASA TV UHD | `NASATVUHD.us@SD` | `tvtv.us` | `34466` |
-| Nash Bridges | `NashBridges.us@SD` | `plex.tv` | `6668b69889c051b3733f9b60` |
+| NASCAR Channel | `NASCARChannel.us@SD` | `xumo.tv` | `100#99951413` |
+| Nash Bridges | `NashBridges.us@SD` | `pluto.tv` | `6675c742ca74680008566b88` |
 | Nashville | `Nashville.us@SD` | `plex.tv` | `6087ff3ae99ff1002ce1465b` |
 | Nat Geo Mundo | `NatGeoMundo.us@SD` | `tvtv.us` | `117788` |
 | National Geographic US HD - Eastern | `NationalGeographic.us@East` | `tvpassport.com` | `national-geographic-us-hd--eastern/4436` |
@@ -2473,13 +2547,14 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | NBC 2 (WESH-DT1) Orlando, FL | `WESH241.us@HD` | `tvtv.us` | `21647` |
 | NBC Comedy Vault | `NBCComedyVault.us@SD` | `xumo.tv` | `150#99951244` |
 | NBC KJAC (KVHP-LD2) Jasper, TX | `KVHPLD2.us@SD` | `tvpassport.com` | `nbc-kjac-kvhp-ld2-jasper-tx/31336` |
+| NBC LX Home | `NBCLXHome.us@HD` | `xumo.tv` | `200#99991651` |
 | NBC News Now | `NBCNewsNOW.us@SD` | `tvtv.us` | `114174` |
 | NBC Sports Boston | `NBCSportsBoston.us@SD` | `tvtv.us` | `11104` |
 | NBC Sports California | `NBCSportsCalifornia.us@SD` | `tvtv.us` | `44917` |
 | NBC Sports Chicago | `NBCSportsChicago.us@SD` | `tvtv.us` | `44447` |
 | NBC Sports Chicago Plus | `NBCSportsChicagoPlus.us@SD` | `tvtv.us` | `45948` |
 | NBC Sports Chicago Plus 2 | `NBCSportsChicagoPlus2.us@SD` | `tvtv.us` | `55875` |
-| NBC Sports NOW | `NBCSportsNOW.us@SD` | `plex.tv` | `5fc70600598c41002da3dd43` |
+| NBC Sports NOW | `NBCSportsNOW.us@SD` | `pluto.tv` | `6549306c83595c000815a696` |
 | NBC Sports Philadelphia | `NBCSportsPhiladelphia.us@SD` | `tvtv.us` | `17596` |
 | NBC Sports Washington | `NBCSportsWashington.us@SD` | `tvtv.us` | `10271` |
 | NBC Universo HD - Eastern | `NBCUniverso.us@East` | `tvpassport.com` | `nbc-universo-hd--eastern/16418` |
@@ -2572,7 +2647,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | North Carolina Channel (WUNC-DT4) Chapel Hill, NC | `WUNCTV44.us@SD` | `tvtv.us` | `30648` |
 | North Coast Create (KEET3) Eureka, CA | `KEETDT3.us@SD` | `tvtv.us` | `67155` |
 | North Star SEN (KXLT-DT2) Rochester, MN HD | `KXLTTV472.us@SD` | `tvpassport.com` | `metv-kxlt-dt2-rochester-mn-hd/9223` |
-| Nosey | `Nosey.us@US` | `xumo.tv` | `350#99991366` |
+| Nosey | `Nosey.us@US` | `pluto.tv` | `5aec96ec5126c2157123c657` |
 | Novelisima (WKOB-LD8) New York, NY | `WKOBLD8.us@SD` | `tvtv.us` | `113864` |
 | NRBTV | `NRBTV.us@SD` | `tvtv.us` | `49097` |
 | NTD Eng! (KCNS-DT6) San Francisco, CA | `KCNS386.us@SD` | `tvtv.us` | `88559` |
@@ -2594,6 +2669,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | OuterMax | `OuterMax.us@East` | `tvguide.com` | `9200014841` |
 | OuterMax West | `OuterMax.us@West` | `tvtv.us` | `61174` |
 | OuterSphere by Lionsgate | `OuterSphere.us@SD` | `plex.tv` | `641496bf238e21f260e7844a` |
+| Outlaw | `Outlaw.us@SD` | `plex.tv` | `66213052abd90e037ccd1fe4` |
 | Outside | `OutsideTV.us@SD` | `plex.tv` | `629e522ed1bc5f1b16c6b98d` |
 | Outside TV | `OutsideTVPlus.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ3504707A` |
 | Ovation | `Ovation.us@SD` | `tvguide.com` | `9233011240` |
@@ -2739,10 +2815,12 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | PBS World (WVIZ-DT3) Cleveland, OH | `WVIZDT3.us@SD` | `tvtv.us` | `57737` |
 | PBS World(WUPA-DT3) Atlanta, GA | `WGTV83.us@SD` | `tvtv.us` | `61567` |
 | People TV | `PeopleTV.us@SD` | `tvtv.us` | `107584` |
+| Peppa Pig | `PeppaPig.us@SD` | `pluto.tv` | `5d14fb6c84dd37df3b4290c5` |
 | Perry Mason | `PerryMason.us@SD` | `pluto.tv` | `6197086891ddd4000739941a` |
 | Pets.TV | `PetsTV.us@SD` | `tvtv.us` | `71297` |
 | PFL MMA | `PFLMMA.us@SD` | `pluto.tv` | `6334a574605f140007e233c4` |
 | PGA TOUR | `PGATour.us@SD` | `pluto.tv` | `5de94dacb394a300099fa22a` |
+| PickleballTV | `PickleballTV.us@HD` | `plex.tv` | `6583507e0938f2993a23375c` |
 | Pink Panther | `ThePinkPanther.us@SD` | `plex.tv` | `6876f76054325376973fd314` |
 | PixL TV | `PixLTV.us@SD` | `tvtv.us` | `70113` |
 | Playboy TV Latin America | `PlayboyTVLatinAmerica.us@SD` | `tvtv.us` | `16788` |
@@ -2760,6 +2838,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Pluto TV Cult Films | `PlutoTVCultFilms.us@US` | `pluto.tv` | `5c665db3e6c01b72c4977bc2` |
 | Pluto TV Drama | `PlutoTVDrama.us@US` | `pluto.tv` | `5b4e92e4694c027be6ecece1` |
 | Pluto TV Fantastic | `PlutoTVFantastic.us@SD` | `pluto.tv` | `5b64a245a202b3337f09e51d` |
+| Pluto TV Franchise Favorites | `PlutoTVFranchiseFavorites.us@SD` | `pluto.tv` | `68fbf8101d26140175db8b58` |
 | Pluto TV Game Shows | `PlutoTVGameShows.us@SD` | `pluto.tv` | `6036e7c385749f00075dbd3b` |
 | Pluto TV History | `PlutoTVHistory.us@US` | `pluto.tv` | `5a4d35dfa5c02e717a234f86` |
 | Pluto TV Hometown Drama | `PlutoTVHometownDrama.us@SD` | `pluto.tv` | `69d6c7befde57cd5ba0160c3` |
@@ -2770,8 +2849,8 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Pluto TV Novelas | `PlutoTVNovelas.us@US` | `pluto.tv` | `5cf96c0222df39f1a338d163` |
 | Pluto TV Paranormal | `PlutoTVParanormal.us@US` | `pluto.tv` | `5adf96e3e738977e2c31cb04` |
 | Pluto TV Pixel World | `MinecrafTV.us@US` | `i.mjh.nz` | `SamsungTVPlus/us#USAJ3504531A` |
+| Pluto TV Pride | `PlutoTVReality.us@US` | `pluto.tv` | `69fa3faab9c0f0d444e64de3` |
 | Pluto TV Reaction | `PlutoTVReaction.us@SD` | `pluto.tv` | `617b37b361e0fd0008cfd8c5` |
-| Pluto TV Reality | `PlutoTVReality.us@US` | `pluto.tv` | `5d8bf0b06d2d855ee15115e3` |
 | Pluto TV Romance | `PlutoTVRomance.us@US` | `pluto.tv` | `5a66795ef91fef2c7031c599` |
 | Pluto TV Sci-Fi | `PlutoTVSciFi.us@US` | `pluto.tv` | `5b4fc274694c027be6ed3eea` |
 | Pluto TV Science | `PlutoTVScience.us@US` | `pluto.tv` | `563a970aa1a1f7fe7c9daad7` |
@@ -2793,6 +2872,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | PosiTiV (KTBN-TV5) Los Angeles, CA | `KTBNTV405.us@SD` | `tvtv.us` | `53399` |
 | PosiTiV (WKOI-DT3) Richmond, IN | `WKOIDT3.us@SD` | `tvtv.us` | `50102` |
 | POWERNATION | `PowerNationTV.us@SD` | `pluto.tv` | `63b48016d9dd51000828fa37` |
+| Pure Flix TV | `PureFlixTV.us@SD` | `xumo.tv` | `300#99951407` |
 | Pursuit Channel | `PursuitChannel.us@SD` | `tvtv.us` | `60111` |
 | Pursuit Up | `PursuitUP.us@SD` | `tvtv.us` | `112487` |
 | Quest | `Quest.us@SD` | `tvtv.us` | `106838` |
@@ -2830,7 +2910,9 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | QVC3 | `QVC3.us@SD` | `tvtv.us` | `101260` |
 | RACER Select | `RacerSelect.us@SD` | `plex.tv` | `5f0641d0e8ffda004033aff4` |
 | Rakuten Viki | `RakutenViki.us@US` | `plex.tv` | `60d4edd8b2fdec002c14112f` |
+| Rawhide | `Rawhide.us@SD` | `pluto.tv` | `634f307c7a068e00072c9982` |
 | Real America's Voice | `RealAmericasVoice.us@SD` | `distro.tv` | `64501` |
+| REELZ Famous & Infamous | `ReelzFamousInfamous.us@HD` | `plex.tv` | `64f0d3ddc2bc9b9001d46ea4` |
 | ReelzChannel | `Reelz.us@SD` | `tvpassport.com` | `reelzchannel/4175` |
 | Retro TV (K26CI-DT5) Cortez, CO | `K26CID265.us@SD` | `tvtv.us` | `18223` |
 | Retro TV (KBTV-CA5) Sacramento, CA | `KBTVCD85.us@SD` | `tvtv.us` | `87906` |
@@ -2867,6 +2949,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Rewind TV (WUCW-DT5) St Paul, MN | `WUCWDT5.us@SD` | `tvtv.us` | `120698` |
 | Rewind TV US (WNCN2) Raleigh-Durham, NC | `WNCN282.us@SD` | `tvpassport.com` | `rewind-tv-us-wncn2-raleigh-durham-nc/9991` |
 | RFD-TV | `RFDTV.us@SD` | `tvtv.us` | `25148` |
+| Ridiculousness | `Ridiculousness.us@SD` | `pluto.tv` | `6996296087742204bff43147` |
 | RiffTrax | `RiffTrax.us@US` | `pluto.tv` | `58d947b9e420d8656ee101ab` |
 | Right Now TV (KVHF-LD2) Fresno, CA | `KVHFLD42.us@SD` | `tvtv.us` | `73845` |
 | ROAR (KOKI) Tulsa, OK HD | `KOKITV231.us@HD` | `tvpassport.com` | `fox-koki-tulsa-ok-hd/8151` |
@@ -2876,11 +2959,14 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Runtime Español | `RuntimeEspanol.us@SD` | `plex.tv` | `5f5132e362fe160040f26c15` |
 | RVTV | `RVTV.us@HD` | `distro.tv` | `144407` |
 | Ryan and Friends | `RyanandFriends.us@SD` | `pluto.tv` | `5fb584b7613a31000789de5a` |
+| S.W.A.T. | `SWAT.us@SD` | `pluto.tv` | `65033c4b98020f0008547124` |
 | SAB TV (KBID-DT8) Fresno, CA | `KBIDLP8.us@SD` | `tvtv.us` | `102804` |
+| Salem News Channel | `SalemNewsChannel.us@SD` | `pluto.tv` | `66a7f0a78561260008c177f2` |
 | Samsung Wild Life | `SamsungWildlife.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBA3000043LH` |
 | Samuel Goldwyn Channel | `SamuelGoldwynChannel.us@SD` | `plex.tv` | `6233ee9222dcc1d9a93916b6` |
 | Samuel Goldwyn Classics | `SamuelGoldwynClassics.us@SD` | `plex.tv` | `6233ef13ce37cac7a278664b` |
 | SBS (KSCI-DT2) Long Beach, CA | `KSCI502.us@SD` | `tvtv.us` | `37213` |
+| Scares by Shudder | `ScaresbyShudder.us@SD` | `plex.tv` | `650b38f490baad1963ad96f9` |
 | Schwab Network | `SchwabNetwork.us@SD` | `distro.tv` | `36454` |
 | Science | `Science.us@East` | `tvguide.com` | `9200019847` |
 | Scream Factory TV | `ScreamFactoryTV.us@SD` | `plex.tv` | `6351991cccee3e1547a8831e` |
@@ -2889,6 +2975,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | ScreenPix Voices | `ScreenPixVoices.us@SD` | `tvtv.us` | `113004` |
 | ScreenPix Westerns | `ScreenPixWesterns.us@SD` | `tvtv.us` | `113002` |
 | Scripps News | `ScrippsNews.us@SD` | `tvpassport.com` | `scripps-news/5999` |
+| Scripps Sports Network | `ScrippsSportsNetwork.us@SD` | `plex.tv` | `69b047eed42e70e462105dbb` |
 | SEC Network HD | `SECNetwork.us@SD` | `tvpassport.com` | `sec-network-hd/13712` |
 | Shepherd's Chapel | `ShepherdsChapel.us@SD` | `tvtv.us` | `32518` |
 | Shop LC | `ShopLC.us@SD` | `tvpassport.com` | `shop-lc/36273` |
@@ -2927,6 +3014,8 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | SHOxBET | `ShoxBet.us@East` | `tvguide.com` | `9233017018` |
 | SHOxBET West | `ShoxBet.us@West` | `tvtv.us` | `20625` |
 | SinoVision (WMBC-DT4) Newton, NJ | `WMBCTV634.us@SD` | `tvtv.us` | `55773` |
+| Sitcom Legends | `SitcomLegends.us@SD` | `pluto.tv` | `633354b63df9700007f6a1b7` |
+| Sketchy AF | `SketchyAF.us@SD` | `pluto.tv` | `67882c1c7b11714b795c2008` |
 | SKWAD | `SKWAD.us@SD` | `plex.tv` | `5f12332eeca6a20040b328e5` |
 | Sky Link TV | `SkyLinkTV.us@SD` | `tvtv.us` | `49492` |
 | Sky Link TV (KXLA-DT3) Los Angeles, CA | `KXLA573.us@SD` | `tvtv.us` | `64656` |
@@ -2943,6 +3032,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Smile TV | `SmileTV.us@SD` | `tvtv.us` | `49208` |
 | Smithsonian | `SmithsonianChannel.us@East` | `tvguide.com` | `9233002112` |
 | Smithsonian Channel Selects | `SmithsonianChannelSelects.us@SD` | `pluto.tv` | `5f21ea08007a49000762d349` |
+| Smurf TV | `SmurfTV.us@SD` | `plex.tv` | `639b8d803f4612cc150a5721` |
 | SNL Vault | `SNLVault.us@SD` | `plex.tv` | `5fc70600598c41002da3dd34` |
 | So Yummy! | `SoYummy.us@SD` | `tvtv.us` | `115674` |
 | So... Real | `SoReal.us@US` | `plex.tv` | `5f0ff262d71dcb00449ec012` |
@@ -2987,6 +3077,9 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Stadium College Sports Central | `StadiumCollegeSports.us@Central` | `tvtv.us` | `26078` |
 | Stadium College Sports Pacific | `StadiumCollegeSports.us@Pacific` | `tvtv.us` | `26079` |
 | Star Trek | `StarTrek.us@US` | `pluto.tv` | `5efbd39f8c4ce900075d7698` |
+| Star Trek: Deep Space Nine | `StarTrekDeepSpaceNine.us@SD` | `pluto.tv` | `65c69bbfd77d450008c7ffee` |
+| Star Trek: The Next Generation | `StarTrekTheNextGeneration.us@SD` | `pluto.tv` | `695c32e61ca20bb8ca802eb9` |
+| Star Trek: Voyager | `StarTrekVoyager.us@SD` | `pluto.tv` | `634dacf51d90320007fcd5fa` |
 | Start TV | `StartTV.us@SD` | `tvtv.us` | `109454` |
 | Start TV (KDKA-DT2) Pittsburgh, PA | `KDKATV22.us@SD` | `tvtv.us` | `92072` |
 | Start TV (KNLC-DT6) St Louis MO | `KNLC246.us@SD` | `tvtv.us` | `109818` |
@@ -3041,6 +3134,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Story Television (WZME-DT1) New York, NY | `WZME491.us@SD` | `tvtv.us` | `64008` |
 | SundanceTV USA - East | `SundanceTV.us@East` | `tvpassport.com` | `sundancetv-usa--east/1848` |
 | SundanceTV USA - West | `SundanceTV.us@West` | `tvpassport.com` | `sundancetv-usa--west/4169` |
+| Supernatural Drama | `SupernaturalDrama.us@SD` | `pluto.tv` | `5f24662bebe0f0000767de32` |
 | Surfer TV | `SurfNowTV.us@SD` | `plex.tv` | `6227c215c9f485cc7afe8c41` |
 | Survivor | `Survivor.us@SD` | `pluto.tv` | `5f21e7b24744c60007c1f6fc` |
 | Swerve Sports | `SwerveSports.us@SD` | `pluto.tv` | `683df56f5195c2a60a3f5559` |
@@ -3133,6 +3227,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | The Asylum | `TheAsylum.us@US` | `xumo.tv` | `50#99991331` |
 | The Bob Ross Channel | `TheBobRossChannel.us@SD` | `pluto.tv` | `5f36d726234ce10007784f2a` |
 | The Bold and the Beautiful | `TheBoldtheBeautiful.us@UK` | `xumo.tv` | `350#99951476` |
+| The Brady Bunch | `TheBradyBunch.us@SD` | `pluto.tv` | `68e40b54cba140ddfe5fb3b5` |
 | The Carol Burnett Show | `TheCarolBurnettShow.us@SD` | `tvtv.us` | `122609` |
 | The Challenge | `TheChallenge.us@SD` | `pluto.tv` | `5d48685da7e9f476aa8a1888` |
 | The Conners | `TheConners.us@SD` | `plex.tv` | `6668b7a5e4f56766e556a415` |
@@ -3148,6 +3243,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | The Cowboy Channel (WSSF-LD2) Fayette, AL | `WSSFLD512.us@SD` | `tvtv.us` | `15616` |
 | The CW (WPCW-DT1) Pittsburgh, PA | `WPCWDT1.us@SD` | `tvtv.us` | `64020` |
 | The Design Network | `TheDesignNetwork.us@SD` | `xumo.tv` | `200#99991390` |
+| The Doctors | `TheDoctors.us@HD` | `plex.tv` | `6720271c727d52d7a0e0b495` |
 | the Dot (WTTV-DT2) Indianapolis, IN | `WTTV42.us@SD` | `tvtv.us` | `50839` |
 | The Family Channel | `TheFamilyChannel.us@East` | `tvtv.us` | `11156` |
 | The Family Channel (WACP-DT6) Atlantic City, NJ | `WACP46.us@SD` | `tvtv.us` | `103862` |
@@ -3166,6 +3262,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | the GrioTV (WAGA-DT4) Atanta, GA | `WAGATV54.us@SD` | `tvtv.us` | `104952` |
 | The GrioTV (WFLD-DT4) Chicago, IL | `WFLD324.us@SD` | `tvtv.us` | `108537` |
 | The Griotv (WTXF-DT3) Philadelphia, PA | `WTXFTV573.us@SD` | `tvtv.us` | `82029` |
+| The Hills / Laguna Beach | `TheHillsLagunaBeach.us@SD` | `pluto.tv` | `68e40bc9a1646a6c555a7e85` |
 | The Jamie Oliver Channel | `TheJamieOliverChannel.us@SD` | `pluto.tv` | `64dab9df3d48f40008868091` |
 | The Judge Judy Channel | `TheJudgeJudyChannel.us@SD` | `pluto.tv` | `6283d51144ad8f0007fa382d` |
 | The Love Boat | `TheLoveBoat.us@SD` | `pluto.tv` | `5f7794a788d29000079d2f07` |
@@ -3189,6 +3286,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | The Walking Dead en español | `TheWalkingDeadenEspanol.us@SD` | `pluto.tv` | `5e82bb378601b80007b4bd78` |
 | The Walking Dead Universe | `TheWalkingDeadUniverse.us@SD` | `pluto.tv` | `62fa8176b9884200074ef5ae` |
 | The Weather Channel HD | `TheWeatherChannel.us@SD` | `tvpassport.com` | `the-weather-channel-hd/5599` |
+| The Wild Wild West | `TheWildWildWest.us@SD` | `pluto.tv` | `664e640a0120f40008be4582` |
 | The Word Network | `TheWordNetwork.us@SD` | `tvtv.us` | `21781` |
 | THIS (K13AV) Denver, CO | `K13AVD5.us@SD` | `tvtv.us` | `17835` |
 | THIS (KABC-TV3) Los Angeles, CA | `KABCTV73.us@SD` | `tvtv.us` | `42616` |
@@ -3233,8 +3331,11 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | TODAY All Day | `TODAYAllDay.us@SD` | `pluto.tv` | `5d695f7db53adf96b78e7ce3` |
 | Toku | `Toku.us@SD` | `tvtv.us` | `50914` |
 | Toon Goggles | `ToonGoggles.us@SD` | `plex.tv` | `5f170d60b898490041b49359` |
+| Tosh.0 | `Tosh0.us@SD` | `pluto.tv` | `5dae084727c8af0009fe40a4` |
 | TOTALLY TURTLES | `TotallyTurtles.us@US` | `pluto.tv` | `5d0c16d686454ead733d08f8` |
+| Tough Jobs | `ToughJobs.us@SD` | `pluto.tv` | `65c69bf23ef47d0008583967` |
 | Trailer Park Boys: The SwearNet Show | `TrailerParkBoysTheSwearNetShow.us@SD` | `plex.tv` | `6348b2cb1159f6a5ce819b89` |
+| Transformers TV | `TransformersTV.us@SD` | `pluto.tv` | `60fb053712f22a0007ff14d2` |
 | Travel | `TravelChannel.us@East` | `tvguide.com` | `9233000035` |
 | Tribeca Channel | `TribecaChannel.us@SD` | `plex.tv` | `60ede94f7da2ef002c55ce9b` |
 | True Crime Network | `TrueCrimeNetwork.us@SD` | `tvtv.us` | `91496` |
@@ -3374,9 +3475,11 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | Vevo Latino | `VevoLatino.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBC3600015GF` |
 | Vevo Pop | `VevoPop.us@SD` | `pluto.tv` | `5d93b635b43dd1a399b39eee` |
 | Vevo R&B | `VevoRB.us@SD` | `pluto.tv` | `5da0d83f66c9700009b96d0e` |
+| Vevo True School Hip-Hop | `VevoTrueSchoolHipHop.us@SD` | `pluto.tv` | `61d4c2817a823d00070ba53e` |
 | VGNTV (KDOC-DT5) Los Angeles, CA | `KDOCTV565.us@SD` | `tvtv.us` | `83053` |
 | VH1 HD - Eastern | `VH1.us@East` | `tvpassport.com` | `vh1-hd--eastern/6204` |
 | VH1 HD - Pacific Feed | `VH1.us@West` | `tvpassport.com` | `vh1-hd--pacific-feed/16234` |
+| VH1 Queens of Reality | `VH1QueensofReality.us@SD` | `pluto.tv` | `66abefe5d2d50d00082c7d12` |
 | VICE | `VICETV.us@SD` | `tvguide.com` | `9233002242` |
 | Vice News | `ViceNews.us@SD` | `plex.tv` | `635ff8bb66f96b46951ab7f3` |
 | ViendoMovies | `ViendoMovies.us@SD` | `tvtv.us` | `52208` |
@@ -3416,6 +3519,7 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | WEIUDT | `WEIUTV511.us@HD` | `i.mjh.nz` | `PBS/all#WEIU` |
 | Wendy Williams | `TheWendyWilliamsShow.us@SD` | `plex.tv` | `685f0f5c593aba51f211823b` |
 | WENHDT | `WENHTV111.us@HD` | `i.mjh.nz` | `PBS/all#WENH` |
+| Western TV | `WesternTV.us@SD` | `pluto.tv` | `5e8df4bc16e34700077e77d3` |
 | WETA UK (WETA-DT2) Washington D.C. | `WETATV262.us@HD` | `tvtv.us` | `21526` |
 | WETPDT | `WETPTV21.us@HD` | `i.mjh.nz` | `PBS/all#WETP` |
 | WFDC HDTV Univision 14 | `WFDCDT501.us@HD` | `ontvtonight.com` | `us#69033219/wfdc-hdtv-univision-14` |
@@ -3524,16 +3628,21 @@ Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 1
 | WYOU COZI TV | `WYOU224.us@SD` | `ontvtonight.com` | `us#5739936960/wyou-cozi-tv` |
 | WYOU ION Mystery | `WYOU222.us@SD` | `ontvtonight.com` | `us#4044136931/wyou-ion-mystery` |
 | XFC TV | `XFCTV.us@SD` | `plex.tv` | `621670feab2095ca85353ad4` |
+| XITE 60s & 70s Groove | `XITE60s70sGroove.nl@US` | `plex.tv` | `688005bc015fe7e375a1a0aa` |
 | XITE 90s Throwback | `XITE90sThrowback.us@SD` | `plex.tv` | `6889430a3b7708975e7c07e3` |
 | XITE Celebrates | `XITECelebrates.us@SD` | `plex.tv` | `68894a9267ddc0ef2cdbf503` |
 | XITE Hip-Hop Evolution | `XITEHipHopEvolution.us@SD` | `plex.tv` | `68894b6e10df0c242e4136cc` |
+| XITE Hits | `XITEHits.nl@US` | `plex.tv` | `688002cd996f1a2fb393a6e3` |
+| XITE Just Chill | `XITEJustChill.nl@US` | `plex.tv` | `6889467267ddc0ef2cdbf4ff` |
 | XITE Nuevo Latino | `XITENuevoLatino.us@SD` | `plex.tv` | `6889479e67ddc0ef2cdbf501` |
 | XITE R&B Feels | `XITERBFeels.us@SD` | `plex.tv` | `68800c6c4033a6a442ad923b` |
 | XITE Rap Game | `XITERapGame.us@SD` | `plex.tv` | `68800b694033a6a442ad9239` |
+| XITE Rock x Metal | `XITERockxMetal.nl@US` | `plex.tv` | `68800806996f1a2fb393a6e5` |
 | XITE Siempre Latino | `XITESiempreLatino.us@SD` | `plex.tv` | `68800a594033a6a442ad9237` |
 | Xplore | `XploreTV.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USBC2100008DP` |
 | Xtreme Outdoor Presented by HISTORY | `SkillsPlusThrills.us@SD` | `i.mjh.nz` | `SamsungTVPlus/us#USAK3508706A` |
 | Xumo Free Westerns | `XumoFreeWesterns.us@SD` | `xumo.tv` | `0#99991397` |
+| Yahoo! Sports Network | `YahooSportsNetwork.us@HD` | `plex.tv` | `68b0af6097cf9742e13391a5` |
 | YES Network | `YesNetwork.us@SD` | `tvpassport.com` | `yes-network/1953` |
 | YES2 Overflow | `YES2Overflow.us@SD` | `tvtv.us` | `17279` |
 | Yo! MTV | `YoMTV.us@SD` | `pluto.tv` | `5d14fc31252d35decbc4080b` |
