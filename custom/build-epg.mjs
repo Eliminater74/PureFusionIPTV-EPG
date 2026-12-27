@@ -5,6 +5,7 @@ import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { assertChannelList, readChannelFile } from './channels-file.mjs'
 import { applyAliases, assertAliases, readAliases } from './apply-aliases.mjs'
+import { applyLogos, countIcons, loadLogoIndex } from './logos.mjs'
 import { reportValidation, validateGuideFile } from './validate-guide.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -73,6 +74,16 @@ if (!scraped.ok) {
   process.exit(1)
 }
 
+const logoIndex = loadLogoIndex()
+if (!logoIndex) {
+  console.error('temp/data/logos.json and feeds.json are missing, so channel logos were left as scraped')
+}
+const logos = applyLogos(fs.readFileSync(tempGuidePath, 'utf8'), channels, logoIndex)
+if (logos.filled) {
+  fs.writeFileSync(tempGuidePath, logos.xml)
+  console.log(`added ${logos.filled} channel logos from the iptv-org database`)
+}
+
 const aliased = applyAliases(fs.readFileSync(tempGuidePath, 'utf8'), aliases)
 if (aliased.addedChannels) {
   fs.writeFileSync(tempGuidePath, aliased.xml)
@@ -88,6 +99,7 @@ if (!result.ok) {
 
 const xml = fs.readFileSync(tempGuidePath)
 const gzip = zlib.gzipSync(xml, { level: 9 })
+const logoCount = countIcons(xml.toString('utf8'))
 const sites = [...new Set(channels.map(channel => channel.site))].sort()
 const status = {
   generatedAt: new Date().toISOString(),
@@ -97,6 +109,8 @@ const status = {
   scrapedChannelCount: scraped.channelCount,
   aliasChannelCount: aliased.addedChannels,
   aliasCount: aliases.length,
+  logoCount,
+  logosFilledFromDatabase: logos.filled,
   daysRequested: days,
   maxConnections,
   durationMs: Date.now() - startedAt,

@@ -4,8 +4,12 @@ export function applyAliases(xml, aliases) {
   if (!aliases.length) return { xml, addedChannels: 0, addedProgrammes: 0 }
 
   const existingIds = new Set()
-  for (const match of xml.matchAll(/<channel\b[^>]*\bid="([^"]+)"/g)) {
-    existingIds.add(decode(match[1]))
+  const iconsByChannel = new Map()
+  for (const match of xml.matchAll(/<channel id="([^"]+)">([\s\S]*?)<\/channel>/g)) {
+    const channelId = decode(match[1])
+    existingIds.add(channelId)
+    const icon = match[2].match(/<icon\b[^>]*\bsrc="([^"]+)"/)
+    if (icon) iconsByChannel.set(channelId, decode(icon[1]))
   }
 
   const programmesByChannel = new Map()
@@ -39,7 +43,9 @@ export function applyAliases(xml, aliases) {
     if (!programmes.length) continue
 
     const display = escapeXml(alias.name || alias.id)
-    channelBlocks.push(`<channel id="${escapeXml(alias.id)}"><display-name>${display}</display-name></channel>`)
+    const icon = iconsByChannel.get(alias.xmltv_id)
+    const iconTag = icon ? `<icon src="${escapeXml(icon)}"/>` : ''
+    channelBlocks.push(`<channel id="${escapeXml(alias.id)}"><display-name>${display}</display-name>${iconTag}</channel>`)
     for (const programme of programmes) {
       programmeBlocks.push(programme.replace(/channel="[^"]*"/, `channel="${escapeXml(alias.id)}"`))
       addedProgrammes += 1
