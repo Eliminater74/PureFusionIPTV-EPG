@@ -17,11 +17,11 @@ GitHub Pages for this repo is set to build from GitHub Actions. The workflow ref
 
 ## Configured channels
 
-3535 USA channels. One row is one unique XMLTV id in [`usa.channels.xml`](usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
+3644 USA channels. One row is one unique XMLTV id in [`usa.channels.xml`](usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
 
-Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 8325 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`.
+Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 7681 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`. An alias is written only when the playlist id or name agrees with the scraped channel. Loose substring matches are rejected.
 
-Sources in this file: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 146, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 31, distro.tv 11, tcm.com 1.
+Sources in this file: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
 
 The full channel table is in [`CHANNELS.md`](CHANNELS.md).
 
@@ -41,7 +41,7 @@ One `<channel>` is one guide entry:
 | `xmltv_id` | Stable iptv-org id. |
 | text | Display name copied from the site file. |
 
-Keep each `xmltv_id` unique. Do not list the same id from two sites.
+Keep each `xmltv_id` unique. Do not list the same id from two sites. USA ids and `@US` feeds such as `BBCEarth.uk@US` are allowed.
 
 Playlist `tvg-id` values that differ from the iptv-org id, such as `History.us`, are listed in `usa.aliases.json`. The guide build copies the scraped listings onto those alias ids so PureFusionIPTV and IPTVEditor can map the channel.
 
@@ -91,6 +91,7 @@ From the repository root:
 
 ```sh
 npm install
+npm run purefusion:test
 npm run purefusion:epg
 ```
 
@@ -118,7 +119,9 @@ A failed run leaves the previous `public/guide.xml`, `public/guide.xml.gz`, and 
 npm run purefusion:validate
 ```
 
-Validation requires a non-empty well-formed XMLTV document, a `<tv>` root, at least one `<channel>`, at least one `<programme>`, at least 8192 bytes, a channel count no larger than the lineup and at least half of it, and at least as many programmes as channels.
+Validation requires a non-empty well-formed XMLTV document, a `<tv>` root, at least one `<channel>`, at least one `<programme>`, at least 8192 bytes, at least 80 percent of the requested lineup, and at least as many programmes as channels. The scraped guide is checked before aliases are added. After aliases, extra playlist ids are allowed.
+
+Rebuild the lineup with `npm run purefusion:lineup` after downloading `https://iptv-org.github.io/api/channels.json` and `feeds.json` into `temp/data/`. That recovers official ids for FAST channels whose site file has an empty `xmltv_id`. Then run `npm run purefusion:aliases` and `npm run purefusion:channels-doc`.
 
 ## GitHub Action
 

@@ -58,6 +58,8 @@ for (const source of sources) {
 }
 
 const lineup = [...picked.values()].sort((a, b) => a.name.localeCompare(b.name) || a.xmltv_id.localeCompare(b.xmltv_id))
+for (const key of Object.keys(sourceCounts)) delete sourceCounts[key]
+for (const channel of lineup) sourceCounts[channel.site] = (sourceCounts[channel.site] || 0) + 1
 const xml = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<channels>',

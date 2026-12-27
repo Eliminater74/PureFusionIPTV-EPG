@@ -11,17 +11,17 @@ Paste the gzip URL into PureFusionIPTV as an XMLTV source, and into IPTVEditor a
 - Build status: https://eliminater74.github.io/PureFusionIPTV-EPG/status.json
 - Site index: https://eliminater74.github.io/PureFusionIPTV-EPG/
 
-`guide.xml.gz` is the guide. The `github-pages.zip` file on the Actions run is GitHub's internal deploy package, not the guide.
+`guide.xml.gz` is the guide players should use. The plain XML is the same listings and is much larger. The `github-pages.zip` file on the Actions run is GitHub's internal deploy package, not the guide.
 
 The guide refreshes at 06:00 UTC and 18:00 UTC.
 
 ## Configured channels
 
-3535 USA channels. One row is one unique XMLTV id in [`custom/usa.channels.xml`](custom/usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
+3644 USA channels. One row is one unique XMLTV id in [`custom/usa.channels.xml`](custom/usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
 
-Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`custom/usa.aliases.json`](custom/usa.aliases.json). 8325 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`.
+Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`custom/usa.aliases.json`](custom/usa.aliases.json). 7681 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`. Aliases are added only when the playlist id or name agrees with the scraped channel.
 
-Sources: tvtv.us 1512, tvpassport.com 1396, pluto.tv 205, plex.tv 146, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 31, distro.tv 11, tcm.com 1.
+Sources: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
 
 The full channel table is in [`custom/CHANNELS.md`](custom/CHANNELS.md).
 
