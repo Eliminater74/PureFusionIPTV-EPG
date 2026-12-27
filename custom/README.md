@@ -10,6 +10,7 @@ Paste the gzip URL into PureFusionIPTV as an XMLTV source, and into IPTVEditor a
 - Plain XML guide: https://eliminater74.github.io/PureFusionIPTV-EPG/guide.xml
 - Build status: https://eliminater74.github.io/PureFusionIPTV-EPG/status.json
 - Logo catalog: https://eliminater74.github.io/PureFusionIPTV-EPG/logos.json
+- Logo folder for IPTVEditor: https://github.com/Eliminater74/PureFusionIPTV-EPG/tree/master/logos
 - Site index: https://eliminater74.github.io/PureFusionIPTV-EPG/
 
 `guide.xml.gz` is a real gzip XMLTV file. The `github-pages.zip` download on the Actions run is GitHub's internal deploy package. Do not use that file as the guide.
@@ -22,7 +23,7 @@ GitHub Pages for this repo is set to build from GitHub Actions. The workflow ref
 
 Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 7681 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`. An alias is written only when the playlist id or name agrees with the scraped channel. Loose substring matches are rejected.
 
-Channel logos come from the iptv-org database, not from site scraping. After the grab, missing icons are filled from `logos.json`. Local stations such as `ABC (KABC)` use the matching network feed logo, `ABC.us@KABCTV`. Alias channels copy the same icon as the scraped channel they map to. The published `logos.json` is a PureFusion logo catalog keyed by playlist `tvg-id`. Each row is an HTTPS PNG, JPEG, WebP, or GIF, because PureFusionIPTV does not display SVG. Add that catalog in Logo Manager when the playlist logo should be replaced.
+Channel logos come from the iptv-org database, not from site scraping. After the grab, missing icons are filled from `logos.json`. Local stations such as `ABC (KABC)` use the matching network feed logo, `ABC.us@KABCTV`. Alias channels copy the same icon as the scraped channel they map to. The published `logos.json` is a PureFusion logo catalog keyed by playlist `tvg-id`. Each row is an HTTPS PNG, JPEG, WebP, or GIF, because PureFusionIPTV does not display SVG. Add that catalog in Logo Manager when the playlist logo should be replaced. The same logos are saved as image files in [`logos/`](../logos/). Add `https://github.com/Eliminater74/PureFusionIPTV-EPG/tree/master/logos` in IPTVEditor Channel Logo Settings under Custom GitHub Repositories.
 
 Sources in this file: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
 
@@ -134,7 +135,7 @@ Workflow: `.github/workflows/purefusion-usa-epg.yml`
 - Manual run: Actions → PureFusion USA EPG → Run workflow.
 - Optional inputs: `days` (default 7) and `maxConnections` (default 5).
 
-The workflow uses Node.js 22 and `npm ci`, builds only this USA guide, validates it, writes the gzip, `status.json`, and `logos.json`, and deploys `public/` with the official Pages actions. It does not commit the XML into git.
+The workflow uses Node.js 22 and `npm ci`, downloads channel logo files into `logos/`, commits that folder when it changes, builds only this USA guide, validates it, writes the gzip, `status.json`, and `logos.json`, and deploys `public/` with the official Pages actions. It does not commit the XML into git.
 
 The upstream `update` and `format` workflows belong to iptv-org/epg. They need that project's GitHub App, and `update` pushes into iptv-org/api. On this fork those jobs are skipped, and the `update` schedule is turned off. The USA guide only comes from PureFusion USA EPG.
 
