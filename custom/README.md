@@ -21,6 +21,8 @@ GitHub Pages for this repo is set to build from GitHub Actions. The workflow ref
 
 Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 7681 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`. An alias is written only when the playlist id or name agrees with the scraped channel. Loose substring matches are rejected.
 
+Channel logos come from the iptv-org database, not from site scraping. After the grab, missing icons are filled from `logos.json`. Local stations such as `ABC (KABC)` use the matching network feed logo, `ABC.us@KABCTV`. Alias channels copy the same icon as the scraped channel they map to.
+
 Sources in this file: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
 
 The full channel table is in [`CHANNELS.md`](CHANNELS.md).

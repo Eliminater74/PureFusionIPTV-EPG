@@ -23,7 +23,7 @@ Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as alia
 
 Sources: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
 
-The full channel table is in [`custom/CHANNELS.md`](custom/CHANNELS.md).
+The full channel table is in [`custom/CHANNELS.md`](custom/CHANNELS.md). Channel logos come from the iptv-org database and are copied onto playlist alias ids.
 
 ## Upstream EPG tools
 
