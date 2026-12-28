@@ -19,9 +19,11 @@ export function validateGuideFile(guidePath, channelsPath, options = {}) {
   }
 
   const xml = fs.readFileSync(guidePath, 'utf8')
-  const expectedChannels = fs.existsSync(channelsPath) ? readChannelFile(channelsPath).length : undefined
+  const channels = fs.existsSync(channelsPath) ? readChannelFile(channelsPath) : []
+  const expectedChannels = channels.length || undefined
   const result = validateGuideXml(xml, {
     expectedChannels,
+    expectedChannelIds: channels.map(channel => channel.xmltv_id),
     minBytes: numberFromEnv('MIN_GUIDE_BYTES', MIN_GUIDE_BYTES),
     minChannelRatio: numberFromEnv('MIN_CHANNEL_RATIO', MIN_CHANNEL_RATIO),
     allowAliasChannels: Boolean(options.allowAliasChannels)
