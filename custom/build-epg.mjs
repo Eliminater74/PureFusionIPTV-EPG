@@ -20,7 +20,7 @@ const statusPath = path.join(publicDir, 'status.json')
 const logoCatalogPath = path.join(publicDir, 'logos.json')
 
 const days = boundedInteger('DAYS', 7, 1, 14)
-const maxConnections = boundedInteger('MAX_CONNECTIONS', 5, 1, 5)
+const maxConnections = boundedInteger('MAX_CONNECTIONS', 2, 1, 5)
 const startedAt = Date.now()
 
 const channels = readChannelFile(channelsPath)

@@ -12,10 +12,12 @@ dayjs.extend(timezone)
 dayjs.extend(customParseFormat)
 
 const headers = {}
+const resolvedSiteIds = new Map()
 
 module.exports = {
   site: 'tvpassport.com',
   days: 3,
+  delay: 400,
   async url({ channel, date }) {
     return await getSiteUrl(channel, date.format('YYYY-MM-DD'))
   },
@@ -105,10 +107,13 @@ module.exports = {
 }
 
 async function getSiteUrl(channel, date) {
+  const cached = resolvedSiteIds.get(channel.site_id)
+  if (cached) channel.site_id = cached
+
   const f = () =>
     `https://www.tvpassport.com/tv-listings/stations/${channel.site_id}/${date}`
   let url = f()
-  const res = await axios.head(url, { headers })
+  const res = await headWithRetry(url)
     .then(res => saveCookies(res))
     .then(res => res?.request?.res?.responseUrl)
     .catch(console.error)
@@ -117,7 +122,28 @@ async function getSiteUrl(channel, date) {
     url = f()
   }
 
+  resolvedSiteIds.set(channel.site_id, channel.site_id)
   return url
+}
+
+async function headWithRetry(url) {
+  let lastError
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      return await axios.head(url, { headers })
+    } catch (error) {
+      lastError = error
+      const status = error?.response?.status
+      if (status !== 429 && status !== 503) throw error
+      await wait(1000 * attempt)
+    }
+  }
+  throw lastError
+}
+
+function wait(ms) {
+  if (process.env.NODE_ENV === 'test') return Promise.resolve()
+  return new Promise(resolve => setTimeout(resolve, ms))
 }
 
 function getSiteId(url) {

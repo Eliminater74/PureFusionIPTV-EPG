@@ -270,22 +270,33 @@ async function main() {
 
       channels.add(channel)
 
-      const channelPrograms = await grabber.grab(
-        channel,
-        date,
-        config,
-        (context: epgGrabber.Types.GrabCallbackContext, error: Error | null) => {
-          logger.info(
-            `  [${i}/${total}] ${context.channel.site} (${context.channel.lang}) - ${context.channel.xmltv_id
-            } - ${context.date.format('MMM D, YYYY')} (${context.programs.length} programs)`
-          )
-          if (i < total) i++
+      let channelPrograms: epgGrabber.Program[] = []
+      for (let attempt = 1; attempt <= 4; attempt++) {
+        let grabError: Error | null = null
+        channelPrograms = await grabber.grab(
+          channel,
+          date,
+          config,
+          (context: epgGrabber.Types.GrabCallbackContext, error: Error | null) => {
+            grabError = error
+            if (attempt === 1 || !error || attempt === 4) {
+              logger.info(
+                `  [${i}/${total}] ${context.channel.site} (${context.channel.lang}) - ${context.channel.xmltv_id
+                } - ${context.date.format('MMM D, YYYY')} (${context.programs.length} programs)`
+              )
+              if (i < total) i++
+            }
 
-          if (error) {
-            logger.info(`    ERR: ${error.message}`)
+            if (error) {
+              logger.info(`    ERR: ${error.message}`)
+            }
           }
-        }
-      )
+        )
+
+        if (!grabError || !isRetryableGrabError(grabError) || attempt === 4) break
+        logger.info(`    retry ${attempt} after ${grabError.message}`)
+        await sleep(1500 * attempt)
+      }
 
       const _programs = new Collection<epgGrabber.Program>(channelPrograms).map<Program>(
         program => new Program(program.toObject())
@@ -339,6 +350,14 @@ async function main() {
 }
 
 main()
+
+function isRetryableGrabError(error: Error): boolean {
+  return /status code 429|status code 503|Too Many Requests/i.test(error.message)
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise(resolve => setTimeout(resolve, ms))
+}
 
 function getLogoForChannel(channel: Channel): string | null {
   const feedData = data.feedsKeyByStreamId.get(channel.xmltv_id)
