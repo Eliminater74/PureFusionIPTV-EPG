@@ -3,6 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseChannels } from './channels-file.mjs'
 import { compact, isUsaXmltvId } from './match-channels.mjs'
+import { isDeadSite, recoverPassportIds } from './remap-sources.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const outputPath = path.join(root, 'custom', 'usa.channels.xml')
@@ -13,12 +14,10 @@ const sources = [
   { file: 'sites/tvpassport.com/tvpassport.com.channels.xml' },
   { file: 'sites/tvguide.com/tvguide.com.channels.xml' },
   { file: 'sites/zap2it.com/zap2it.com.channels.xml' },
-  { file: 'sites/tvtv.us/tvtv.us.channels.xml' },
   { file: 'sites/ontvtonight.com/ontvtonight.com_us.channels.xml' },
   { file: 'sites/pluto.tv/pluto.tv_us.channels.xml', recoverIds: true },
   { file: 'sites/plex.tv/plex.tv_us.channels.xml', recoverIds: true },
   { file: 'sites/xumo.tv/xumo.tv.channels.xml', recoverIds: true },
-  { file: 'sites/distro.tv/distro.tv.channels.xml', recoverIds: true },
   { file: 'sites/i.mjh.nz/i.mjh.nz_samsung.channels.xml', siteIdPrefix: 'SamsungTVPlus/us#' },
   { file: 'sites/i.mjh.nz/i.mjh.nz_pbs.channels.xml' },
   { file: 'sites/i.mjh.nz/i.mjh.nz_metv.channels.xml' },
@@ -26,17 +25,27 @@ const sources = [
 ]
 
 const official = loadOfficialIndex()
+const previousLineup = fs.existsSync(outputPath) ? parseChannels(fs.readFileSync(outputPath, 'utf8')) : []
 const picked = new Map()
 const sourceCounts = {}
 let recovered = 0
 
+for (const channel of previousLineup) {
+  if (!channel.xmltv_id || isDeadSite(channel.site)) continue
+  picked.set(channel.xmltv_id, channel)
+}
+
 for (const source of sources) {
   const filepath = path.join(root, source.file)
   if (!fs.existsSync(filepath)) continue
-  const channels = parseChannels(fs.readFileSync(filepath, 'utf8'))
+  let channels = parseChannels(fs.readFileSync(filepath, 'utf8'))
+  if (source.file.includes('tvpassport.com')) {
+    channels = recoverPassportIds(channels, previousLineup)
+  }
 
   for (const channel of channels) {
     if (!channel.site || !channel.site_id || !channel.name) continue
+    if (isDeadSite(channel.site)) continue
     if (source.siteIdPrefix && !channel.site_id.startsWith(source.siteIdPrefix)) continue
 
     let xmltvId = channel.xmltv_id
@@ -49,7 +58,9 @@ for (const source of sources) {
     const next = { ...channel, xmltv_id: xmltvId, lang: channel.lang || 'en' }
     if (picked.has(xmltvId)) {
       const current = picked.get(xmltvId)
-      if (rank(next) > rank(current)) picked.set(xmltvId, next)
+      if (sourceRank(next) > sourceRank(current) || (sourceRank(next) === sourceRank(current) && rank(next) > rank(current))) {
+        picked.set(xmltvId, next)
+      }
       continue
     }
     picked.set(xmltvId, next)
@@ -126,6 +137,14 @@ function uniqueChannel(hits) {
 function pickFeed(feeds) {
   if (!feeds.length) return null
   return [...feeds].sort((a, b) => Number(b.is_main) - Number(a.is_main) || String(a.id).localeCompare(String(b.id)))[0]
+}
+
+function sourceRank(channel) {
+  if (channel.site === 'tvpassport.com') return 5
+  if (channel.site === 'tvguide.com') return 4
+  if (channel.site === 'zap2it.com' || channel.site === 'ontvtonight.com') return 3
+  if (isDeadSite(channel.site)) return 0
+  return 2
 }
 
 function rank(channel) {

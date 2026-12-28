@@ -21,7 +21,7 @@ const rows = lineup
 const markdown = [
   '# Configured USA channels',
   '',
-  `${lineup.length} USA channels. One row is one unique XMLTV id in [\`usa.channels.xml\`](usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.`,
+  `${lineup.length} USA channels. One row is one unique XMLTV id in [\`usa.channels.xml\`](usa.channels.xml). TVPassport is used first. TVGuide, OnTVTonight, Pluto TV, Plex, Xumo, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.`,
   '',
   `Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [\`usa.aliases.json\`](usa.aliases.json). ${aliases.length} aliases copy a scraped channel onto the playlist \`tvg-id\`, such as \`History.us\` for \`History.us@East\`.`,
   '',
