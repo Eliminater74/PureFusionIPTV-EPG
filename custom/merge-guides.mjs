@@ -1,4 +1,22 @@
+import fs from 'node:fs'
+
 export function mergeGuideXml(parts) {
+  const chunks = collectMergedChunks(parts)
+  return chunks.join('\n')
+}
+
+export function mergeGuideFiles(inputPaths, outputPath) {
+  const parts = inputPaths.map(filepath => fs.readFileSync(filepath, 'utf8'))
+  const chunks = collectMergedChunks(parts)
+  const fd = fs.openSync(outputPath, 'w')
+  try {
+    for (const chunk of chunks) fs.writeSync(fd, `${chunk}\n`)
+  } finally {
+    fs.closeSync(fd)
+  }
+}
+
+function collectMergedChunks(parts) {
   const chunks = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv>']
   let channelCount = 0
 
@@ -15,7 +33,7 @@ export function mergeGuideXml(parts) {
   }
 
   chunks.push('</tv>', '')
-  return chunks.join('\n')
+  return chunks
 }
 
 function appendTags(xml, tag, chunks) {

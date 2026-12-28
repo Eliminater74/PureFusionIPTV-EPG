@@ -73,6 +73,31 @@ export function countIcons(xml) {
   return count
 }
 
+export function countIconsInBuffer(buffer) {
+  try {
+    return countIcons(buffer.toString('utf8'))
+  } catch (error) {
+    if (!(error instanceof Error) || !/Invalid string length|Cannot create a string longer/i.test(error.message)) {
+      throw error
+    }
+  }
+
+  const open = Buffer.from('<channel ')
+  const close = Buffer.from('</channel>')
+  const icon = Buffer.from('<icon ')
+  let count = 0
+  let pos = 0
+  while (pos < buffer.length) {
+    const start = buffer.indexOf(open, pos)
+    if (start < 0) break
+    const end = buffer.indexOf(close, start)
+    if (end < 0) break
+    if (buffer.subarray(start, end).includes(icon)) count += 1
+    pos = end + close.length
+  }
+  return count
+}
+
 export function isAppLogoUrl(url) {
   try {
     const parsed = new URL(String(url || ''))

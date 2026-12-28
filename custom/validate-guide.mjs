@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { readChannelFile } from './channels-file.mjs'
-import { MIN_CHANNEL_RATIO, MIN_GUIDE_BYTES, validateGuideXml } from './guide-xml.mjs'
+import { MIN_CHANNEL_RATIO, MIN_GUIDE_BYTES, validateGuideBuffer } from './guide-xml.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -18,10 +18,10 @@ export function validateGuideFile(guidePath, channelsPath, options = {}) {
     }
   }
 
-  const xml = fs.readFileSync(guidePath, 'utf8')
+  const xml = fs.readFileSync(guidePath)
   const channels = fs.existsSync(channelsPath) ? readChannelFile(channelsPath) : []
   const expectedChannels = channels.length || undefined
-  const result = validateGuideXml(xml, {
+  const result = validateGuideBuffer(xml, {
     expectedChannels,
     expectedChannelIds: channels.map(channel => channel.xmltv_id),
     minBytes: numberFromEnv('MIN_GUIDE_BYTES', MIN_GUIDE_BYTES),

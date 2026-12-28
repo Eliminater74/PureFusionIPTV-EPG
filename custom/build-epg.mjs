@@ -4,10 +4,10 @@ import zlib from 'node:zlib'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { assertChannelList, readChannelFile, writeChannelFile } from './channels-file.mjs'
-import { applyAliases, assertAliases, readAliases } from './apply-aliases.mjs'
-import { applyLogos, countIcons, loadLogoIndex } from './logos.mjs'
+import { applyAliasesToFile, assertAliases, readAliases } from './apply-aliases.mjs'
+import { applyLogos, countIconsInBuffer, loadLogoIndex } from './logos.mjs'
 import { buildLogoCatalog } from './write-logo-catalog.mjs'
-import { mergeGuideXml } from './merge-guides.mjs'
+import { mergeGuideFiles } from './merge-guides.mjs'
 import { reportValidation, validateGuideFile } from './validate-guide.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -60,15 +60,15 @@ writeChannelFile(fastChannelsPath, fastChannels)
 const grabbed = []
 if (fastChannels.length) {
   grabChannels(fastChannelsPath, fastGuidePath, maxConnections)
-  grabbed.push(fs.readFileSync(fastGuidePath, 'utf8'))
+  grabbed.push(fastGuidePath)
 }
 if (passportChannels.length) {
   console.log(`grabbing ${passportChannels.length} TVPassport channels one request at a time`)
   grabChannels(passportChannelsPath, passportGuidePath, 1)
-  grabbed.push(fs.readFileSync(passportGuidePath, 'utf8'))
+  grabbed.push(passportGuidePath)
 }
 
-fs.writeFileSync(tempGuidePath, mergeGuideXml(grabbed))
+mergeGuideFiles(grabbed, tempGuidePath)
 
 const scraped = validateGuideFile(tempGuidePath, channelsPath, { allowAliasChannels: false })
 reportValidation(scraped)
@@ -93,10 +93,13 @@ if (logos.filled) {
   console.log(`added ${logos.filled} channel logos from the iptv-org database`)
 }
 
-const aliased = applyAliases(fs.readFileSync(tempGuidePath, 'utf8'), aliases)
+const aliasedPath = `${tempGuidePath}.aliased`
+const aliased = applyAliasesToFile(tempGuidePath, aliasedPath, aliases)
 if (aliased.addedChannels) {
-  fs.writeFileSync(tempGuidePath, aliased.xml)
+  fs.renameSync(aliasedPath, tempGuidePath)
   console.log(`added ${aliased.addedChannels} playlist alias channels and ${aliased.addedProgrammes} programmes`)
+} else {
+  fs.rmSync(aliasedPath, { force: true })
 }
 
 const result = validateGuideFile(tempGuidePath, channelsPath, { allowAliasChannels: true })
@@ -108,7 +111,7 @@ if (!result.ok) {
 
 const xml = fs.readFileSync(tempGuidePath)
 const gzip = zlib.gzipSync(xml, { level: 9 })
-const logoCount = countIcons(xml.toString('utf8'))
+const logoCount = countIconsInBuffer(xml)
 const sites = [...new Set(channels.map(channel => channel.site))].sort()
 const status = {
   generatedAt: new Date().toISOString(),

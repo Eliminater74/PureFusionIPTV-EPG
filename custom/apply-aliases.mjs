@@ -1,7 +1,46 @@
 import fs from 'node:fs'
 
 export function applyAliases(xml, aliases) {
-  if (!aliases.length) return { xml, addedChannels: 0, addedProgrammes: 0 }
+  const collected = collectAliasBlocks(xml, aliases)
+  if (!collected.addedChannels) return { xml, addedChannels: 0, addedProgrammes: 0 }
+
+  const parts = [xml.replace(/<\/tv>\s*$/i, '')]
+  for (const block of collected.channelBlocks) parts.push(block)
+  for (const block of collected.programmeBlocks) parts.push(block)
+  parts.push('</tv>', '')
+  return {
+    xml: parts.join('\n'),
+    addedChannels: collected.addedChannels,
+    addedProgrammes: collected.addedProgrammes
+  }
+}
+
+export function applyAliasesToFile(inputPath, outputPath, aliases) {
+  const xml = fs.readFileSync(inputPath, 'utf8')
+  const collected = collectAliasBlocks(xml, aliases)
+  const close = xml.search(/<\/tv>\s*$/i)
+  const fd = fs.openSync(outputPath, 'w')
+
+  try {
+    fs.writeSync(fd, close < 0 ? xml : xml.slice(0, close))
+    if (collected.addedChannels) {
+      for (const block of collected.channelBlocks) fs.writeSync(fd, `${block}\n`)
+      for (const block of collected.programmeBlocks) fs.writeSync(fd, `${block}\n`)
+    }
+    fs.writeSync(fd, '</tv>\n')
+  } finally {
+    fs.closeSync(fd)
+  }
+
+  return {
+    addedChannels: collected.addedChannels,
+    addedProgrammes: collected.addedProgrammes
+  }
+}
+
+function collectAliasBlocks(xml, aliases) {
+  const empty = { channelBlocks: [], programmeBlocks: [], addedChannels: 0, addedProgrammes: 0 }
+  if (!aliases.length) return empty
 
   const existingIds = new Set()
   const iconsByChannel = new Map()
@@ -54,11 +93,7 @@ export function applyAliases(xml, aliases) {
     addedChannels += 1
   }
 
-  if (!addedChannels) return { xml, addedChannels: 0, addedProgrammes: 0 }
-
-  const insertion = `${channelBlocks.join('\n')}\n${programmeBlocks.join('\n')}\n`
-  const next = xml.replace(/<\/tv>\s*$/i, `${insertion}</tv>\n`)
-  return { xml: next, addedChannels, addedProgrammes }
+  return { channelBlocks, programmeBlocks, addedChannels, addedProgrammes }
 }
 
 export function readAliases(filepath) {
