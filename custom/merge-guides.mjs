@@ -1,23 +1,33 @@
 export function mergeGuideXml(parts) {
-  const channels = []
-  const programmes = []
+  const chunks = ['<?xml version="1.0" encoding="UTF-8"?>', '<tv>']
+  let channelCount = 0
 
   for (const xml of parts) {
-    if (!xml || !xml.trim()) continue
-    channels.push(...(xml.match(/<channel\b[\s\S]*?<\/channel>/g) || []))
-    programmes.push(...(xml.match(/<programme\b[\s\S]*?<\/programme>/g) || []))
+    channelCount += appendTags(xml, 'channel', chunks)
   }
 
-  if (!channels.length) {
+  if (!channelCount) {
     throw new Error('merged guide has no channels')
   }
 
-  return [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<tv>',
-    ...channels,
-    ...programmes,
-    '</tv>',
-    ''
-  ].join('\n')
+  for (const xml of parts) {
+    appendTags(xml, 'programme', chunks)
+  }
+
+  chunks.push('</tv>', '')
+  return chunks.join('\n')
+}
+
+function appendTags(xml, tag, chunks) {
+  if (!xml || !xml.trim()) return 0
+
+  const pattern = new RegExp(`<${tag}\\b[\\s\\S]*?<\\/${tag}>`, 'g')
+  let count = 0
+  let match = pattern.exec(xml)
+  while (match) {
+    chunks.push(match[0])
+    count++
+    match = pattern.exec(xml)
+  }
+  return count
 }

@@ -20,6 +20,14 @@ assert.match(merged, /channel id="Pluto.us"/)
 assert.match(merged, /channel id="CNN.us@SD"/)
 assert.equal((merged.match(/<programme /g) || []).length, 2)
 
+const manyProgrammes = Array.from({ length: 200000 }, (_, index) => (
+  `<programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="CNN.us@SD"><title>Show ${index}</title></programme>`
+)).join('\n')
+const large = mergeGuideXml([
+  `<tv><channel id="CNN.us@SD"><display-name>CNN</display-name></channel>\n${manyProgrammes}\n</tv>`
+])
+assert.equal((large.match(/<programme /g) || []).length, 200000)
+
 const filepath = path.join(os.tmpdir(), 'purefusion-channel-write.xml')
 writeChannelFile(filepath, [
   {
