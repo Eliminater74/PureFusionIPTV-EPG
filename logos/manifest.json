@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:07:43.330Z",
+  "generatedAt": "2026-12-28T12:45:10.212Z",
   "count": 2634,
   "files": [
     {
@@ -11226,30 +11226,30 @@
     {
       "id": "nicktoons.us",
       "name": "Nicktoons HD - East",
-      "file": "nicktoons-hd-east--nicktoons-us.png",
-      "url": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png",
-      "sha256": "61a2d0f83ddea4fd70c6512068c0026c6d5fb58a2e08a83b295c219d2d002929"
+      "file": "nicktoons-hd-east--nicktoons-us.webp",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png",
+      "sha256": "6696d4427c87926a1395585141cb193e2fac80cddf2a6046adb589454c70fb8c"
     },
     {
       "id": "Nicktoons.us@East",
       "name": "Nicktoons HD - East",
-      "file": "nicktoons-hd-east--nicktoons-us-east.png",
-      "url": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png",
-      "sha256": "61a2d0f83ddea4fd70c6512068c0026c6d5fb58a2e08a83b295c219d2d002929"
+      "file": "nicktoons-hd-east--nicktoons-us-east.webp",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png",
+      "sha256": "6696d4427c87926a1395585141cb193e2fac80cddf2a6046adb589454c70fb8c"
     },
     {
       "id": "Nicktoons.us@West",
       "name": "Nicktoons HD - West",
-      "file": "nicktoons-hd-west--nicktoons-us-west.png",
-      "url": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png",
-      "sha256": "61a2d0f83ddea4fd70c6512068c0026c6d5fb58a2e08a83b295c219d2d002929"
+      "file": "nicktoons-hd-west--nicktoons-us-west.webp",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png",
+      "sha256": "6696d4427c87926a1395585141cb193e2fac80cddf2a6046adb589454c70fb8c"
     },
     {
       "id": "nicktoonspacific.us",
       "name": "US | Nicktoons (West)",
-      "file": "us-nicktoons-west--nicktoonspacific-us.png",
-      "url": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png",
-      "sha256": "61a2d0f83ddea4fd70c6512068c0026c6d5fb58a2e08a83b295c219d2d002929"
+      "file": "us-nicktoons-west--nicktoonspacific-us.webp",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png",
+      "sha256": "6696d4427c87926a1395585141cb193e2fac80cddf2a6046adb589454c70fb8c"
     },
     {
       "id": "ninjakidztv.us",
@@ -15552,9 +15552,9 @@
     {
       "id": "tvg-id-channel141",
       "name": "NICK TOONS",
-      "file": "nick-toons--tvg-id-channel141.png",
-      "url": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png",
-      "sha256": "61a2d0f83ddea4fd70c6512068c0026c6d5fb58a2e08a83b295c219d2d002929"
+      "file": "nick-toons--tvg-id-channel141.webp",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png",
+      "sha256": "6696d4427c87926a1395585141cb193e2fac80cddf2a6046adb589454c70fb8c"
     },
     {
       "id": "tvg-id-channel334",
