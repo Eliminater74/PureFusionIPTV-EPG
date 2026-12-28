@@ -51,7 +51,7 @@ Playlist `tvg-id` values that differ from the iptv-org id, such as `History.us`,
 
 Source order when you add a channel:
 
-1. `tvpassport.com` for USA coverage. Its scraper waits between requests and retries a rate-limit response.
+1. `tvpassport.com` for USA coverage. Its scraper requests the listing page directly, waits briefly between requests, and retries a rate-limit response.
 2. `tvguide.com` when TVPassport has no listing. Its scraper config requests 2 days.
 3. `zap2it.com` only when the other two do not have the channel. Many Zap2it rows have an empty `xmltv_id`. Set an official id before copying one.
 4. `ontvtonight.com` from `ontvtonight.com_us.channels.xml` only. Skip Canada rows and empty ids.
@@ -132,7 +132,7 @@ Workflow: `.github/workflows/purefusion-usa-epg.yml`
 
 - Schedule: 06:00 UTC and 18:00 UTC.
 - Manual run: Actions → PureFusion USA EPG → Run workflow.
-- Optional inputs: `days` (default 7) and `maxConnections` (default 5).
+- Optional inputs: `days` (default 7) and `maxConnections` (default 4).
 
 The workflow uses Node.js 22 and `npm ci`, downloads channel logo files into `logos/`, commits that folder when it changes, builds only this USA guide, validates it, writes the gzip, `status.json`, and `logos.json`, and deploys `public/` with the official Pages actions. It does not commit the XML into git.
 
