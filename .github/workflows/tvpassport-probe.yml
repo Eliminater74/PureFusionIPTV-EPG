@@ -1,0 +1,32 @@
+name: TVPassport probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Request TVPassport slowly from this runner
+        run: |
+          url="https://www.tvpassport.com/tv-listings/stations/cnn-hd/4724/$(date -u +%F)"
+          ua="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          ok=0
+          for i in $(seq 1 20); do
+            code=$(curl -sS -o /tmp/tvpassport.html -w "%{http_code}" \
+              -A "$ua" \
+              -H "Accept: text/html,application/xhtml+xml" \
+              -H "Referer: https://www.tvpassport.com/tv-listings" \
+              "$url")
+            echo "$i $code"
+            if [ "$code" = "200" ] && grep -q "list-group-item" /tmp/tvpassport.html; then
+              ok=$((ok + 1))
+            fi
+            sleep 0.3
+          done
+          echo "successful listing pages: $ok/20"
+          test "$ok" -eq 20

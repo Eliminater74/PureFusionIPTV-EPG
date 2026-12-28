@@ -3,16 +3,21 @@ import path from 'node:path'
 import zlib from 'node:zlib'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
-import { assertChannelList, readChannelFile } from './channels-file.mjs'
+import { assertChannelList, readChannelFile, writeChannelFile } from './channels-file.mjs'
 import { applyAliases, assertAliases, readAliases } from './apply-aliases.mjs'
 import { applyLogos, countIcons, loadLogoIndex } from './logos.mjs'
 import { buildLogoCatalog } from './write-logo-catalog.mjs'
+import { mergeGuideXml } from './merge-guides.mjs'
 import { reportValidation, validateGuideFile } from './validate-guide.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const channelsPath = path.join(root, 'custom', 'usa.channels.xml')
 const aliasesPath = path.join(root, 'custom', 'usa.aliases.json')
 const tempGuidePath = path.join(root, 'temp', 'purefusion-guide.xml')
+const passportChannelsPath = path.join(root, 'temp', 'usa.passport.channels.xml')
+const fastChannelsPath = path.join(root, 'temp', 'usa.fast.channels.xml')
+const passportGuidePath = path.join(root, 'temp', 'purefusion-passport.xml')
+const fastGuidePath = path.join(root, 'temp', 'purefusion-fast.xml')
 const publicDir = path.join(root, 'public')
 const guidePath = path.join(publicDir, 'guide.xml')
 const gzipPath = path.join(publicDir, 'guide.xml.gz')
@@ -47,27 +52,23 @@ const grabCommand = npmExecPath
   ? [process.execPath, npmExecPath, 'run', 'grab', '---']
   : [process.platform === 'win32' ? 'npm.cmd' : 'npm', 'run', 'grab', '---']
 
-const grab = spawnSync(
-  grabCommand[0],
-  [
-    ...grabCommand.slice(1),
-    `--channels=${path.relative(root, channelsPath).replace(/\\/g, '/')}`,
-    `--output=${path.relative(root, tempGuidePath).replace(/\\/g, '/')}`,
-    `--days=${days}`,
-    `--maxConnections=${maxConnections}`
-  ],
-  {
-    cwd: root,
-    stdio: 'inherit',
-    env: process.env,
-    shell: process.platform === 'win32' && !npmExecPath
-  }
-)
+const passportChannels = channels.filter(channel => channel.site === 'tvpassport.com')
+const fastChannels = channels.filter(channel => channel.site !== 'tvpassport.com')
+writeChannelFile(passportChannelsPath, passportChannels)
+writeChannelFile(fastChannelsPath, fastChannels)
 
-if (grab.status !== 0) {
-  console.error('guide generation failed, so the published files were left unchanged')
-  process.exit(grab.status || 1)
+const grabbed = []
+if (fastChannels.length) {
+  grabChannels(fastChannelsPath, fastGuidePath, maxConnections)
+  grabbed.push(fs.readFileSync(fastGuidePath, 'utf8'))
 }
+if (passportChannels.length) {
+  console.log(`grabbing ${passportChannels.length} TVPassport channels one request at a time`)
+  grabChannels(passportChannelsPath, passportGuidePath, 1)
+  grabbed.push(fs.readFileSync(passportGuidePath, 'utf8'))
+}
+
+fs.writeFileSync(tempGuidePath, mergeGuideXml(grabbed))
 
 const scraped = validateGuideFile(tempGuidePath, channelsPath, { allowAliasChannels: false })
 reportValidation(scraped)
@@ -141,6 +142,31 @@ console.log(`published ${path.relative(root, guidePath)}`)
 console.log(`published ${path.relative(root, gzipPath)}`)
 console.log(`published ${path.relative(root, statusPath)}`)
 console.log(`published ${path.relative(root, logoCatalogPath)} (${logoCatalog.length} logos)`)
+
+function grabChannels(channelFile, outputFile, connections) {
+  fs.rmSync(outputFile, { force: true })
+  const grab = spawnSync(
+    grabCommand[0],
+    [
+      ...grabCommand.slice(1),
+      `--channels=${path.relative(root, channelFile).replace(/\\/g, '/')}`,
+      `--output=${path.relative(root, outputFile).replace(/\\/g, '/')}`,
+      `--days=${days}`,
+      `--maxConnections=${connections}`
+    ],
+    {
+      cwd: root,
+      stdio: 'inherit',
+      env: process.env,
+      shell: process.platform === 'win32' && !npmExecPath
+    }
+  )
+
+  if (grab.status !== 0) {
+    console.error('guide generation failed, so the published files were left unchanged')
+    process.exit(grab.status || 1)
+  }
+}
 
 function boundedInteger(name, fallback, min, max) {
   const raw = process.env[name]

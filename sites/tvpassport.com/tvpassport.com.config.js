@@ -11,12 +11,18 @@ dayjs.extend(utc)
 dayjs.extend(timezone)
 dayjs.extend(customParseFormat)
 
-const headers = {}
+const headers = {
+  Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+  'Accept-Language': 'en-US,en;q=0.9',
+  Referer: 'https://www.tvpassport.com/tv-listings',
+  'User-Agent':
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+}
 
 module.exports = {
   site: 'tvpassport.com',
   days: 3,
-  delay: 100,
+  delay: 250,
   async url({ channel, date }) {
     return await getSiteUrl(channel, date.format('YYYY-MM-DD'))
   },

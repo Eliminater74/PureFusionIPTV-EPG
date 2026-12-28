@@ -22,7 +22,7 @@
     "purefusion:aliases": "node custom/map-playlist-aliases.mjs",
     "purefusion:logos": "node custom/write-logo-catalog.mjs",
     "purefusion:logo-files": "node custom/download-logos.mjs",
-    "purefusion:test": "node custom/match-channels.test.mjs && node custom/logos.test.mjs && node custom/download-logos.test.mjs && node custom/remap-sources.test.mjs && node custom/guide-xml.test.mjs",
+    "purefusion:test": "node custom/match-channels.test.mjs && node custom/logos.test.mjs && node custom/download-logos.test.mjs && node custom/remap-sources.test.mjs && node custom/guide-xml.test.mjs && node custom/merge-guides.test.mjs",
     "purefusion:epg": "node custom/build-epg.mjs",
     "purefusion:validate": "node custom/validate-guide.mjs",
     "lint": "npx eslint \"{scripts,tests,sites}/**/*.{ts,mts,js}\"",

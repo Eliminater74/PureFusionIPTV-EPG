@@ -9,6 +9,25 @@ export function readChannelFile(filepath) {
   return parseChannels(xml)
 }
 
+export function writeChannelFile(filepath, channels) {
+  const rows = channels.map(channel => {
+    const attrs = [
+      ['site', channel.site],
+      ['site_id', channel.site_id],
+      ['lang', channel.lang],
+      ['xmltv_id', channel.xmltv_id]
+    ]
+      .map(([key, value]) => `${key}="${escapeXml(value)}"`)
+      .join(' ')
+    return `  <channel ${attrs}>${escapeXml(channel.name)}</channel>`
+  })
+
+  fs.writeFileSync(
+    filepath,
+    ['<?xml version="1.0" encoding="UTF-8"?>', '<channels>', ...rows, '</channels>', ''].join('\n')
+  )
+}
+
 export function parseChannels(xml) {
   const channels = []
 
@@ -80,4 +99,12 @@ function decodeXml(value) {
     .replace(/&gt;/g, '>')
     .replace(/&lt;/g, '<')
     .replace(/&amp;/g, '&')
+}
+
+function escapeXml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
 }

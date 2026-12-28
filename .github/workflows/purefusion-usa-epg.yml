@@ -46,6 +46,17 @@ jobs:
       - name: Test channel matching
         run: npm run purefusion:test
 
+      - name: Check TVPassport from this runner
+        run: |
+          code=$(curl -sS -o /tmp/tvpassport.html -w "%{http_code}" \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" \
+            -H "Accept: text/html,application/xhtml+xml" \
+            -H "Referer: https://www.tvpassport.com/tv-listings" \
+            "https://www.tvpassport.com/tv-listings/stations/cnn-hd/4724/$(date -u +%F)")
+          echo "TVPassport status $code"
+          test "$code" = "200"
+          grep -q "list-group-item" /tmp/tvpassport.html
+
       - name: Download channel logo files
         run: npm run purefusion:logo-files
 

@@ -251,6 +251,7 @@ async function main() {
 
   let i = 1
   const total = queue.count()
+  let resumeAt = 0
 
   logger.info('run:')
   const timer = new Timer()
@@ -271,22 +272,18 @@ async function main() {
       channels.add(channel)
 
       let channelPrograms: epgGrabber.Program[] = []
+      let grabError: Error | null = null
+      let programsFound = 0
       for (let attempt = 1; attempt <= 4; attempt++) {
-        let grabError: Error | null = null
+        await waitUntil(resumeAt)
+        grabError = null
         channelPrograms = await grabber.grab(
           channel,
           date,
           config,
           (context: epgGrabber.Types.GrabCallbackContext, error: Error | null) => {
             grabError = error
-            if (attempt === 1 || !error || attempt === 4) {
-              logger.info(
-                `  [${i}/${total}] ${context.channel.site} (${context.channel.lang}) - ${context.channel.xmltv_id
-                } - ${context.date.format('MMM D, YYYY')} (${context.programs.length} programs)`
-              )
-              if (i < total) i++
-            }
-
+            programsFound = context.programs.length
             if (error) {
               logger.info(`    ERR: ${error.message}`)
             }
@@ -294,9 +291,17 @@ async function main() {
         )
 
         if (!grabError || !isRetryableGrabError(grabError) || attempt === 4) break
-        logger.info(`    retry ${attempt} after ${grabError.message}`)
-        await sleep(1500 * attempt)
+        const pauseMs = 20000 * attempt
+        resumeAt = Math.max(resumeAt, Date.now() + pauseMs)
+        logger.info(`    pause ${pauseMs}ms after ${grabError.message}`)
       }
+
+      logger.info(
+        `  [${i}/${total}] ${channel.site} (${channel.lang}) - ${channel.xmltv_id} - ${date.format(
+          'MMM D, YYYY'
+        )} (${programsFound} programs)`
+      )
+      if (i < total) i++
 
       const _programs = new Collection<epgGrabber.Program>(channelPrograms).map<Program>(
         program => new Program(program.toObject())
@@ -357,6 +362,11 @@ function isRetryableGrabError(error: Error): boolean {
 
 function sleep(ms: number): Promise<void> {
   return new Promise(resolve => setTimeout(resolve, ms))
+}
+
+async function waitUntil(timestamp: number): Promise<void> {
+  const waitMs = timestamp - Date.now()
+  if (waitMs > 0) await sleep(waitMs)
 }
 
 function getLogoForChannel(channel: Channel): string | null {
