@@ -51,7 +51,7 @@ Playlist `tvg-id` values that differ from the iptv-org id, such as `History.us`,
 
 Source order when you add a channel:
 
-1. `tvpassport.com` for USA coverage. Its scraper requests the listing page directly, waits briefly between requests, and retries a rate-limit response.
+1. `tvpassport.com` for USA coverage. Its scraper requests the listing page directly, one request at a time, with a short wait between requests. A rate-limit response pauses the rest of the TVPassport queue before retrying.
 2. `tvguide.com` when TVPassport has no listing. Its scraper config requests 2 days.
 3. `zap2it.com` only when the other two do not have the channel. Many Zap2it rows have an empty `xmltv_id`. Set an official id before copying one.
 4. `ontvtonight.com` from `ontvtonight.com_us.channels.xml` only. Skip Canada rows and empty ids.
@@ -98,9 +98,9 @@ npm run purefusion:test
 npm run purefusion:epg
 ```
 
-Defaults are `DAYS=7` and `MAX_CONNECTIONS=5`. The build requests that many days and keeps only programmes the source returns. TVPassport's own scraper config is 3 days, TVGuide and Zap2it are 2. A CNN page check still showed listing markup six days ahead. Other channels may not. Nothing is invented to fill a gap.
+Defaults are `DAYS=7` and `MAX_CONNECTIONS=4`. The build requests that many days and keeps only programmes the source returns. TVPassport's own scraper config is 3 days, TVGuide and Zap2it are 2. A CNN page check still showed listing markup six days ahead. Other channels may not. Nothing is invented to fill a gap.
 
-`DAYS` must be 1-14. `MAX_CONNECTIONS` must be 1-5.
+`DAYS` must be 1-14. `MAX_CONNECTIONS` must be 1-5. `MAX_CONNECTIONS` applies to Pluto, Plex, and the other non-TVPassport sources. TVPassport is always grabbed one request at a time.
 
 PowerShell:
 
@@ -134,7 +134,7 @@ Workflow: `.github/workflows/purefusion-usa-epg.yml`
 - Manual run: Actions → PureFusion USA EPG → Run workflow.
 - Optional inputs: `days` (default 7) and `maxConnections` (default 4).
 
-The workflow uses Node.js 22 and `npm ci`, downloads channel logo files into `logos/`, commits that folder when it changes, builds only this USA guide, validates it, writes the gzip, `status.json`, and `logos.json`, and deploys `public/` with the official Pages actions. It does not commit the XML into git.
+The workflow uses Node.js 22 and `npm ci`, downloads channel logo files into `logos/`, commits that folder when it changes, checks that the runner can load a TVPassport listing page, builds only this USA guide, validates it, writes the gzip, `status.json`, and `logos.json`, and deploys `public/` with the official Pages actions. It does not commit the XML into git. A separate TVPassport probe workflow can request 20 listing pages from a GitHub runner before a full rebuild.
 
 The upstream `update` and `format` workflows belong to iptv-org/epg. They need that project's GitHub App, and `update` pushes into iptv-org/api. On this fork those jobs are skipped, and the `update` schedule is turned off. The USA guide only comes from PureFusion USA EPG.
 
