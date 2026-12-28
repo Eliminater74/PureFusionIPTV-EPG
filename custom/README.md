@@ -19,13 +19,13 @@ GitHub Pages for this repo is set to build from GitHub Actions. The workflow ref
 
 ## Configured channels
 
-3644 USA channels. One row is one unique XMLTV id in [`usa.channels.xml`](usa.channels.xml). TVPassport is used first. TVGuide, TVTV, OnTVTonight, Pluto TV, Plex, Xumo, DistroTV, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
+3069 USA channels. One row is one unique XMLTV id in [`usa.channels.xml`](usa.channels.xml). TVPassport is used first. TVGuide, OnTVTonight, Pluto TV, Plex, Xumo, Samsung TV Plus US, PBS, MeTV, and TCM fill ids TVPassport does not map. East or HD is used when the same id has more than one listing. The XMLTV id is what players map against.
 
-Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 7681 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`. An alias is written only when the playlist id or name agrees with the scraped channel. Loose substring matches are rejected.
+Playlist ids from WickedIPTV, PinkPoneyClub, and NexusIPTV are published as aliases in [`usa.aliases.json`](usa.aliases.json). 6498 aliases copy a scraped channel onto the playlist `tvg-id`, such as `History.us` for `History.us@East`. An alias is written only when the playlist id or name agrees with the scraped channel. Loose substring matches are rejected.
 
 Channel logos come from the iptv-org database, not from site scraping. After the grab, missing icons are filled from `logos.json`. Local stations such as `ABC (KABC)` use the matching network feed logo, `ABC.us@KABCTV`. Alias channels copy the same icon as the scraped channel they map to. The published `logos.json` is a PureFusion logo catalog keyed by playlist `tvg-id`. Each row is an HTTPS PNG, JPEG, WebP, or GIF, because PureFusionIPTV does not display SVG. Add that catalog in Logo Manager when the playlist logo should be replaced. The same logos are saved as image files in [`logos/`](../logos/). Add `https://github.com/Eliminater74/PureFusionIPTV-EPG/tree/master/logos` in IPTVEditor Channel Logo Settings under Custom GitHub Repositories.
 
-Sources in this file: tvtv.us 1519, tvpassport.com 1396, pluto.tv 280, plex.tv 162, i.mjh.nz 124, ontvtonight.com 60, tvguide.com 49, xumo.tv 40, distro.tv 13, tcm.com 1.
+Sources in this file: tvpassport.com 2353, pluto.tv 284, plex.tv 164, i.mjh.nz 144, ontvtonight.com 65, xumo.tv 42, tvguide.com 16, tcm.com 1. TVTV and DistroTV are not used. The TVTV guide API returns 404, and the DistroTV guide host no longer resolves.
 
 The full channel table is in [`CHANNELS.md`](CHANNELS.md).
 
@@ -51,15 +51,14 @@ Playlist `tvg-id` values that differ from the iptv-org id, such as `History.us`,
 
 Source order when you add a channel:
 
-1. `tvpassport.com` for USA coverage. Its scraper config requests 3 days.
+1. `tvpassport.com` for USA coverage. Its scraper waits between requests and retries a rate-limit response.
 2. `tvguide.com` when TVPassport has no listing. Its scraper config requests 2 days.
 3. `zap2it.com` only when the other two do not have the channel. Many Zap2it rows have an empty `xmltv_id`. Set an official id before copying one.
-4. `tvtv.us` for US lineup ids that are still missing.
-5. `ontvtonight.com` from `ontvtonight.com_us.channels.xml` only. Skip Canada rows and empty ids.
-6. `pluto.tv` from `pluto.tv_us.channels.xml`, then `plex.tv` from `plex.tv_us.channels.xml`, then `xumo.tv` and `distro.tv` for `.us` ids.
-7. `i.mjh.nz` for Samsung TV Plus US (`SamsungTVPlus/us#`), PBS, and MeTV when the id is still missing.
+4. `ontvtonight.com` from `ontvtonight.com_us.channels.xml` only. Skip Canada rows and empty ids.
+5. `pluto.tv` from `pluto.tv_us.channels.xml`, then `plex.tv` from `plex.tv_us.channels.xml`, then `xumo.tv` for `.us` ids.
+6. `i.mjh.nz` for Samsung TV Plus US (`SamsungTVPlus/us#`), PBS, and MeTV when the id is still missing.
 
-There is no automatic fallback. A failed channel contributes no programmes. The published guide is replaced only when validation passes.
+There is no automatic fallback. A failed channel contributes no programmes. The published guide is replaced only when validation passes, including listings for at least 70% of the requested channels.
 
 ### Find a channel
 
