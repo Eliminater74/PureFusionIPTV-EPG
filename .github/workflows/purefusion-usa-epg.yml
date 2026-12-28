@@ -11,7 +11,7 @@ on:
       maxConnections:
         description: Concurrent source requests (1-5)
         required: false
-        default: "2"
+        default: "4"
         type: string
   schedule:
     - cron: "0 6 * * *"
@@ -63,7 +63,7 @@ jobs:
         run: npm run purefusion:epg
         env:
           DAYS: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.days || '7' }}
-          MAX_CONNECTIONS: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.maxConnections || '2' }}
+          MAX_CONNECTIONS: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.maxConnections || '4' }}
 
       - name: Confirm the published guide
         run: |
